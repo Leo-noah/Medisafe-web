@@ -2,7 +2,53 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <script src="./language-init.js"></script>
+
+<!-- ms-static-language:start -->
+<script>(function earlyLanguage() {
+  const root = document.documentElement;
+
+  let language = root.lang.startsWith("my")
+    ? "my"
+    : "en";
+
+  try {
+    const saved =
+      localStorage.getItem("medisafe-language");
+
+    if (saved === "en" || saved === "my") {
+      language = saved;
+    } else {
+      localStorage.setItem(
+        "medisafe-language",
+        language
+      );
+    }
+  } catch {
+    // Continue without storage.
+  }
+
+  root.lang = language;
+  root.classList.remove("ms-language-pending");
+
+  window.MediSafeLanguage = {
+    initial: language,
+
+    // Compatibility with existing page scripts.
+    ready() {}
+  };
+})();</script>
+<style>
+  [data-ms-copy] {
+    display: none !important;
+  }
+
+  html[lang^="en"] [data-ms-copy="en"],
+  html[lang^="my"] [data-ms-copy="my"] {
+    display: inline !important;
+  }
+</style>
+<!-- ms-static-language:end -->
+
   <meta
     name="viewport"
     content="width=device-width, initial-scale=1"
@@ -62,8 +108,7 @@
         <path d="m16 16 4.5 4.5"/>
       </svg>
 
-      <span>Find Medicine</span>
-    </a>
+      <span><span data-ms-copy="en" lang="en">Find Medicine</span><span data-ms-copy="my" lang="my">ဆေးရှာရန်</span></span></a>
 
     <a class="top-nav-link" href="./my-medicines.html">
       <svg
@@ -79,8 +124,7 @@
         <path d="M9 5V3h6v2M12 10v6M9 13h6"/>
       </svg>
 
-      <span>My Medicine</span>
-    </a>
+      <span><span data-ms-copy="en" lang="en">My Medicine</span><span data-ms-copy="my" lang="my">ကိုယ်ပိုင်ဆေးစာရင်း</span></span></a>
 
     <a class="top-nav-link" href="./news.html">
       <svg
@@ -96,8 +140,7 @@
         <path d="M8 7h8M8 11h8M8 15h4M8 18h8"/>
       </svg>
 
-      <span>News</span>
-    </a>
+      <span><span data-ms-copy="en" lang="en">News</span><span data-ms-copy="my" lang="my">သတင်းများ</span></span></a>
 
     <a class="top-nav-link" href="./online-shop.html">
       <svg
@@ -116,8 +159,7 @@
         <path d="M5 12v9h14v-9M10 21v-7h4v7"/>
       </svg>
 
-      <span>Online Shop</span>
-    </a>
+      <span><span data-ms-copy="en" lang="en">Online Shop</span><span data-ms-copy="my" lang="my">အွန်လိုင်းဆေးဆိုင်များ</span></span></a>
 
     <a class="top-nav-link" href="./safety-guide.html">
       <svg
@@ -135,8 +177,7 @@
         <path d="M12 8v8M8 12h8"/>
       </svg>
 
-      <span data-guide-text="nav">Safety Guide</span>
-    </a>
+      <span><span data-ms-copy="en" lang="en">Safety Guide</span><span data-ms-copy="my" lang="my">ဆေးဝါးလမ်းညွှန်</span></span></a>
   </nav>
 
   <!-- Language and account -->
@@ -178,19 +219,18 @@
         <path d="M5 21v-2a7 7 0 0 1 14 0v2"/>
       </svg>
 
-      <span>Sign in</span>
-    </a>
+      <span><span data-ms-copy="en" lang="en">Sign in</span><span data-ms-copy="my" lang="my">အကောင့်ဝင်ရန်</span></span></a>
   </div>
 </header>
 
   <main class="page-content">
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-copy">
-        <p class="eyebrow" data-i18n="eyebrow"></p>
+        <p class="eyebrow" data-i18n="eyebrow"><span data-ms-copy="en" lang="en">A LITTLE MORE CLARITY</span><span data-ms-copy="my" lang="my">ဆေးအကြောင်း ပိုမိုရှင်းလင်းစွာ သိရှိရန်</span></p>
 
-        <h1 id="page-title" data-i18n="title"></h1>
+        <h1 id="page-title" data-i18n="title"><span data-ms-copy="en" lang="en">Get to know your medicines.</span><span data-ms-copy="my" lang="my">သင့်ဆေးဝါးအကြောင်း သိရှိပါ။</span></h1>
 
-        <p class="hero-description" data-i18n="description"></p>
+        <p class="hero-description" data-i18n="description"><span data-ms-copy="en" lang="en">Search a medicine name in English or Burmese. No account needed to explore.</span><span data-ms-copy="my" lang="my">ဆေးအမည်ကို အင်္ဂလိပ် သို့မဟုတ် မြန်မာဖြင့် ရှာပါ။ ကြည့်ရှုရန် အကောင့်မလိုပါ။</span></p>
 
         <div class="search-box">
           <svg
@@ -206,7 +246,7 @@
             <path d="m16 16 5 5"/>
           </svg>
 
-          <label class="sr-only" for="search" data-i18n="searchLabel"></label>
+          <label class="sr-only" for="search" data-i18n="searchLabel"><span data-ms-copy="en" lang="en">Search medicines</span><span data-ms-copy="my" lang="my">ဆေးဝါးရှာရန်</span></label>
 
           <input
             id="search"
@@ -217,7 +257,7 @@
           >
         </div>
 
-        <p class="search-hint" data-i18n="searchHint"></p>
+        <p class="search-hint" data-i18n="searchHint"><span data-ms-copy="en" lang="en">Try A, Am, Paracetamol or ပါရာစီတမော</span><span data-ms-copy="my" lang="my">ဥပမာ A၊ Am၊ Paracetamol သို့မဟုတ် ပါရာစီတမော</span></p>
       </div>
 
       <aside class="photo-card">
@@ -238,11 +278,11 @@
           </svg>
         </div>
 
-        <h2 data-i18n="photoTitle"></h2>
-        <p data-i18n="photoDescription"></p>
+        <h2 data-i18n="photoTitle"><span data-ms-copy="en" lang="en">Have a medicine photo?</span><span data-ms-copy="my" lang="my">ဆေးပုံရှိပါသလား</span></h2>
+        <p data-i18n="photoDescription"><span data-ms-copy="en" lang="en">Choose a clear photo of the medicine packaging.</span><span data-ms-copy="my" lang="my">ဆေးထုပ်ပေါ်က စာသားရှင်းလင်းသော ပုံကို ရွေးပါ။</span></p>
 
         <label class="upload-button" for="medicine-photo">
-          <span data-i18n="choosePhoto"></span>
+          <span data-i18n="choosePhoto"><span data-ms-copy="en" lang="en">Choose a photo</span><span data-ms-copy="my" lang="my">ဆေးပုံ ရွေးမည်</span></span>
 
           <input
             id="medicine-photo"
@@ -252,7 +292,7 @@
           >
         </label>
 
-        <p class="photo-note" data-i18n="photoNote"></p>
+        <p class="photo-note" data-i18n="photoNote"><span data-ms-copy="en" lang="en">JPG, PNG or WebP · Maximum 8 MB</span><span data-ms-copy="my" lang="my">JPG၊ PNG သို့မဟုတ် WebP · အများဆုံး 8 MB</span></p>
       </aside>
     </section>
     <section
@@ -286,16 +326,16 @@
       <img id="photo-preview" alt="">
 
       <div>
-        <h2 id="preview-heading" data-i18n="previewTitle"></h2>
+        <h2 id="preview-heading" data-i18n="previewTitle"><span data-ms-copy="en" lang="en">Your selected photo</span><span data-ms-copy="my" lang="my">သင်ရွေးထားသော ဆေးပုံ</span></h2>
         <p id="photo-filename"></p>
-        <p data-i18n="recognitionPending"></p>
+        <p data-i18n="recognitionPending"><span data-ms-copy="en" lang="en">Photo preview only. Medicine recognition is not connected yet.</span><span data-ms-copy="my" lang="my">ပုံအကြိုကြည့်ရှုမှုသာ ဖြစ်သည်။ ဆေးပုံခွဲခြားစနစ် မချိတ်ဆက်ရသေးပါ။</span></p>
 
         <button
           id="remove-photo"
           class="text-button"
           type="button"
           data-i18n="removePhoto"
-        ></button>
+        ><span data-ms-copy="en" lang="en">Remove photo</span><span data-ms-copy="my" lang="my">ပုံဖယ်မည်</span></button>
       </div>
     </section>
 
@@ -310,8 +350,8 @@
     <section class="catalogue" aria-labelledby="catalogue-heading">
       <div class="catalogue-toolbar">
         <div>
-          <p class="eyebrow" data-i18n="catalogueLabel"></p>
-          <h2 id="catalogue-heading" data-i18n="catalogueTitle"></h2>
+          <p class="eyebrow" data-i18n="catalogueLabel"><span data-ms-copy="en" lang="en">EXPLORE THE CATALOGUE</span><span data-ms-copy="my" lang="my">ဆေးစာရင်းကို ကြည့်ရှုပါ</span></p>
+          <h2 id="catalogue-heading" data-i18n="catalogueTitle"><span data-ms-copy="en" lang="en">Find what you are looking for</span><span data-ms-copy="my" lang="my">သင်သိလိုသော ဆေးကို ရှာပါ</span></h2>
 
           <p
             id="result-count"
@@ -322,7 +362,7 @@
         </div>
 
         <div class="category-field">
-          <label for="category" data-i18n="categoryLabel"></label>
+          <label for="category" data-i18n="categoryLabel"><span data-ms-copy="en" lang="en">Category</span><span data-ms-copy="my" lang="my">အမျိုးအစား</span></label>
           <select id="category"></select>
         </div>
       </div>
@@ -344,18 +384,14 @@
     <span
       class="detail-eyebrow"
       data-i18n="medicineDetails"
-    >
-      MEDICINE INFORMATION
-    </span>
+    ><span data-ms-copy="en" lang="en">MEDICINE INFORMATION</span><span data-ms-copy="my" lang="my">ဆေးဝါးအချက်အလက်</span></span>
 
     <button
       id="close-dialog"
       class="close-button"
       type="button"
       data-i18n="close"
-    >
-      Close
-    </button>
+    ><span data-ms-copy="en" lang="en">Close</span><span data-ms-copy="my" lang="my">ပိတ်မည်</span></button>
   </div>
 
   <div id="detail-content"></div>
@@ -363,33 +399,33 @@
 
       <div id="empty-state" class="empty-state" hidden>
         <div aria-hidden="true">⌕</div>
-        <h3 data-i18n="emptyTitle"></h3>
-        <p data-i18n="emptyDescription"></p>
+        <h3 data-i18n="emptyTitle"><span data-ms-copy="en" lang="en">No matching medicines</span><span data-ms-copy="my" lang="my">ကိုက်ညီသော ဆေးမတွေ့ပါ</span></h3>
+        <p data-i18n="emptyDescription"><span data-ms-copy="en" lang="en">Try another spelling or choose a different category.</span><span data-ms-copy="my" lang="my">စာလုံးပေါင်း သို့မဟုတ် အမျိုးအစား ပြောင်းရှာပါ။</span></p>
 
         <button
           id="clear-filters"
           class="outline-button"
           type="button"
           data-i18n="clearFilters"
-        ></button>
+        ><span data-ms-copy="en" lang="en">Clear filters</span><span data-ms-copy="my" lang="my">ရှာဖွေမှု ပြန်စမည်</span></button>
       </div>
 
       <div id="load-error" class="empty-state" hidden>
-        <h3 data-i18n="loadErrorTitle"></h3>
-        <p data-i18n="loadErrorDescription"></p>
+        <h3 data-i18n="loadErrorTitle"><span data-ms-copy="en" lang="en">The medicine list is unavailable</span><span data-ms-copy="my" lang="my">ဆေးစာရင်းကို မဖွင့်နိုင်ပါ</span></h3>
+        <p data-i18n="loadErrorDescription"><span data-ms-copy="en" lang="en">The JSON catalogue could not be loaded. Check the file location and try again.</span><span data-ms-copy="my" lang="my">JSON ဆေးစာရင်း မရရှိပါ။ ဖိုင်တည်နေရာကို စစ်ဆေးပြီး ပြန်ကြိုးစားပါ။</span></p>
 
         <button
           id="retry"
           class="outline-button"
           type="button"
           data-i18n="retry"
-        ></button>
+        ><span data-ms-copy="en" lang="en">Try again</span><span data-ms-copy="my" lang="my">ပြန်ကြိုးစားမည်</span></button>
       </div>
     </section>
 
     <footer class="page-footer">
       <span>MediSafe</span>
-      <p data-i18n="footer"></p>
+      <p data-i18n="footer"><span data-ms-copy="en" lang="en">Medicine information, made easier to explore.</span><span data-ms-copy="my" lang="my">ဆေးဝါးအချက်အလက်ကို ပိုမိုလွယ်ကူစွာ ရှာဖွေရန်။</span></p>
     </footer>
   </main>
 
@@ -401,51 +437,34 @@
         <span>MediSafe</span>
       </a>
 
-      <p data-footer-i18n="description">
-        Understand your medicines. Keep your routine organised.
-      </p>
+      <p data-footer-i18n="description"><span data-ms-copy="en" lang="en">Understand your medicines. Keep your routine organised.</span><span data-ms-copy="my" lang="my">သင့်ဆေးဝါးများအကြောင်း သိရှိပြီး နေ့စဉ်ဆေးသောက်အစီအစဉ်ကို စနစ်တကျ စီမံပါ။</span></p>
 
-      <span class="ms-footer-language" data-footer-i18n="languages">
-        Available in English and Myanmar
-      </span>
+      <span class="ms-footer-language" data-footer-i18n="languages"><span data-ms-copy="en" lang="en">Available in English and Myanmar</span><span data-ms-copy="my" lang="my">အင်္ဂလိပ်၊ မြန်မာ နှစ်ဘာသာဖြင့် အသုံးပြုနိုင်ပါသည်</span></span>
     </div>
 
     <nav class="ms-footer-navigation" aria-labelledby="footer-explore">
-      <h2 id="footer-explore" data-footer-i18n="explore">
-        Explore
-      </h2>
+      <h2 id="footer-explore" data-footer-i18n="explore"><span data-ms-copy="en" lang="en">Explore</span><span data-ms-copy="my" lang="my">လေ့လာရန်</span></h2>
 
-      <a href="./find-medicine.html" data-footer-i18n="find">
-        Find Medicine
-      </a>
+      <a href="./find-medicine.html" data-footer-i18n="find"><span data-ms-copy="en" lang="en">Find Medicine</span><span data-ms-copy="my" lang="my">ဆေးရှာရန်</span></a>
 
-      <a href="./my-medicines.html" data-footer-i18n="myMedicine">
-        My Medicine
-      </a>
+      <a href="./my-medicines.html" data-footer-i18n="myMedicine"><span data-ms-copy="en" lang="en">My Medicine</span><span data-ms-copy="my" lang="my">ကိုယ်ပိုင်ဆေးစာရင်း</span></a>
 
-      <a href="./news.html" data-footer-i18n="news">
-        News
-      </a>
+      <a href="./news.html" data-footer-i18n="news"><span data-ms-copy="en" lang="en">News</span><span data-ms-copy="my" lang="my">သတင်းများ</span></a>
 
-      <a href="./online-shop.html" data-footer-i18n="shops">
-        Online Shop
-      </a>
+      <a href="./online-shop.html" data-footer-i18n="shops"><span data-ms-copy="en" lang="en">Online Shop</span><span data-ms-copy="my" lang="my">အွန်လိုင်းဆေးဆိုင်များ</span></a>
     </nav>
 
     <div class="ms-footer-information">
-      <h2 data-footer-i18n="information">Before you use</h2>
+      <h2 data-footer-i18n="information"><span data-ms-copy="en" lang="en">Before you use</span><span data-ms-copy="my" lang="my">အသုံးမပြုမီ သိထားရန်</span></h2>
 
-      <p data-footer-i18n="medicalNote">
-        Medicine information is for learning. Follow your product label
-        and advice from your doctor or pharmacist.
-      </p>
+      <p data-footer-i18n="medicalNote"><span data-ms-copy="en" lang="en">Medicine information is for learning. Follow your product label and advice from your doctor or pharmacist.</span><span data-ms-copy="my" lang="my">ဤဆေးဝါးအချက်အလက်များသည် လေ့လာရန်အတွက် ဖြစ်ပါသည်။ ဆေးဘူးအညွှန်းနှင့် ဆရာဝန် သို့မဟုတ် ဆေးဝါးပညာရှင်၏ အကြံပြုချက်ကို လိုက်နာပါ။</span></p>
 
       <a
         class="ms-footer-back"
         href="#"
         data-footer-back
       >
-        <span data-footer-i18n="backToTop">Back to top</span>
+        <span data-footer-i18n="backToTop"><span data-ms-copy="en" lang="en">Back to top</span><span data-ms-copy="my" lang="my">အပေါ်သို့ ပြန်သွားရန်</span></span>
         <span aria-hidden="true">↑</span>
       </a>
     </div>
@@ -454,12 +473,10 @@
   <div class="ms-footer-bottom">
     <p>
       © <span data-footer-year></span> MediSafe.
-      <span data-footer-i18n="rights">All rights reserved.</span>
+      <span data-footer-i18n="rights"><span data-ms-copy="en" lang="en">All rights reserved.</span><span data-ms-copy="my" lang="my">မူပိုင်ခွင့်အားလုံး ရယူထားပါသည်။</span></span>
     </p>
 
-    <span data-footer-i18n="tagline">
-      A little clarity for everyday care.
-    </span>
+    <span data-footer-i18n="tagline"><span data-ms-copy="en" lang="en">A little clarity for everyday care.</span><span data-ms-copy="my" lang="my">နေ့စဉ်ကျန်းမာရေးအတွက် ဆေးဝါးအကြောင်း ပိုမိုသိရှိပါ။</span></span>
   </div>
 </footer>
 </body>

@@ -2,7 +2,52 @@
 <html lang="my">
 <head>
   <meta charset="UTF-8">
-  <script src="./language-init.js"></script>
+
+<!-- ms-static-language:start -->
+<script>(function earlyLanguage() {
+  const root = document.documentElement;
+
+  let language = root.lang.startsWith("my")
+    ? "my"
+    : "en";
+
+  try {
+    const saved =
+      localStorage.getItem("medisafe-language");
+
+    if (saved === "en" || saved === "my") {
+      language = saved;
+    } else {
+      localStorage.setItem(
+        "medisafe-language",
+        language
+      );
+    }
+  } catch {
+    // Continue without storage.
+  }
+
+  root.lang = language;
+  root.classList.remove("ms-language-pending");
+
+  window.MediSafeLanguage = {
+    initial: language,
+
+    // Compatibility with existing page scripts.
+    ready() {}
+  };
+})();</script>
+<style>
+  [data-ms-copy] {
+    display: none !important;
+  }
+
+  html[lang^="en"] [data-ms-copy="en"],
+  html[lang^="my"] [data-ms-copy="my"] {
+    display: inline !important;
+  }
+</style>
+<!-- ms-static-language:end -->
 
   <meta
     name="viewport"
@@ -40,36 +85,25 @@
 </div>
 
       <div class="intro-content">
-        <p class="eyebrow" data-i18n="eyebrow">
-          နေ့စဉ် ဆေးဝါးစောင့်ရှောက်မှုအတွက်
-        </p>
+        <p class="eyebrow" data-i18n="eyebrow"><span data-ms-copy="en" lang="en">YOUR MEDICINE COMPANION</span><span data-ms-copy="my" lang="my">နေ့စဉ် ဆေးဝါးစောင့်ရှောက်မှုအတွက်</span></p>
 
-        <h1 id="intro-title" data-i18n="introTitle">
-          ဆေးအကြောင်း သိရှိပြီး နေ့စဉ်ကို ပိုလွယ်ကူစေပါ။
-        </h1>
+        <h1 id="intro-title" data-i18n="introTitle"><span data-ms-copy="en" lang="en">Understand your medicines. Make everyday care easier.</span><span data-ms-copy="my" lang="my">ဆေးအကြောင်း သိရှိပြီး နေ့စဉ်ကို ပိုလွယ်ကူစေပါ။</span></h1>
 
         <p
           class="intro-description"
           data-i18n="introDescription"
-        >
-          ဆေးအချက်အလက်၊ မြန်မာအသံနှင့်
-          သင့်ဆေးသောက်အစီအစဉ်ကို တစ်နေရာတည်းတွင် ကြည့်ပါ။
-        </p>
+        ><span data-ms-copy="en" lang="en">Medicine information, Burmese audio and your daily medicine routine in one place.</span><span data-ms-copy="my" lang="my">ဆေးအချက်အလက်၊ မြန်မာအသံနှင့် သင့်ဆေးသောက်အစီအစဉ်ကို တစ်နေရာတည်းတွင် ကြည့်ပါ။</span></p>
 
         <div class="feature-card">
           <span class="feature-icon" aria-hidden="true">
             ✚
           </span>
 
-          <p data-i18n="feature">
-            အင်္ဂလိပ်နှင့် မြန်မာ နှစ်ဘာသာဖြင့် သုံးနိုင်ပါသည်။
-          </p>
+          <p data-i18n="feature"><span data-ms-copy="en" lang="en">Available in English and Myanmar.</span><span data-ms-copy="my" lang="my">အင်္ဂလိပ်နှင့် မြန်မာ နှစ်ဘာသာဖြင့် သုံးနိုင်ပါသည်။</span></p>
         </div>
       </div>
 
-      <p class="intro-footer" data-i18n="footer">
-        နေ့စဉ် စောင့်ရှောက်မှုအတွက်။
-      </p>
+      <p class="intro-footer" data-i18n="footer"><span data-ms-copy="en" lang="en">Made for everyday care.</span><span data-ms-copy="my" lang="my">နေ့စဉ် စောင့်ရှောက်မှုအတွက်။</span></p>
     </section>
 
     <section class="form-panel" aria-label="Account">
@@ -97,18 +131,11 @@
           id="entry-screen"
           aria-labelledby="entry-title"
         >
-          <p class="form-eyebrow" data-i18n="welcomeLabel">
-            MEDISAFE မှ ကြိုဆိုပါသည်
-          </p>
+          <p class="form-eyebrow" data-i18n="welcomeLabel"><span data-ms-copy="en" lang="en">WELCOME TO MEDISAFE</span><span data-ms-copy="my" lang="my">MEDISAFE မှ ကြိုဆိုပါသည်</span></p>
 
-          <h2 id="entry-title" data-i18n="welcome">
-            အလွယ်တကူ အကောင့်ဝင်ပါ
-          </h2>
+          <h2 id="entry-title" data-i18n="welcome"><span data-ms-copy="en" lang="en">An easier way to sign in</span><span data-ms-copy="my" lang="my">အလွယ်တကူ အကောင့်ဝင်ပါ</span></h2>
 
-          <p class="description" data-i18n="entryDescription">
-            သင့် Google အကောင့်ကို ရွေးပြီး ဆက်သုံးပါ။
-            MediSafe အတွက် စကားဝှက်အသစ် မှတ်စရာမလိုပါ။
-          </p>
+          <p class="description" data-i18n="entryDescription"><span data-ms-copy="en" lang="en">Choose your Google account to continue. No new MediSafe password to remember.</span><span data-ms-copy="my" lang="my">သင့် Google အကောင့်ကို ရွေးပြီး ဆက်သုံးပါ။ MediSafe အတွက် စကားဝှက်အသစ် မှတ်စရာမလိုပါ။</span></p>
 
           <button
             id="google-button"
@@ -148,22 +175,17 @@
             </span>
           </button>
 
-          <p class="helper-text" data-i18n="remember">
-            ဤ browser တွင် အကောင့်ဝင်ထားမှုကို မှတ်ထားပေးမည်။
-            အများသုံးစက်တွင် သုံးပြီးပါက အကောင့်ထွက်ပါ။
-          </p>
+          <p class="helper-text" data-i18n="remember"><span data-ms-copy="en" lang="en">Sign-in is remembered in this browser. Sign out after using a shared computer.</span><span data-ms-copy="my" lang="my">ဤ browser တွင် အကောင့်ဝင်ထားမှုကို မှတ်ထားပေးမည်။ အများသုံးစက်တွင် သုံးပြီးပါက အကောင့်ထွက်ပါ။</span></p>
 
           <div class="divider">
-            <span data-i18n="or">သို့မဟုတ်</span>
+            <span data-i18n="or"><span data-ms-copy="en" lang="en">or</span><span data-ms-copy="my" lang="my">သို့မဟုတ်</span></span>
           </div>
 
           <a
             class="guest-link"
             href="./find-medicine.html"
             data-i18n="continueGuest"
-          >
-            အကောင့်မဝင်ဘဲ ဆေးရှာမည်
-          </a>
+          ><span data-ms-copy="en" lang="en">Browse medicines without signing in</span><span data-ms-copy="my" lang="my">အကောင့်မဝင်ဘဲ ဆေးရှာမည်</span></a>
         </section>
 
         <section
@@ -179,13 +201,9 @@
             M
           </div>
 
-          <p class="form-eyebrow" data-i18n="signedInLabel">
-            အကောင့်ဝင်ထားပြီးပါပြီ
-          </p>
+          <p class="form-eyebrow" data-i18n="signedInLabel"><span data-ms-copy="en" lang="en">YOU ARE SIGNED IN</span><span data-ms-copy="my" lang="my">အကောင့်ဝင်ထားပြီးပါပြီ</span></p>
 
-          <h2 id="account-title" data-i18n="accountTitle">
-            ကြိုဆိုပါသည်
-          </h2>
+          <h2 id="account-title" data-i18n="accountTitle"><span data-ms-copy="en" lang="en">Welcome back</span><span data-ms-copy="my" lang="my">ကြိုဆိုပါသည်</span></h2>
 
           <p id="account-name" class="account-name"></p>
           <p id="account-email" class="account-email"></p>
@@ -194,23 +212,16 @@
             class="primary-button"
             href="./my-medicines.html"
             data-i18n="continueMedicine"
-          >
-            ကျွန်ုပ်၏ ဆေးစာရင်းသို့
-          </a>
+          ><span data-ms-copy="en" lang="en">Open My Medicine</span><span data-ms-copy="my" lang="my">ကျွန်ုပ်၏ ဆေးစာရင်းသို့</span></a>
 
           <button
             id="signout-button"
             class="text-button"
             type="button"
             data-i18n="signOut"
-          >
-            အကောင့်ထွက်မည်
-          </button>
+          ><span data-ms-copy="en" lang="en">Sign out</span><span data-ms-copy="my" lang="my">အကောင့်ထွက်မည်</span></button>
 
-          <p class="helper-text" data-i18n="signoutNote">
-            အကောင့်ထွက်ခြင်းက ဤ browser ၏
-            ဆေးမှတ်တမ်းနှင့် ရှိပြီးသား သတိပေးချက်များကို မဖျက်ပါ။
-          </p>
+          <p class="helper-text" data-i18n="signoutNote"><span data-ms-copy="en" lang="en">Signing out does not delete this browser&#39;s medicine records or stop existing reminders.</span><span data-ms-copy="my" lang="my">အကောင့်ထွက်ခြင်းက ဤ browser ၏ ဆေးမှတ်တမ်းနှင့် ရှိပြီးသား သတိပေးချက်များကို မဖျက်ပါ။</span></p>
         </section>
 
         <p
@@ -227,15 +238,9 @@
           type="button"
           data-i18n="retry"
           hidden
-        >
-          ထပ်စမ်းမည်
-        </button>
+        ><span data-ms-copy="en" lang="en">Try again</span><span data-ms-copy="my" lang="my">ထပ်စမ်းမည်</span></button>
 
-        <p class="storage-note" data-i18n="storageNote">
-          လက်ရှိ ဆေးမှတ်တမ်းများကို ဤ browser တွင်သာ သိမ်းထားသည်။
-          Google အကောင့်ဝင်ခြင်းတစ်ခုတည်းဖြင့်
-          စက်များကြား မကူးပေးသေးပါ။
-        </p>
+        <p class="storage-note" data-i18n="storageNote"><span data-ms-copy="en" lang="en">Guest records stay in this browser. Signed-in medicine records, notes and taken records sync through the MediSafe server.</span><span data-ms-copy="my" lang="my">Guest မှတ်တမ်းများကို ဤ browser တွင် ထားပါသည်။ အကောင့်ဝင်ထားသော ဆေးစာရင်း၊ မှတ်စုနှင့် သောက်ပြီးမှတ်တမ်းများကို MediSafe server မှတစ်ဆင့် sync လုပ်ပါသည်။</span></p>
 
         <noscript>
           Google sign-in requires JavaScript.
