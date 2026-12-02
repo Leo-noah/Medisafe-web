@@ -347,6 +347,8 @@
     if (auth) {
       auth.languageCode = language;
     }
+
+    window.MediSafeLanguage?.ready(language);
   }
 
   function message(

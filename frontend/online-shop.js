@@ -532,6 +532,8 @@ function renderLanguage() {
   searchInput.placeholder = t("searchPlaceholder");
 
   render();
+
+  window.MediSafeLanguage?.ready(language);
 }
 
 searchInput.addEventListener("input", render);

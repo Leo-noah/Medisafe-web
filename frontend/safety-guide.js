@@ -1425,6 +1425,7 @@
       }
 
       scheduleNextClose();
+      window.MediSafeLanguage?.ready(language);
     }
 
     function changeLanguage(nextLanguage) {

@@ -773,6 +773,7 @@
       );
 
       root.replaceChildren(fragment);
+      window.MediSafeLanguage?.ready(language);
     }
 
     function setLanguage(nextLanguage) {

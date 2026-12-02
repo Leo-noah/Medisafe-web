@@ -833,6 +833,8 @@ function renderLanguage() {
   renderList();
   showStatus(statusKey, statusType);
   updateDateLimits();
+
+  window.MediSafeLanguage?.ready(language);
 }
 
 form.addEventListener("submit", (event) => {

@@ -638,7 +638,10 @@ grid.querySelectorAll(".news-cover-photo").forEach(image => {
       button.setAttribute("aria-pressed", String(active));
     });
 
-    renderNews();
+        renderNews();
+
+    window.MediSafeLanguage?.ready(language);
+  
   }
 
   document.querySelectorAll("[data-language]").forEach(button => {

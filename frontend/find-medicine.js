@@ -701,6 +701,9 @@ nameHeader.append(
       } else {
         closeSearchSuggestions();
       }
+
+      window.MediSafeLanguage?.ready(language);
+    
     }
 
     /* --------------------------------------------------
