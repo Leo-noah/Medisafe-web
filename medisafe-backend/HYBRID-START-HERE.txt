@@ -1,0 +1,58 @@
+MediSafe hybrid scan 0.5.0
+
+1. Stop the old server with Ctrl+C.
+2. From this extracted code folder run INSTALL-HYBRID.ps1 in PowerShell.
+   It targets E:\hack medi data\medisafe-backend, backs up changed code,
+   and preserves your existing 200-medicine JSON. It does not install packages.
+3. In E:\hack medi data\medisafe-backend run:
+   .\.venv\Scripts\python.exe -m pip install -r requirements-hybrid.txt
+4. Copy the NEW two-class trained checkpoint to:
+   E:\hack medi data\medisafe-backend\models\ingredient_strength_best.pt
+   Class names must be exactly {0: ingredient, 1: strength}.
+   Do not use the old drug-name-only checkpoint. Unknown model classes are rejected.
+5. Run START-SERVER.cmd; open http://127.0.0.1:8001/docs .
+6. GET /hybrid-health: reference_medicines must be 200; model_file_exists and
+   ultralytics_installed must be true. Classes are validated on the first scan.
+7. POST /scan-hybrid -> Try it out -> upload image -> Execute.
+   Use /scan-hybrid for the new pipeline. /scan remains the old scanner.
+
+The two passes run sequentially on the laptop to avoid CPU contention:
+- Full-image English EasyOCR, independent of YOLO, with a 1600-pixel limit.
+- YOLO at image size 960, up to eight unique highest-score padded regions;
+  OCR on those crops, with boxes mapped back to the original image coordinates.
+Raw evidence from both branches is retained. This does not imply complete OCR.
+Crop OCR uses predicted regions regardless of the predicted class; dictionary and
+text extraction decide whether a recognized string is chemical/strength evidence.
+
+Response:
+- candidates[].ingredient, strength, strength_candidates, sources, evidence
+- agreement: ingredient_and_strength / ingredient_only / single_source
+- strength_conflict: different paired values; strength stays null
+- catalog_matches: generic-name candidates only, not verified products
+- combination_catalog_matches: exact observed ingredient-set match when available
+- unassigned_strengths: numbers not confidently paired; never guessed per ingredient
+- confirmed and verified stay false. Matching catalog entries never supplies an
+  unread strength or establishes a salt/base-equivalent dose.
+- readable text with no known chemical is no_known_ingredient; no text is retake_image.
+- Known image-derived chemical absent from the 200 reference is catalog_not_found.
+- Missing/invalid YOLO uses full-image-only fallback, with detector_error and
+  yolo_used=false. A successful detector run with zero boxes reports yolo_used=true,
+  crops_processed=0. This is not a successful two-source agreement.
+
+Configuration overrides, before launching the server (PowerShell):
+$env:MEDISAFE_MODEL = 'absolute path to your two-class checkpoint.pt'
+$env:MEDISAFE_REFERENCE = 'absolute path to your 200-medicine JSON'
+Restart after changing the reference file. Models reload if checkpoint mtime changes.
+
+Reference: 200 generic educational drafts. Alias matching uses their authored
+search_aliases for single-ingredient entries. Chemical vocabulary is limited; new
+names can be missed. The same EasyOCR model in both passes may repeat errors.
+Reference formulation strengths and medicine instructions are not copied into
+scan results. Strength normalization only removes whitespace and decimal zeros;
+it does not treat different units/salt forms as equivalent.
+
+Validation: 45 tests pass including reconciliation, branch failure fallback,
+coordinate mapping and API errors. Tests use fake detector/OCR for hybrid branch
+execution. The real YOLO checkpoint and GPU/two-pass speed were not validated here;
+the existing laptop venv does not yet contain ultralytics. Benchmark with your
+checkpoint after installing. No claim of improved accuracy or speed is made.

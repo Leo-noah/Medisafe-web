@@ -1,0 +1,1 @@
+Place your NEW ingredient/strength checkpoint here as ingredient_strength_best.pt. Required classes: 0 ingredient, 1 strength. Model weights are not included.

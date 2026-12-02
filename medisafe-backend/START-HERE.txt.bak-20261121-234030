@@ -1,0 +1,40 @@
+MediSafe backend - Windows / Python 3.11
+
+1. Extract this folder to E:\hack medi data\medisafe-backend
+2. Open PowerShell in that folder. Run separately:
+
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 8000
+
+3. Open http://127.0.0.1:8000/docs
+4. POST /match -> Try it out -> use {"text":"MIXAGRIP contains 3 components"} -> Execute.
+5. POST /scan -> Try it out -> choose a package photo -> Execute.
+
+Server startup preloads EasyOCR; first setup downloads weights and needs internet. CPU works;
+GPU is optional. Leave PowerShell running. Ctrl+C stops the server.
+
+The data/labels.json file contains the user's image-derived metadata. Product
+variants are grouped by brand + ingredient + strength; source images are retained.
+Some suspicious/mock/multiple-product entries are excluded from matching.
+The catalog is not clinically verified. Candidates are suggestions, never a final
+identity. Strength values come from the catalog, not proven extraction from the
+uploaded image. Missing/unknown text returns no_match; users can enter manually.
+Scores are text similarity, not calibrated probabilities. Full-image OCR is used.
+best.pt is not used in this baseline; an optional detector may be added later.
+
+No patient records or uploaded images are persisted in this backend. A later
+frontend can add a review screen and explicit confirmation before storage.
+This is a local development backend, not a deployed public application.
+
+Validation performed in the authoring environment: catalog matching unit tests
+and Python syntax checks. Full OCR/server execution requires installing the
+requirements and has not been run here.
+
+Version 0.2.0 speed update: /scan defaults to fast mode (upright text, batched OCR, capped CPU threads). Portrait images may return top-half-only OCR when a strong brand is found. See ocr_coverage. Use mode=thorough for full-image rotated-text processing, which is slower. No strength is automatically confirmed.
+Response timing_seconds measures backend time, excluding upload/network/browser time. /health reports version, device and readiness.
+Measured on this laptop, with cached models: Flemex crop 1.45s; MIXAGRIP photo 6.52s in fast mode. Two examples only, not general speed/accuracy guarantees. Matching tests (6) and real-image scan checks passed.
+
+VERSION 0.3.0: fast mode first detects text at canvas_size 960, recognizes four largest regions, and returns prominent_text_only when sufficient candidate evidence exists. Otherwise tries portrait top-half and then full image. Thorough mode still reads the full image with rotations. Partial OCR is explicitly reported in ocr_coverage. Exact-strength agreement changes ranking only.
+Latest direct endpoint checks on this laptop with cached model: Albendazole 400mg 5.05 seconds; Flemex crop 0.91 seconds; MIXAGRIP 9.48 seconds (fallback). These are sample backend times only, not upload/network timings or a guarantee for other images. 8 matching tests and busy-scanner rejection passed. Stop the old 8001 server before running START-SERVER.cmd, which now uses port 8001.

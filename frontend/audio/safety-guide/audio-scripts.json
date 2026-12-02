@@ -1,0 +1,905 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "L01",
+      "language": "en",
+      "text": "What does the medicine name tell me? The name helps identify the product, but a brand name and an active ingredient name are not always the same. Read the ingredient, strength and dosage form alongside the name. When comparing products, compare these details together. A familiar name alone does not confirm that two packages contain the same medicine.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "5bc59de958c34fec9ad4e7142e5ceffd1428733f19534511372bd71df39e60be",
+      "file": "L01-en-5bc59de958c34fec.mp3"
+    },
+    {
+      "id": "L01",
+      "language": "my",
+      "text": "ဆေးအမည်က ဘာကို ဖော်ပြသလဲ။ ဆေးအမည်က ဆေးကို ခွဲသိရန် ကူညီပေးသော်လည်း brand အမည်နှင့် ပါဝင်ဆေးပစ္စည်းအမည် တူချင်မှတူပါမည်။ အမည်နှင့်အတူ ပါဝင်ပစ္စည်း၊ strength နှင့် ဆေးပုံစံကိုပါ ကြည့်ပါ။ ဆေးနှစ်မျိုးကို နှိုင်းယှဉ်ရာတွင် ထိုအချက်များကို တွဲစစ်ပါ။ ရင်းနှီးသောအမည်တူနေခြင်းတစ်ခုတည်းဖြင့် ဆေးတူသည်ဟု မသတ်မှတ်ပါနှင့်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "5444b558c9f1f790081c234de28239d311b0ceaa87b5649d73e794971ac9aaf2",
+      "file": "L01-my-5444b558c9f1f790.mp3"
+    },
+    {
+      "id": "L02",
+      "language": "en",
+      "text": "What is an active ingredient? An active ingredient is the substance that produces the medicine's intended therapeutic effect. A product may contain one active ingredient or several. Read the ingredient name and its amount together. This helps you understand the label without mistaking the brand name for the actual medicinal substance.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "a1de96973065af59cb777127e205fad1d5d8213e762e8317ddf55d922f459e19",
+      "file": "L02-en-a1de96973065af59.mp3"
+    },
+    {
+      "id": "L02",
+      "language": "my",
+      "text": "Active ingredient ဆိုတာ ဘာလဲ။ Active ingredient ဆိုတာ ဆေး၏ ရည်ရွယ်ထားသော အာနိသင်ကို ပေးသော ပါဝင်ဆေးပစ္စည်းဖြစ်ပါသည်။ ဆေးတစ်မျိုးတွင် တစ်မျိုးတည်း သို့မဟုတ် အများအပြား ပါနိုင်ပါသည်။ ပါဝင်ပစ္စည်းအမည်နှင့် ပမာဏကို တွဲဖတ်ပါ။ Brand အမည်ကို ပါဝင်ဆေးပစ္စည်းအမည်ဟု မှားယူခြင်းကို ရှောင်နိုင်ပါသည်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "b9094521cf50c2b524a123a254221b49a403200c33f64062f1deb8815788dc3b",
+      "file": "L02-my-b9094521cf50c2b5.mp3"
+    },
+    {
+      "id": "L03",
+      "language": "en",
+      "text": "What are Directions and Warnings? Directions describe how much, how often and how long to use the medicine. Warnings describe precautions, situations where it should not be used, and when professional advice is needed. Read both sections before use. Knowing what a medicine is used for does not replace checking its instructions and warnings.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "c5398767551a07fb8657c9a86a273262ab157ae5496118d03ed0d824e094f365",
+      "file": "L03-en-c5398767551a07fb.mp3"
+    },
+    {
+      "id": "L03",
+      "language": "my",
+      "text": "Directions နဲ့ Warnings ဆိုတာ ဘာလဲ။ Directions က အသုံးပြုပမာဏ၊ အကြိမ်ရေနှင့် သုံးစွဲရမည့်ကာလကို ဖော်ပြပါသည်။ Warnings က သတိပြုရန်၊ မသုံးသင့်သည့်အခြေအနေနှင့် ပညာရှင်ဆီ မေးရန်လိုသည့်အချက်များကို ဖော်ပြပါသည်။ ဆေးမသုံးမီ နှစ်ပိုင်းလုံး ဖတ်ပါ။ ဆေး၏အသုံးဝင်ပုံကို သိထားခြင်းတစ်ခုတည်းနှင့် အသုံးပြုညွှန်ကြားချက်ကို အစားမထိုးနိုင်ပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "447aa2bb658c8eac451ccd2d590f75d8ac75f48a00862476abf01acf3724ad33",
+      "file": "L03-my-447aa2bb658c8eac.mp3"
+    },
+    {
+      "id": "L04",
+      "language": "en",
+      "text": "Does the same brand always contain the same ingredients? No. Products sold under the same brand family can contain different ingredients or combinations. A similar box or name does not guarantee an identical formula. Check the exact product every time you buy it. Compare the active ingredients instead of assuming that a product is the same as one you used before.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "a20582e901f7c2f7850e59f2683688ae1e5851e70ce4fea6519e58a9718034e8",
+      "file": "L04-en-a20582e901f7c2f7.mp3"
+    },
+    {
+      "id": "L04",
+      "language": "my",
+      "text": "Brand တူရင် ပါဝင်ပစ္စည်း အမြဲတူသလား။ အမြဲမတူပါ။ Brand တူသောဆေးများတွင် ပါဝင်ဆေးပစ္စည်း သို့မဟုတ် ပေါင်းစပ်ထားသည့်ပုံစံ ကွဲနိုင်ပါသည်။ ဘူးခွံနှင့် အမည်ဆင်တူခြင်းက ပါဝင်ပစ္စည်းတူသည်ဟု အာမမခံပါ။ ဝယ်ယူသည့်အကြိမ်တိုင်း သုံးမည့်ဆေးအတိအကျကို စစ်ပါ။ အရင်သုံးဖူးသည့်ဆေးနှင့် တူမည်ဟု မယူဆဘဲ ပါဝင်ပစ္စည်းစာရင်းကို နှိုင်းယှဉ်ပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "227d37d569d6c6beb2d29e1a8c5fe3fa3ec54650ec37d3641869ce767be1e3c2",
+      "file": "L04-my-227d37d569d6c6be.mp3"
+    },
+    {
+      "id": "L05",
+      "language": "en",
+      "text": "What are inactive ingredients? Inactive ingredients support the product's formulation rather than providing its main therapeutic effect. Different manufacturers may use different inactive ingredients. Two products can therefore have the same active ingredient but different supporting ingredients. If a particular ingredient concerns you, show both labels to a pharmacist before changing products.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "39195e364a4ad57bc1c3e9b64b849ffea988f984dc100d7680d2e59ef263412d",
+      "file": "L05-en-39195e364a4ad57b.mp3"
+    },
+    {
+      "id": "L05",
+      "language": "my",
+      "text": "Inactive ingredients ဆိုတာ ဘာလဲ။ Inactive ingredients ဆိုတာ အဓိကဆေးအာနိသင်ပေးရန် မဟုတ်ဘဲ ဆေးဖော်စပ်မှုတွင် အသုံးပြုထားသော ပစ္စည်းများဖြစ်ပါသည်။ ထုတ်လုပ်သူအလိုက် ကွဲနိုင်ပါသည်။ ပါဝင်ဆေးပစ္စည်းတူသော်လည်း ထောက်ပံ့ပစ္စည်းများ ကွဲနိုင်ပါသည်။ ပစ္စည်းတစ်ခုနှင့်ပတ်သက်၍ စိုးရိမ်ပါက ဆေးပြောင်းမသုံးမီ အညွှန်းနှစ်ခုလုံးကို ဆေးဝါးပညာရှင်ဆီ ပြပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "730d2b58e719583b701e4776b1dbc3d1d12fd84fbfbf8d7e386cc1b7421af0e6",
+      "file": "L05-my-730d2b58e719583b.mp3"
+    },
+    {
+      "id": "L06",
+      "language": "en",
+      "text": "What do Purpose and Uses mean? Purpose describes the medicine's action or category. Uses lists the symptoms or conditions the product is intended to treat or prevent. These sections explain the product's role. They should be read with Directions and Warnings, rather than treated as permission to use the medicine in every situation.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "b87340ea4431cf1bf49be80c081d0999b9a63ba6f20eca1e70cd4ec27999bbad",
+      "file": "L06-en-b87340ea4431cf1b.mp3"
+    },
+    {
+      "id": "L06",
+      "language": "my",
+      "text": "Purpose နဲ့ Uses က ဘာကွာသလဲ။ Purpose က ဆေး၏အာနိသင်အမျိုးအစား သို့မဟုတ် ဆေးအုပ်စုကို ဖော်ပြပါသည်။ Uses က ကုသရန် သို့မဟုတ် ကာကွယ်ရန် ရည်ရွယ်ထားသော လက္ခဏာနှင့် အခြေအနေများကို ဖော်ပြပါသည်။ ထိုအပိုင်းများက ဆေး၏ရည်ရွယ်ချက်ကို ရှင်းပြခြင်းဖြစ်ပါသည်။ အခြေအနေတိုင်းတွင် သုံးနိုင်သည်ဟု မယူဆဘဲ Directions နှင့် Warnings ကိုပါ တွဲဖတ်ပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "1abd225278e8d3d3886975a4202d42b94e23d6a2bce5a720844bbc0f92b99859",
+      "file": "L06-my-1abd225278e8d3d3.mp3"
+    },
+    {
+      "id": "L07",
+      "language": "en",
+      "text": "What is the difference between OTC and prescription medicine? OTC means a medicine can be obtained without a prescription under the applicable local rules. Prescription medicines require prescribing oversight. Availability can differ between countries. OTC does not mean risk-free. Read the exact product's label, use it as directed, and ask a professional when you are unsure.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "9b354a24c1a34d4c002ae52003f91d338446d38358533df9cbb4499be3b6dc2c",
+      "file": "L07-en-9b354a24c1a34d4c.mp3"
+    },
+    {
+      "id": "L07",
+      "language": "my",
+      "text": "OTC ဆေးနဲ့ ဆေးညွှန်းလိုတဲ့ဆေး ဘာကွာသလဲ။ OTC ဆိုတာ သက်ဆိုင်ရာဒေသစည်းမျဉ်းအရ ဆေးညွှန်းမလိုဘဲ ဝယ်ယူနိုင်သောဆေးကို ဆိုလိုပါသည်။ ဆေးညွှန်းလိုသောဆေးကို ပညာရှင်၏ညွှန်ကြားမှုဖြင့် သုံးရပါသည်။ နိုင်ငံအလိုက် သတ်မှတ်ချက် ကွဲနိုင်ပါသည်။ OTC ဖြစ်ခြင်းက အန္တရာယ်မရှိဟု မဆိုလိုပါ။ အညွှန်းကို ဖတ်ပြီး ညွှန်ကြားချက်အတိုင်းသုံးပါ။ မသေချာလျှင် ပညာရှင်ကို မေးပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "680e624f9d41605c6ff7ea2b6a3097cb9049c8b9e3b1c09651b6917076dc5b2f",
+      "file": "L07-my-680e624f9d41605c.mp3"
+    },
+    {
+      "id": "L08",
+      "language": "en",
+      "text": "What is a medicine interaction? An interaction occurs when another medicine, food, drink or health condition changes a medicine's effects or risks. Different interactions can require different precautions. Tell your pharmacist what you already use and what conditions you have. A list of names alone is less useful than including the strength and how you take each product.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "2ba3990df1dc1c6f5fc49e98a9d5e4811698e5b1e3ad4468d08153ae2b6e7d5b",
+      "file": "L08-en-2ba3990df1dc1c6f.mp3"
+    },
+    {
+      "id": "L08",
+      "language": "my",
+      "text": "ဆေးအပြန်အလှန်သက်ရောက်မှု ဆိုတာ ဘာလဲ။ တခြားဆေး၊ အစားအစာ၊ သောက်စရာ သို့မဟုတ် ရောဂါအခြေအနေတစ်ခုကြောင့် ဆေး၏အာနိသင်နှင့် အန္တရာယ် ပြောင်းလဲနိုင်ခြင်းကို အပြန်အလှန်သက်ရောက်မှုဟု ခေါ်ပါသည်။ လက်ရှိသုံးနေသောဆေးနှင့် ရောဂါအခြေအနေများကို ဆေးဝါးပညာရှင်အား ပြောပါ။ ဆေးအမည်အပြင် strength နှင့် သုံးစွဲပုံကိုပါ ထည့်ပြောပါက ပိုရှင်းလင်းပါသည်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "7c46d9487c4df2a7221f1be19ffc0d42f2335961b5cfef298d7e177a71567f81",
+      "file": "L08-my-7c46d9487c4df2a7.mp3"
+    },
+    {
+      "id": "L09",
+      "language": "en",
+      "text": "Should I include vitamins and herbal products in my medicine list? Yes. A useful medicine list includes prescription medicines, OTC products, vitamins, supplements and herbal products. These can matter when a professional reviews interactions and duplicate treatments. Keep the list current and show it when a new medicine is added. Include products used occasionally, not only those taken every day.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "2d7a40cec5c99637c0eae980c9ffad2813f03220ba6640ba4e9e4b718c6d511c",
+      "file": "L09-en-2d7a40cec5c99637.mp3"
+    },
+    {
+      "id": "L09",
+      "language": "my",
+      "text": "ဗီတာမင်နဲ့ တိုင်းရင်းဆေးပစ္စည်းတွေကို ဆေးစာရင်းထဲ ထည့်ရမလား။ ထည့်သင့်ပါသည်။ ဆေးစာရင်းတွင် ဆေးညွှန်းပါဆေး၊ OTC ဆေး၊ ဗီတာမင်၊ ဖြည့်စွက်စာနှင့် ဆေးဖက်ဝင်အပင်ထွက်ပစ္စည်းတို့ ပါဝင်သင့်ပါသည်။ အပြန်အလှန်သက်ရောက်မှုနှင့် ထပ်တူဆေးသုံးခြင်းကို စစ်ရာတွင် အရေးပါပါသည်။ စာရင်းကို လက်ရှိအခြေအနေနှင့် ကိုက်ညီအောင် ပြင်ထားပြီး ဆေးအသစ်ထည့်သည့်အခါ ပြပါ။ နေ့စဉ်သုံးသည့်ဆေးသာမက တစ်ခါတစ်ရံသုံးသည့်ဆေးကိုပါ ထည့်ပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "140bcbb5a2e438b4a216790f80c616c3da05b2848e19b6b32fe055892a5405a0",
+      "file": "L09-my-140bcbb5a2e438b4.mp3"
+    },
+    {
+      "id": "L10",
+      "language": "en",
+      "text": "What should I ask during pregnancy or breastfeeding? Tell the pharmacist or prescriber if you are pregnant, planning pregnancy or breastfeeding. Give the exact medicine name and explain why you want to use it. Ask whether that product is suitable for your situation. Do not rely on another person's experience or a general website answer to make the decision.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "3c96bd44edb50b7944c855c23e3a76ea6932e8239ddc42e9786141c0e6c1281c",
+      "file": "L10-en-3c96bd44edb50b79.mp3"
+    },
+    {
+      "id": "L10",
+      "language": "my",
+      "text": "ကိုယ်ဝန်ရှိချိန်နဲ့ နို့တိုက်ချိန် ဘာမေးသင့်သလဲ။ ကိုယ်ဝန်ရှိနေခြင်း၊ ကိုယ်ဝန်စီစဉ်နေခြင်း သို့မဟုတ် နို့တိုက်နေခြင်းကို ဆေးဝါးပညာရှင် သို့မဟုတ် ဆေးညွှန်းပေးသူအား ပြောပါ။ ဆေးအမည်အတိအကျနှင့် သုံးလိုသည့်အကြောင်းကိုလည်း ပြောပါ။ သင့်အခြေအနေအတွက် ထိုဆေးသင့်လျော်မှုကို မေးပါ။ အခြားသူ၏အတွေ့အကြုံ သို့မဟုတ် website အထွေထွေအဖြေကိုသာ အခြေခံ၍ မဆုံးဖြတ်ပါနှင့်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "0c934bdca6dddaba46b79b6ada2b1477eff320f1629cf7112bfdf98d8a3d6bf6",
+      "file": "L10-my-0c934bdca6dddaba.mp3"
+    },
+    {
+      "id": "L11",
+      "language": "en",
+      "text": "What should I tell a pharmacist about a previous reaction? Give the medicine or product name and describe what happened, rather than only saying that it did not suit you. Mention symptoms such as a rash, swelling or stomach upset. This detail helps a professional assess the history. If the name is uncertain, bring the package or your previous records.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "826376641782daf58164f649183f58f1c0d919d0f2ced37b14ca7c280555ee58",
+      "file": "L11-en-826376641782daf5.mp3"
+    },
+    {
+      "id": "L11",
+      "language": "my",
+      "text": "အရင်က ဆေးမတည့်ဖူးရင် ဘာတွေ ပြောပြသင့်သလဲ။ ဆေးမတည့်ဟုသာ မပြောဘဲ ဆေးအမည်နှင့် ဖြစ်ပျက်ခဲ့သည့်လက္ခဏာကို ဖော်ပြပါ။ အဖုထွက်ခြင်း၊ ဖောင်းရောင်ခြင်း သို့မဟုတ် ဗိုက်မအီမသာဖြစ်ခြင်းကဲ့သို့ အချက်များကို ပြောပါ။ အသေးစိတ်အချက်များက ပညာရှင်စစ်ဆေးရာတွင် ကူညီပါသည်။ ဆေးအမည်မသေချာလျှင် မူရင်းဘူး သို့မဟုတ် အရင်မှတ်တမ်းကို ယူသွားပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "a70969e272a6232176b0fadafce49ed022ba8e9111f7b13e080d9b6e1d75abc7",
+      "file": "L11-my-a70969e272a62321.mp3"
+    },
+    {
+      "id": "L12",
+      "language": "en",
+      "text": "Why should older adults review their medicines regularly? Age-related changes and the use of several medicines can affect medicine safety. Regular reviews help a professional check whether the current treatment and instructions remain appropriate. Bring an updated list and mention new symptoms or practical difficulties. Do not change several medicines yourself while waiting for a review.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "e3ea1b509df02a3776fcc20749ce506057d9f248e74bbf04133449f760d36c9b",
+      "file": "L12-en-e3ea1b509df02a37.mp3"
+    },
+    {
+      "id": "L12",
+      "language": "my",
+      "text": "အသက်ကြီးသူတွေ ဆေးစာရင်းကို ဘာကြောင့် ပြန်စစ်သင့်သလဲ။ အသက်အရွယ်ဆိုင်ရာ ပြောင်းလဲမှုနှင့် ဆေးအများအပြား သုံးစွဲခြင်းက ဆေးအသုံးပြုမှုဘေးကင်းရေးကို သက်ရောက်စေနိုင်ပါသည်။ ပုံမှန်ပြန်စစ်ခြင်းက လက်ရှိကုသမှုနှင့် ညွှန်ကြားချက် သင့်လျော်မှုကို စစ်နိုင်စေပါသည်။ လက်ရှိဆေးစာရင်းကို ယူသွားပြီး လက္ခဏာအသစ်နှင့် သုံးစွဲရခက်သည့်အချက်များကို ပြောပါ။ ပြန်စစ်ရန်စောင့်နေစဉ် မိမိဘာသာ ဆေးများကို မပြောင်းပါနှင့်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "d502e1cb89b1fa2e945c18fca3a44eb7147027427d5c5492478194c0d351f488",
+      "file": "L12-my-d502e1cb89b1fa2e.mp3"
+    },
+    {
+      "id": "L13",
+      "language": "en",
+      "text": "What if the label is too small to read? Read the label in good light and use your glasses if needed. If you still cannot read or understand it, ask a pharmacist before taking the medicine. Do not fill in missing words from memory. You can show the exact package and ask for an explanation you can read and follow.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "c3f5af8378c818459c51de80e6c6de1f841ce8ef7fcdbda8ca78ca3cd66b36b8",
+      "file": "L13-en-c3f5af8378c81845.mp3"
+    },
+    {
+      "id": "L13",
+      "language": "my",
+      "text": "အညွှန်းစာလုံးသေးလို့ မဖတ်နိုင်ရင် ဘာလုပ်ရမလဲ။ အလင်းရောင်ကောင်းသောနေရာတွင် ဖတ်ပြီး လိုအပ်ပါက မျက်မှန်သုံးပါ။ မဖတ်နိုင် သို့မဟုတ် မနားလည်သေးလျှင် ဆေးမသောက်မီ ဆေးဝါးပညာရှင်ကို မေးပါ။ မဖတ်ရသောစကားလုံးကို မှတ်ဉာဏ်ဖြင့် မဖြည့်ပါနှင့်။ မူရင်းဘူးကိုပြပြီး မိမိဖတ်နိုင်၊ လိုက်နာနိုင်သည့် ရှင်းလင်းချက်ကို တောင်းပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "66b8ddbb7de0048cbf43f53eb7a173632458cc32746526bbd8a6942f929067f5",
+      "file": "L13-my-66b8ddbb7de0048c.mp3"
+    },
+    {
+      "id": "L14",
+      "language": "en",
+      "text": "What if the label differs from what I was told? If the printed instructions differ from the advice you received, contact the dispensing pharmacy or prescriber for clarification. Do not choose an instruction simply because it seems easier. Explain exactly which wording differs and show the label. Ask for the confirmed instructions to be made clear before following an uncertain change.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "0285048b5ab935250d4e5163872d49094ccf2336c3a17c81ee83f69556e76335",
+      "file": "L14-en-0285048b5ab93525.mp3"
+    },
+    {
+      "id": "L14",
+      "language": "my",
+      "text": "အညွှန်းနဲ့ ပြောထားတဲ့ညွှန်ကြားချက် မတူရင် ဘာလုပ်ရမလဲ။ ပုံနှိပ်ထားသောညွှန်ကြားချက်နှင့် ပြောထားသည့်အချက် မတူပါက ဆေးထုတ်ပေးသောဆေးဆိုင် သို့မဟုတ် ဆေးညွှန်းပေးသူကို ဆက်သွယ်မေးပါ။ လွယ်ကူမည်ထင်သည့်အချက်ကို မိမိဘာသာ မရွေးပါနှင့်။ မတူနေသည့်စာသားကို တိတိကျကျပြောပြီး အညွှန်းကိုပြပါ။ မသေချာသော ပြောင်းလဲမှုကို မလိုက်နာမီ အတည်ပြုထားသော ညွှန်ကြားချက်ကို ရှင်းလင်းစွာ ရယူပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "ba27ab312b50c735e4fcb77b859f66f86c7baa8dd00f93478e14dca4cf8b1353",
+      "file": "L14-my-ba27ab312b50c735.mp3"
+    },
+    {
+      "id": "L15",
+      "language": "en",
+      "text": "Should I check the label each time I take medicine? Checking the label helps you follow the intended instructions rather than relying only on the appearance of a tablet or bottle. Make sure the product and directions are the ones you intend to use. Take time to read in good light. If the instructions are unclear, resolve the question before taking the medicine.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "046a2f81b2076b17845965fd52cd085eec87b5f5842df122e3378f5762b80d72",
+      "file": "L15-en-046a2f81b2076b17.mp3"
+    },
+    {
+      "id": "L15",
+      "language": "my",
+      "text": "ဆေးသောက်တိုင်း အညွှန်းပြန်စစ်သင့်သလား။ အညွှန်းကို ပြန်စစ်ခြင်းက ဆေးပြား သို့မဟုတ် ဘူးပုံစံကိုသာ မမှီခိုဘဲ ညွှန်ကြားချက်အတိုင်း သုံးနိုင်ရန် ကူညီပါသည်။ မိမိသုံးမည့်ဆေးနှင့် ညွှန်ကြားချက် မှန်ကန်မှုကို စစ်ပါ။ အလင်းရောင်ကောင်းသောနေရာတွင် အချိန်ယူဖတ်ပါ။ ညွှန်ကြားချက် မရှင်းလျှင် ဆေးမသောက်မီ မေးမြန်းရှင်းလင်းပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "7e83920b2e4a8ddb1c048a41d3e66e00ac0f12552137b3dcffc2c01720de216c",
+      "file": "L15-my-7e83920b2e4a8ddb.mp3"
+    },
+    {
+      "id": "L16",
+      "language": "en",
+      "text": "How can a caregiver help with medicine instructions? A caregiver can keep an updated medicine list, attend appointments and write down new instructions. Both the person taking medicine and the caregiver should understand the agreed plan. Confirm which medicines are regular and which are used only when needed. Bring questions and the original containers to the next review.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "c0644771de03902b6535cf9854ae19b6f5cb7b0772078cf8b72e8e554cb02309",
+      "file": "L16-en-c0644771de03902b.mp3"
+    },
+    {
+      "id": "L16",
+      "language": "my",
+      "text": "ပြုစုစောင့်ရှောက်သူက ဆေးညွှန်ကြားချက်ကို ဘယ်လိုကူညီနိုင်သလဲ။ ပြုစုစောင့်ရှောက်သူက လက်ရှိဆေးစာရင်းကို ထိန်းထားခြင်း၊ ချိန်းဆိုမှုတွင် လိုက်ပါခြင်းနှင့် ညွှန်ကြားချက်အသစ်ကို ရေးမှတ်ခြင်းဖြင့် ကူညီနိုင်ပါသည်။ ဆေးသောက်သူနှင့် စောင့်ရှောက်သူ နှစ်ဦးလုံး အစီအစဉ်ကို နားလည်သင့်ပါသည်။ နေ့စဉ်သုံးရမည့်ဆေးနှင့် လိုအပ်မှသုံးရမည့်ဆေးကို အတည်ပြုပါ။ နောက်တစ်ကြိမ်ပြန်စစ်ရာတွင် မေးခွန်းများနှင့် မူရင်းဆေးဘူးများကို ယူသွားပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "cb73e53bc493c6088e235061fa4df99d77270654506c49b77b00a79025066b22",
+      "file": "L16-my-cb73e53bc493c608.mp3"
+    },
+    {
+      "id": "L17",
+      "language": "en",
+      "text": "Can I rely only on MediSafe's photo scan? No. The scan is a text-reading aid, not a confirmed medicine identification or a prescription. Blur, glare, small print and damaged packaging can produce missing or incorrect readings. Compare every detected ingredient and strength with the original label. If they disagree, use the package and a pharmacist's help to resolve the uncertainty.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "687d899fbed1f40eb012cfa51dffe5ddda089a1eee5d322f3d1b6968e61def92",
+      "file": "L17-en-687d899fbed1f40e.mp3"
+    },
+    {
+      "id": "L17",
+      "language": "my",
+      "text": "MediSafe ပုံဖတ်ရလဒ်တစ်ခုတည်းကို ယုံလို့ရသလား။ မရပါ။ Scan က စာဖတ်ရန်ကူညီသည့်လုပ်ဆောင်ချက်ဖြစ်ပြီး အတည်ပြုထားသော ဆေးခွဲခြားမှု သို့မဟုတ် ဆေးညွှန်း မဟုတ်ပါ။ ပုံဝါးခြင်း၊ အလင်းပြန်ခြင်း၊ စာသေးခြင်းနှင့် ထုပ်ပိုးမှုပျက်စီးခြင်းကြောင့် မှားဖတ်နိုင်ပါသည်။ ဖတ်ရသော ပါဝင်ပစ္စည်းနှင့် strength တစ်ခုစီကို မူရင်းအညွှန်းနှင့် တိုက်စစ်ပါ။ မကိုက်ညီလျှင် မူရင်းဘူးနှင့် ဆေးဝါးပညာရှင်၏အကူအညီဖြင့် ရှင်းလင်းပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "84c0df4600d18f1e117f34c6670785eaf33119d1104741d3cbdeda74cfb8a5db",
+      "file": "L17-my-84c0df4600d18f1e.mp3"
+    },
+    {
+      "id": "S01",
+      "language": "en",
+      "text": "What does strength mean? Strength describes how much active ingredient is present in a stated unit or quantity. It must be read together with the medicine's identity and dosage form. When comparing products, do not compare the number alone. A tablet and a liquid need their full label information to make the comparison meaningful.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "2c659710b91e6c7e7bc665735dedb51e18a9ca949f101acdfd98bbf82dc8def2",
+      "file": "S01-en-2c659710b91e6c7e.mp3"
+    },
+    {
+      "id": "S01",
+      "language": "my",
+      "text": "Strength ဆိုတာ ဘာလဲ။ Strength ဆိုတာ သတ်မှတ်ထားသော တစ်ယူနစ် သို့မဟုတ် ပမာဏအတွင်း ပါဝင်သော ဆေးပစ္စည်းပမာဏဖြစ်ပါသည်။ ဆေးအမည်နှင့် ဆေးပုံစံကိုပါ တွဲဖတ်ရပါသည်။ ဆေးနှစ်မျိုးနှိုင်းယှဉ်ရာတွင် နံပါတ်တစ်ခုတည်းကို မကြည့်ပါနှင့်။ ဆေးပြားနှင့် ဆေးရည်ကို နှိုင်းယှဉ်မည်ဆိုပါက အညွှန်းအချက်အလက်အပြည့်အစုံ လိုပါသည်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "22171580b2ed27d3641591d7ecbcd77f177cab9e7be4a7e24a60abc092fb5aa1",
+      "file": "S01-my-22171580b2ed27d3.mp3"
+    },
+    {
+      "id": "S02",
+      "language": "en",
+      "text": "What does dose mean? Dose is the amount you have been instructed to take on a particular occasion. Understanding the plan also requires knowing how often and how long to use the medicine. Ask the pharmacist to explain the amount and timing in practical terms. Repeat the instructions back if you are unsure that you understood them.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "628a88fe38277b89e034e95b786c0471ac3f9ae4a27c7f12ff8a28d7dccaf483",
+      "file": "S02-en-628a88fe38277b89.mp3"
+    },
+    {
+      "id": "S02",
+      "language": "my",
+      "text": "Dose ဆိုတာ ဘာလဲ။ Dose ဆိုတာ တစ်ကြိမ်အသုံးပြုရန် ညွှန်ကြားထားသော ပမာဏဖြစ်ပါသည်။ အစီအစဉ်ကို နားလည်ရန် ဘယ်နှကြိမ်နှင့် ဘယ်နှရက်သုံးရမည်ကိုပါ သိရပါမည်။ ပမာဏနှင့် အချိန်ကို လက်တွေ့လိုက်နာနိုင်သည့်ပုံစံဖြင့် ဆေးဝါးပညာရှင်အား ရှင်းပြခိုင်းပါ။ နားလည်မှုမသေချာလျှင် မိမိနားလည်ထားသည့်အတိုင်း ပြန်ပြော၍ အတည်ပြုပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "17a171502dfdb736e60329ba00df7d8b76f4496951e34ea9cad744fd6ec24035",
+      "file": "S02-my-17a171502dfdb736.mp3"
+    },
+    {
+      "id": "S03",
+      "language": "en",
+      "text": "Does 500 mg tell me how many tablets to take? No. The strength printed on a package is not, by itself, a personal dosing instruction. Your treatment plan must specify the amount and schedule appropriate to you. Follow the prescription or applicable directions. Do not increase or reduce the number of tablets simply because another product has a different strength.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "0f45292e164674fcb998e00d826a38fb31de8fd49cac36bd3595f97cca266fb0",
+      "file": "S03-en-0f45292e164674fc.mp3"
+    },
+    {
+      "id": "S03",
+      "language": "my",
+      "text": "500 mg သိရင် ဘယ်နှပြားသောက်ရမလဲ သိပြီလား။ မသိသေးပါ။ ဘူးပေါ်ရှိ strength တစ်ခုတည်းက သင့်အတွက် သောက်ရန်ညွှန်ကြားချက် မဟုတ်ပါ။ သင့်ကုသမှုအစီအစဉ်တွင် သင့်လျော်သော ပမာဏနှင့် အချိန်စာရင်း သတ်မှတ်ထားရပါမည်။ ဆေးညွှန်း သို့မဟုတ် သက်ဆိုင်ရာညွှန်ကြားချက်ကို လိုက်နာပါ။ အခြားဆေးတစ်မျိုး၏ strength ကွဲနေသောကြောင့် မိမိဘာသာ ဆေးပြားအရေအတွက်ကို မတိုးမလျှော့ပါနှင့်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "562fc4b74c4c91425808f31fdd5f2d008acf6de836823ea44d56368fabc39081",
+      "file": "S03-my-562fc4b74c4c9142.mp3"
+    },
+    {
+      "id": "S04",
+      "language": "en",
+      "text": "How do I read a liquid medicine's measurement instructions? Check the prescribed volume and the units on the measuring device. The device markings must match the units used in your instructions. If the label and device use different units, ask a pharmacist to clarify them before measuring. Do not guess the correct line on a syringe or cup.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "cea3628c7d6edaf94c8221b939387e1d69029fce1b164ae4992d435990d66b5d",
+      "file": "S04-en-cea3628c7d6edaf9.mp3"
+    },
+    {
+      "id": "S04",
+      "language": "my",
+      "text": "ဆေးရည်တိုင်းတာသည့် ညွှန်ကြားချက်ကို ဘယ်လိုဖတ်ရမလဲ။ သောက်ရန်ညွှန်ကြားထားသော အရည်ပမာဏနှင့် တိုင်းကိရိယာပေါ်ရှိ ယူနစ်ကို စစ်ပါ။ ကိရိယာ၏ အမှတ်အသားနှင့် ညွှန်ကြားချက်၏ ယူနစ် ကိုက်ညီရပါမည်။ အညွှန်းနှင့် ကိရိယာတွင် ယူနစ်မတူလျှင် မတိုင်းမီ ဆေးဝါးပညာရှင်ကို ရှင်းပြခိုင်းပါ။ Syringe သို့မဟုတ် ခွက်ပေါ်ရှိ လိုင်းကို မခန့်မှန်းပါနှင့်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "2418b76f2627f138081ea1e1cb23c91b955bd7cca8e09f83e783057b4cbf15a4",
+      "file": "S04-my-2418b76f2627f138.mp3"
+    },
+    {
+      "id": "S05",
+      "language": "en",
+      "text": "Can I use a kitchen spoon for liquid medicine? Use a suitable medicine-measuring device rather than an ordinary kitchen spoon. Household spoons are not a reliable way to measure a prescribed liquid amount. Use the supplied device or ask a pharmacist for an appropriate one. Check the markings carefully each time, especially when measuring a small volume.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "2b9456b921566086d144b7c7530a26263926b1704660edde510ee33a872b489f",
+      "file": "S05-en-2b9456b921566086.mp3"
+    },
+    {
+      "id": "S05",
+      "language": "my",
+      "text": "အိမ်သုံးဇွန်းနဲ့ ဆေးရည်တိုင်းလို့ရသလား။ အိမ်သုံးဇွန်းအစား ဆေးရည်တိုင်းရန် သင့်လျော်သောကိရိယာကို သုံးပါ။ အိမ်သုံးဇွန်းက ညွှန်ကြားထားသော အရည်ပမာဏကို ယုံကြည်စိတ်ချစွာ မတိုင်းပေးနိုင်ပါ။ ပါလာသောကိရိယာကို သုံးပါ သို့မဟုတ် သင့်လျော်သည့်ကိရိယာကို ဆေးဝါးပညာရှင်ဆီ တောင်းပါ။ အထူးသဖြင့် ပမာဏနည်းနည်းတိုင်းရာတွင် အမှတ်အသားကို သေချာစစ်ပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "23e55c44d866bac29eb431f9b32890f259baefc0246a1a891aade9702fb12c0d",
+      "file": "S05-my-23e55c44d866bac2.mp3"
+    },
+    {
+      "id": "S06",
+      "language": "en",
+      "text": "What if I cannot read the marks on the dosing cup or syringe? Do not estimate the volume using faded or unreadable markings. Accurate liquid dosing depends on a device with clear measurements that match the instructions. Ask a pharmacist for a replacement or a demonstration. Keep the medicine and its measuring device together so that another product's device is not used by mistake.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "00a319291422cc494b4d19ce81c0fbe9d131ffc59fa5d833602d2d17961c201e",
+      "file": "S06-en-00a319291422cc49.mp3"
+    },
+    {
+      "id": "S06",
+      "language": "my",
+      "text": "ဆေးတိုင်းခွက် သို့မဟုတ် syringe အမှတ်အသား မဖတ်ရရင် ဘာလုပ်ရမလဲ။ ပျက်နေသော သို့မဟုတ် မဖတ်ရသော အမှတ်အသားကို ကြည့်၍ မခန့်မှန်းပါနှင့်။ ဆေးရည်ကို မှန်ကန်စွာတိုင်းရန် ညွှန်ကြားချက်နှင့် ကိုက်ညီသော ရှင်းလင်းသည့်အမှတ်အသား လိုပါသည်။ ကိရိယာအစားထိုးရန် သို့မဟုတ် တိုင်းနည်းပြသရန် ဆေးဝါးပညာရှင်ကို မေးပါ။ အခြားဆေး၏ကိရိယာနှင့် မမှားစေရန် ဆေးနှင့် သက်ဆိုင်ရာကိရိယာကို တွဲထားပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "9620b148d0484721aadac369ae8f5b7cb6c33e76f2b67c32565a29375d1fc6b5",
+      "file": "S06-my-9620b148d0484721.mp3"
+    },
+    {
+      "id": "S07",
+      "language": "en",
+      "text": "Can I split a tablet to change the dose? Ask a pharmacist or prescriber before splitting a tablet. Not every tablet is suitable, and a visible line alone is not enough to decide that splitting is appropriate. Check the exact product's instructions. Do not assume that another manufacturer's tablet can be split merely because a previous version could be.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "5e6aa36214139691ff422c0901af9f28e10dd179262ef89847b377f499e015d5",
+      "file": "S07-en-5e6aa36214139691.mp3"
+    },
+    {
+      "id": "S07",
+      "language": "my",
+      "text": "ပမာဏပြောင်းဖို့ ဆေးပြားကို ခွဲလို့ရသလား။ ဆေးပြားမခွဲမီ ဆေးဝါးပညာရှင် သို့မဟုတ် ဆေးညွှန်းပေးသူကို မေးပါ။ ဆေးပြားတိုင်း ခွဲရန်မသင့်ပါ။ အလယ်မျဉ်းရှိခြင်းတစ်ခုတည်းနှင့် ခွဲနိုင်သည်ဟု မဆုံးဖြတ်ပါနှင့်။ သုံးမည့်ဆေးအတိအကျ၏ ညွှန်ကြားချက်ကို စစ်ပါ။ အရင်ထုတ်လုပ်သူ၏ဆေးကို ခွဲနိုင်ခဲ့သောကြောင့် အခြားထုတ်လုပ်သူ၏ဆေးကိုလည်း ခွဲနိုင်မည်ဟု မယူဆပါနှင့်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "1323c52b9dfd9680f6c9ed3fdd51833e4c3e26a52d30dea055c2af8f54fa82a6",
+      "file": "S07-my-1323c52b9dfd9680.mp3"
+    },
+    {
+      "id": "S08",
+      "language": "en",
+      "text": "Can I crush tablets or open capsules? Some medicines lose important release or protective properties when crushed or opened. Modified-release and certain coated products need particular care. Ask a pharmacist to check the exact product before altering it. A medicine's name or appearance alone cannot establish whether crushing or opening is suitable.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "25b9731918da88295e824ce4f4f71d6f0786f4766b10bc98691012a97952e132",
+      "file": "S08-en-25b9731918da8829.mp3"
+    },
+    {
+      "id": "S08",
+      "language": "my",
+      "text": "ဆေးပြားကြိတ်ခြင်း၊ capsule ဖွင့်ခြင်း လုပ်လို့ရသလား။ အချို့ဆေးများကို ကြိတ်ခြင်း သို့မဟုတ် ဖွင့်ခြင်းကြောင့် ဆေးထွက်နှုန်းနှင့် အကာအကွယ်ဂုဏ်သတ္တိများ ပျက်စီးနိုင်ပါသည်။ Modified-release နှင့် အချို့အလွှာဖုံးဆေးများကို အထူးသတိပြုရပါမည်။ ဆေးပုံစံမပြောင်းမီ သုံးမည့်ဆေးအတိအကျကို ဆေးဝါးပညာရှင်အား စစ်ခိုင်းပါ။ အမည် သို့မဟုတ် ပုံစံတစ်ခုတည်းဖြင့် ကြိတ်နိုင်၊ ဖွင့်နိုင်သည်ဟု မသတ်မှတ်နိုင်ပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "ebdc26694dee103e5b73452f2a11e5835dba2f0e73bad6da089045a8ab8616bb",
+      "file": "S08-my-ebdc26694dee103e.mp3"
+    },
+    {
+      "id": "S09",
+      "language": "en",
+      "text": "What if I have trouble swallowing pills? Tell a pharmacist about the difficulty. A suitable alternative formulation, such as a liquid or dissolvable product, may be available depending on the medicine. Do not crush or open the product without advice. If swallowing food or drink is also difficult, seek medical assessment rather than trying pill-swallowing techniques yourself.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "e219492ba497cebd2fddc657ec3716dcc727b2cb72fe378862aa4205ab65df84",
+      "file": "S09-en-e219492ba497cebd.mp3"
+    },
+    {
+      "id": "S09",
+      "language": "my",
+      "text": "ဆေးပြားမျိုချရခက်ရင် ဘာလုပ်ရမလဲ။ မျိုချရခက်သည့်အခြေအနေကို ဆေးဝါးပညာရှင်အား ပြောပါ။ ဆေးအမျိုးအစားအလိုက် ဆေးရည် သို့မဟုတ် ပျော်ဝင်ဆေးကဲ့သို့ သင့်လျော်သော အခြားပုံစံ ရှိနိုင်ပါသည်။ အကြံဉာဏ်မရဘဲ ဆေးကို မကြိတ်၊ မဖွင့်ပါနှင့်။ အစားအစာနှင့် ရေပါ မျိုချရခက်လျှင် မိမိဘာသာ မျိုချနည်းစမ်းမည့်အစား ဆေးဘက်ဆိုင်ရာစစ်ဆေးမှု ရယူပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "ec6182b56df69492b771300e556586f1e33bd0956e1e626e943378efc96bc318",
+      "file": "S09-my-ec6182b56df69492.mp3"
+    },
+    {
+      "id": "S10",
+      "language": "en",
+      "text": "What should I do if I miss a dose? Missed-dose advice depends on the medicine and how late the dose is. Check the patient leaflet or ask a pharmacist instead of applying one rule to every medicine. Do not automatically double the next dose. Some medicines need prompt specialist advice, so provide the exact name, usual schedule and time of the missed dose.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "e9c0859855606348b88e5bf76e8bce668216f7cd8934c1371cee01fce7c481f8",
+      "file": "S10-en-e9c0859855606348.mp3"
+    },
+    {
+      "id": "S10",
+      "language": "my",
+      "text": "ဆေးသောက်ဖို့ မေ့သွားရင် ဘာလုပ်ရမလဲ။ မေ့သောက်သွားသည့်အခါ လုပ်ရမည့်အရာက ဆေးအမျိုးအစားနှင့် နောက်ကျချိန်ပေါ် မူတည်ပါသည်။ ဆေးတိုင်းကို စည်းမျဉ်းတစ်မျိုးတည်း မသုံးဘဲ အညွှန်းစာရွက်ကို စစ်ပါ သို့မဟုတ် ဆေးဝါးပညာရှင်ကို မေးပါ။ နောက်တစ်ကြိမ်ပမာဏကို မိမိဘာသာ နှစ်ဆမသောက်ပါနှင့်။ အချို့ဆေးများအတွက် အထူးပညာရှင်အကြံဉာဏ် အမြန်လိုနိုင်သဖြင့် ဆေးအမည်၊ ပုံမှန်အချိန်နှင့် မေ့သောက်ချိန်ကို တိတိကျကျ ပြောပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "8f6f003d247fa97bfaca6e66ef52540e282924974ee943ad597ea91480cd26a2",
+      "file": "S10-my-8f6f003d247fa97b.mp3"
+    },
+    {
+      "id": "S11",
+      "language": "en",
+      "text": "Can I take more if symptoms have not improved? Do not exceed the applicable instructions to try to obtain a stronger effect. More medicine can increase harm without giving the improvement you expect. Check the label's limits and advice about persistent symptoms. Ask a pharmacist or clinician when symptoms continue rather than changing the amount or frequency yourself.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "3819a71e4eb3904ac7af6ee7e21e7ff80764d812fc9e003e4c5521be297673dc",
+      "file": "S11-en-3819a71e4eb3904a.mp3"
+    },
+    {
+      "id": "S11",
+      "language": "my",
+      "text": "မသက်သာသေးလို့ ပမာဏတိုးသောက်လို့ရသလား။ ပိုသက်သာစေရန် ရည်ရွယ်ပြီး ညွှန်ကြားချက်ထက် မတိုးသောက်ပါနှင့်။ ဆေးပိုသောက်ခြင်းက မျှော်လင့်သည့်အကျိုးမရဘဲ အန္တရာယ်ပိုများစေနိုင်ပါသည်။ အညွှန်းပါ ကန့်သတ်ချက်နှင့် လက္ခဏာဆက်ရှိလျှင် လုပ်ရမည့်အချက်ကို စစ်ပါ။ ပမာဏ သို့မဟုတ် အကြိမ်ရေကို မိမိဘာသာပြောင်းမည့်အစား ဆေးဝါးပညာရှင် သို့မဟုတ် ဆရာဝန်ကို မေးပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "5209dd9c21c65021cb895520234db950dd2e9387e67a690361c8ef220d822e75",
+      "file": "S11-my-5209dd9c21c65021.mp3"
+    },
+    {
+      "id": "S12",
+      "language": "en",
+      "text": "Can I estimate a child's dose from an adult dose? Do not estimate by simply giving a fraction of an adult dose. Children's instructions depend on the exact product and can involve age or weight restrictions. Read the child-specific directions and use the correct measuring device. If the child is outside the stated instructions or you are unsure, ask a qualified professional.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "30fedcd6d99d1a5c988746340112f8c5c062455f7619cbd7bbe48cdd46426630",
+      "file": "S12-en-30fedcd6d99d1a5c.mp3"
+    },
+    {
+      "id": "S12",
+      "language": "my",
+      "text": "လူကြီးပမာဏကနေ ကလေးပမာဏ ခန့်မှန်းလို့ရသလား။ လူကြီးပမာဏ၏ တစ်စိတ်တစ်ပိုင်းပေးခြင်းဖြင့် မခန့်မှန်းပါနှင့်။ ကလေးညွှန်ကြားချက်က ဆေးအတိအကျပေါ် မူတည်ပြီး အသက် သို့မဟုတ် ကိုယ်အလေးချိန်ကန့်သတ်ချက် ပါနိုင်ပါသည်။ ကလေးအတွက် ညွှန်ကြားချက်ကို ဖတ်ပြီး မှန်ကန်သောတိုင်းကိရိယာကို သုံးပါ။ ညွှန်ကြားချက်တွင် ကလေး၏အခြေအနေ မပါလျှင် သို့မဟုတ် မသေချာလျှင် ပညာရှင်ကို မေးပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "a57288b3583035e1e14028a1c65886e86d2379432c2be4d32993b982628dd743",
+      "file": "S12-my-a57288b3583035e1.mp3"
+    },
+    {
+      "id": "S13",
+      "language": "en",
+      "text": "Should I check food and alcohol instructions? Yes. Food, drinks and alcohol can affect some medicines or their risks. Instructions are product-specific, so do not assume that all medicines can be taken in the same way. Read the label and ask a pharmacist about restrictions for your exact product. Mention your usual drinks and other medicines when asking.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "a9c7601e1adb82a6f7ee1c1c8b468d627ea33e3e68cfa1a4799ded928af6f78e",
+      "file": "S13-en-a9c7601e1adb82a6.mp3"
+    },
+    {
+      "id": "S13",
+      "language": "my",
+      "text": "အစားအစာနဲ့ အရက်ဆိုင်ရာ ညွှန်ကြားချက်ကို စစ်ရမလား။ စစ်သင့်ပါသည်။ အစားအစာ၊ သောက်စရာနှင့် အရက်က အချို့ဆေး၏ အာနိသင် သို့မဟုတ် အန္တရာယ်ကို သက်ရောက်စေနိုင်ပါသည်။ ဆေးအလိုက် ညွှန်ကြားချက်ကွဲသဖြင့် ဆေးအားလုံးကို တူညီစွာသုံးနိုင်မည်ဟု မယူဆပါနှင့်။ အညွှန်းကို ဖတ်ပြီး သုံးမည့်ဆေးအတွက် ကန့်သတ်ချက်ကို ဆေးဝါးပညာရှင်အား မေးပါ။ ပုံမှန်သောက်သည့်အရာနှင့် အခြားဆေးများကိုပါ ပြောပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "30fb96a72b1b27ab80ea244b994f0191ac2148ef46395804275e9f11f9ed89f9",
+      "file": "S13-my-30fb96a72b1b27ab.mp3"
+    },
+    {
+      "id": "S14",
+      "language": "en",
+      "text": "Can I stop or change a prescribed medicine myself? Discuss changes with the prescriber or pharmacist rather than stopping, restarting or changing the amount on your own. The appropriate plan depends on the medicine and why it was prescribed. Explain any side effects, cost concerns or practical problems. Ask for a clear revised plan if a change is needed.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "c65ced7acb7c71862ef0d69803bcc4bf777f2314f90b4d23c787006065f882d4",
+      "file": "S14-en-c65ced7acb7c7186.mp3"
+    },
+    {
+      "id": "S14",
+      "language": "my",
+      "text": "ဆေးညွှန်းပါဆေးကို မိမိဘာသာ ရပ်ခြင်း၊ ပြောင်းခြင်း လုပ်လို့ရသလား။ မိမိဘာသာ ရပ်ခြင်း၊ ပြန်စခြင်း သို့မဟုတ် ပမာဏပြောင်းခြင်းအစား ဆေးညွှန်းပေးသူ သို့မဟုတ် ဆေးဝါးပညာရှင်နှင့် ဆွေးနွေးပါ။ သင့်လျော်သောအစီအစဉ်က ဆေးနှင့် သုံးစွဲရသည့်အကြောင်းပေါ် မူတည်ပါသည်။ ဘေးထွက်လက္ခဏာ၊ ကုန်ကျစရိတ် သို့မဟုတ် သုံးစွဲရခက်သည့်အချက်ကို ရှင်းပြပါ။ ပြောင်းလဲရန်လိုလျှင် ညွှန်ကြားချက်အသစ်ကို ရှင်းလင်းစွာ ရယူပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "e24ab8283336fcc268bff4f76051e86cd16618a06daea23efc2cc57471094bbd",
+      "file": "S14-my-e24ab8283336fcc2.mp3"
+    },
+    {
+      "id": "S15",
+      "language": "en",
+      "text": "What does as needed or PRN mean? It means the medicine is intended for specified symptoms or situations rather than necessarily being taken on a fixed daily schedule. It still requires clear instructions. Confirm what symptom it is for, how much may be used, the minimum interval and any limit. A reminder app should not turn an as-needed instruction into automatic regular dosing.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "a11603a852f805730dc03bfd736dfba927e8bb60cbfedad5f047e1971964cf13",
+      "file": "S15-en-a11603a852f80573.mp3"
+    },
+    {
+      "id": "S15",
+      "language": "my",
+      "text": "လိုအပ်မှသုံးရန် သို့မဟုတ် PRN ဆိုတာ ဘာလဲ။ သတ်မှတ်ထားသော လက္ခဏာ သို့မဟုတ် အခြေအနေရှိမှ သုံးရန်ဆိုလိုပြီး နေ့စဉ်အချိန်မှန်သောက်ရမည်ဟု မဆိုလိုပါ။ သို့သော် ရှင်းလင်းသောညွှန်ကြားချက် လိုပါသည်။ ဘယ်လက္ခဏာအတွက်၊ ဘယ်လောက်သုံးရမည်၊ အနည်းဆုံးဘယ်လောက်ခြားရမည်နှင့် ကန့်သတ်ချက်ကို အတည်ပြုပါ။ သတိပေး app ကြောင့် လိုအပ်မှသုံးရမည့်ဆေးကို ပုံမှန်သောက်ဆေးအဖြစ် မပြောင်းပါနှင့်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "e344f94d741cd4f9e8ce58a11e244e5cecfa579e6d9d927a0d0f992ea531de86",
+      "file": "S15-my-e344f94d741cd4f9.mp3"
+    },
+    {
+      "id": "S16",
+      "language": "en",
+      "text": "How should I record a changed medicine schedule? Write down the confirmed new instructions and make sure everyone helping with the medicines understands them. Distinguish the new plan from an old note or reminder. Update your records after the professional has confirmed the change. Recording a schedule helps organise care, but it does not itself authorise a treatment change.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "c982e2144fe667d9297d0045db6a5a3a2a6b9ae85ffc9987712999bab667fb5d",
+      "file": "S16-en-c982e2144fe667d9.mp3"
+    },
+    {
+      "id": "S16",
+      "language": "my",
+      "text": "ဆေးသောက်အချိန်စာရင်း ပြောင်းလျှင် ဘယ်လိုမှတ်သင့်သလဲ။ အတည်ပြုထားသော ညွှန်ကြားချက်အသစ်ကို ရေးမှတ်ပြီး ဆေးသောက်ရာတွင် ကူညီသူအားလုံး နားလည်စေပါ။ အစီအစဉ်အသစ်နှင့် အရင်မှတ်စု သို့မဟုတ် သတိပေးချက်ဟောင်းကို ရှင်းလင်းစွာ ခွဲထားပါ။ ပညာရှင်အတည်ပြုပြီးမှ မှတ်တမ်းကို ပြင်ပါ။ အချိန်စာရင်းမှတ်ခြင်းက စနစ်တကျဖြစ်ရန် ကူညီသော်လည်း ကုသမှုပြောင်းရန် ခွင့်ပြုချက်မဟုတ်ပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "2fc4c122bc36de2ac98c98f4d3ae39071304a6f68a719c276ca9035b9faf43b8",
+      "file": "S16-my-2fc4c122bc36de2a.mp3"
+    },
+    {
+      "id": "S17",
+      "language": "en",
+      "text": "Does a repeated MediSafe reminder mean another dose? No. A repeated reminder can refer to the same scheduled dose. It is not a new prescription and does not increase the amount you should take. Check the scheduled time and your taken record before acting. Mark a dose taken only after taking it; the reminder system cannot independently verify that you swallowed the medicine.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "22fed202de21aa394f0a0f0a419a25a4e8ce45ff769b074f292f77b459e6caec",
+      "file": "S17-en-22fed202de21aa39.mp3"
+    },
+    {
+      "id": "S17",
+      "language": "my",
+      "text": "MediSafe သတိပေးချက် ထပ်ဝင်ရင် နောက်တစ်ကြိမ် ထပ်သောက်ရမလား။ မဟုတ်ပါ။ ထပ်ဝင်သောသတိပေးချက်က သတ်မှတ်ထားသော တစ်ကြိမ်စာကိုပင် ပြန်သတိပေးခြင်း ဖြစ်နိုင်ပါသည်။ ဆေးညွှန်းအသစ်မဟုတ်သဖြင့် သောက်ရမည့်ပမာဏ မတိုးပါ။ ဆောင်ရွက်မီ သတ်မှတ်ချိန်နှင့် သောက်ပြီးမှတ်တမ်းကို စစ်ပါ။ အမှန်တကယ်သောက်ပြီးမှ သောက်ပြီးမှတ်ပါ။ စနစ်က သင်ဆေးမျိုချပြီးကြောင်း ကိုယ်တိုင်စစ်ဆေးအတည်မပြုနိုင်ပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "9b0b5e5cef90322f1bd29df33f76741d76481436b424f1cba9a599e11628302b",
+      "file": "S17-my-9b0b5e5cef90322f.mp3"
+    },
+    {
+      "id": "E01",
+      "language": "en",
+      "text": "What is an expiry date? The expiry date marks the manufacturer's stated shelf life under the required storage conditions. It is an important part of deciding whether a medicine should still be used. Do not use medicine after expiry. Correct storage also matters: a date in the future does not guarantee that a badly stored product remains suitable.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "1bba9770ba0161e70acad28cb30bbf48905c63c1739332ae6b75ab69f4f03754",
+      "file": "E01-en-1bba9770ba0161e7.mp3"
+    },
+    {
+      "id": "E01",
+      "language": "my",
+      "text": "Expiry date ဆိုတာ ဘာလဲ။ Expiry date ဆိုတာ သတ်မှတ်ထားသော သိမ်းဆည်းအခြေအနေအောက်တွင် ထုတ်လုပ်သူဖော်ပြထားသည့် ဆေးသက်တမ်းကုန်ဆုံးရက်ဖြစ်ပါသည်။ ဆေးကို ဆက်သုံးသင့်မှု ဆုံးဖြတ်ရာတွင် အရေးပါပါသည်။ သက်တမ်းကုန်ပြီးသောဆေးကို မသုံးပါနှင့်။ မှန်ကန်စွာသိမ်းခြင်းလည်း အရေးကြီးသဖြင့် ရက်မကုန်သေးခြင်းက မှားယွင်းစွာသိမ်းထားသောဆေး သင့်လျော်နေဆဲဟု အာမမခံပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "76b9f6376cee90761fbcc3c3d6ef40d79ac949748265a94d3cddcb10b28130e4",
+      "file": "E01-my-76b9f6376cee9076.mp3"
+    },
+    {
+      "id": "E02",
+      "language": "en",
+      "text": "Where can I find EXP? Look on the label, bottle or outer carton. The date may be printed or stamped and may appear after EXP. Read the complete marking rather than a partial number. Keep the packaging available so that a pharmacist can help if the print is faint or the date is unclear.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "ce79969784191b064be81399300940e6b49b209c504395f0b385867401947c71",
+      "file": "E02-en-ce79969784191b06.mp3"
+    },
+    {
+      "id": "E02",
+      "language": "my",
+      "text": "EXP ရက်စွဲကို ဘယ်မှာရှာရမလဲ။ အညွှန်း၊ ဆေးဘူး သို့မဟုတ် ဘူးခွံပေါ်တွင် ရှာပါ။ ရက်စွဲကို ပုံနှိပ်ထားခြင်း သို့မဟုတ် တံဆိပ်နှိပ်ထားခြင်း ဖြစ်နိုင်ပြီး EXP နောက်တွင် ပါနိုင်ပါသည်။ နံပါတ်တစ်စိတ်တစ်ပိုင်းသာ မဖတ်ဘဲ အမှတ်အသားအပြည့်အစုံကို ကြည့်ပါ။ စာမှိန်ခြင်း သို့မဟုတ် ရက်စွဲမရှင်းခြင်းရှိပါက ဆေးဝါးပညာရှင် ကူညီနိုင်ရန် မူရင်းထုပ်ပိုးမှုကို ထိန်းထားပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "deff3de503db0c8959beacf05bf4d8e4cc1f1d1e67ba67d1bf626f64d5a9676e",
+      "file": "E02-my-deff3de503db0c89.mp3"
+    },
+    {
+      "id": "E03",
+      "language": "en",
+      "text": "What should I do with expired or unwanted medicine? Keep it separate from medicines still in use and arrange suitable disposal. Local pharmacy or medicine-return options can differ between countries and communities. Ask a local pharmacist which service is available. Follow product-specific and local disposal instructions rather than assuming that a US disposal programme is available where you live.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "f420e3429f41c33f935bf4ea435e3681ce60cf5543c9414415cd2b796ba03946",
+      "file": "E03-en-f420e3429f41c33f.mp3"
+    },
+    {
+      "id": "E03",
+      "language": "my",
+      "text": "သက်တမ်းကုန် သို့မဟုတ် မသုံးတော့တဲ့ဆေးကို ဘယ်လိုလုပ်ရမလဲ။ လက်ရှိသုံးနေသောဆေးများနှင့် ခွဲထားပြီး သင့်လျော်စွာ စွန့်ပစ်ရန် စီစဉ်ပါ။ ဆေးပြန်လက်ခံသည့်ဝန်ဆောင်မှုက နိုင်ငံနှင့် ဒေသအလိုက် ကွဲနိုင်ပါသည်။ မည်သည့်ဝန်ဆောင်မှုရှိသည်ကို ဒေသခံဆေးဝါးပညာရှင်ထံ မေးပါ။ အမေရိကန်ဝန်ဆောင်မှု မိမိဒေသတွင်လည်းရှိမည်ဟု မယူဆဘဲ ဆေးအလိုက်နှင့် ဒေသအလိုက် ညွှန်ကြားချက်ကို လိုက်နာပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "12d5ef3c1a5924f6726d7236ce66b7396e498e0f498bd750c157ed7648035204",
+      "file": "E03-my-12d5ef3c1a5924f6.mp3"
+    },
+    {
+      "id": "E04",
+      "language": "en",
+      "text": "It looks normal after expiry. Can I still use it? A normal appearance does not establish that an expired medicine remains safe or effective. Changes that matter are not always visible. Do not use its colour, smell or intact packaging as a reason to ignore the expiry date. Obtain a suitable replacement and ask about safe disposal of the expired supply.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "ea8628ba69e5750a423b49cc54f6bf8204c5eeaf3cc73a36ffde17dc34f6c267",
+      "file": "E04-en-ea8628ba69e5750a.mp3"
+    },
+    {
+      "id": "E04",
+      "language": "my",
+      "text": "ရက်ကျော်ပေမဲ့ ပုံမှန်လိုပဲရှိရင် သုံးလို့ရသလား။ ပုံမှန်ပုံစံရှိခြင်းက သက်တမ်းကုန်ဆေး ဘေးကင်းပြီး အာနိသင်ရှိနေဆဲဟု မသတ်မှတ်နိုင်ပါ။ အရေးပါသောပြောင်းလဲမှုများကို မျက်စိဖြင့် အမြဲမမြင်နိုင်ပါ။ အရောင်၊ အနံ့ သို့မဟုတ် ဘူးခွံမပျက်ခြင်းကို အကြောင်းပြ၍ ကုန်ဆုံးရက်ကို မလျစ်လျူရှုပါနှင့်။ သင့်လျော်သောဆေးအသစ်ရယူပြီး ဆေးဟောင်းစွန့်ပစ်နည်းကို မေးပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "c42ad5fa47a0625e0689cb1bd0d8025c4d7c82c27b8c45e82ba43431cc9425ab",
+      "file": "E04-my-c42ad5fa47a0625e.mp3"
+    },
+    {
+      "id": "E05",
+      "language": "en",
+      "text": "How do I find the correct storage instructions? Read the storage information on the package, pharmacy label and accompanying leaflet. Do not assume that every medicine can be kept in the same place. If the wording is unclear, ask the pharmacy about the exact product. Keep the instructions with the medicine so that other household members can follow the same requirements.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "a7a3321e0686f5039220c16e6bc8d0263496bd9b4cd84b61b3053731a5caae1c",
+      "file": "E05-en-a7a3321e0686f503.mp3"
+    },
+    {
+      "id": "E05",
+      "language": "my",
+      "text": "မှန်ကန်တဲ့ သိမ်းဆည်းနည်းကို ဘယ်မှာကြည့်ရမလဲ။ ဘူးခွံ၊ ဆေးဆိုင်အညွှန်းနှင့် တွဲပါစာရွက်ရှိ သိမ်းဆည်းအချက်အလက်ကို ဖတ်ပါ။ ဆေးအားလုံးကို တစ်နေရာတည်းတွင် သိမ်းနိုင်မည်ဟု မယူဆပါနှင့်။ စာသားမရှင်းလျှင် ဆေးအတိအကျအတွက် ဆေးဆိုင်ကို မေးပါ။ အိမ်သားများလည်း တူညီသောညွှန်ကြားချက်ကို လိုက်နာနိုင်ရန် အချက်အလက်ကို ဆေးနှင့်အတူ ထားပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "8ee34639800e326bcabcafb27718e8dff1b44ea7da25d99ea0660a03612f63c8",
+      "file": "E05-my-8ee34639800e326b.mp3"
+    },
+    {
+      "id": "E06",
+      "language": "en",
+      "text": "Where should I keep medicines at home? Follow the product's storage requirements. Many medicines need protection from heat and moisture, but special requirements must be checked for the exact medicine. Choose a location that meets the label instructions and is inaccessible to children. A convenient location is not suitable if it exposes the medicine to damaging conditions.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "ced0696698d1d23aea07e6e8000a43a57d32e1e0db4dc61c77c1a352799ede57",
+      "file": "E06-en-ced0696698d1d23a.mp3"
+    },
+    {
+      "id": "E06",
+      "language": "my",
+      "text": "အိမ်မှာ ဆေးကို ဘယ်မှာသိမ်းရမလဲ။ ဆေး၏သိမ်းဆည်းညွှန်ကြားချက်ကို လိုက်နာပါ။ ဆေးအများအပြားကို အပူနှင့် အစိုဓာတ်မှ ကာကွယ်ရသော်လည်း အထူးလိုအပ်ချက်ကို ဆေးအတိအကျအလိုက် စစ်ရပါမည်။ အညွှန်းနှင့်ကိုက်ညီပြီး ကလေးလက်လှမ်းမမီသောနေရာ ရွေးပါ။ လွယ်ကူသောနေရာဖြစ်သော်လည်း ဆေးပျက်စီးစေနိုင်သည့်အခြေအနေရှိပါက မသင့်လျော်ပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "2089d4c37e01c6a55733e671d54426e436d19bec5d9ee6c1c3f12f9ecfa76565",
+      "file": "E06-my-2089d4c37e01c6a5.mp3"
+    },
+    {
+      "id": "E07",
+      "language": "en",
+      "text": "Is a bathroom cabinet suitable? Bathroom heat and moisture can damage medicines, including tablets and capsules. A closed cabinet does not necessarily protect them from those conditions. Use a location that meets the product's storage instructions instead. Consider the environment around the storage place, not only whether the container is neatly arranged.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "aa1fafe5aef6b4e840ee30940976547921db1a15a75652147a16e41d49d6984c",
+      "file": "E07-en-aa1fafe5aef6b4e8.mp3"
+    },
+    {
+      "id": "E07",
+      "language": "my",
+      "text": "ရေချိုးခန်းထဲက ဗီရိုမှာ ဆေးထားသင့်သလား။ ရေချိုးခန်း၏ အပူနှင့် အစိုဓာတ်က ဆေးပြားနှင့် capsule အပါအဝင် ဆေးများကို ပျက်စီးစေနိုင်ပါသည်။ ဗီရိုပိတ်ထားခြင်းတစ်ခုတည်းနှင့် ထိုအခြေအနေများမှ မကာကွယ်နိုင်ပါ။ ဆေး၏သိမ်းဆည်းညွှန်ကြားချက်နှင့် ကိုက်ညီသောနေရာကို သုံးပါ။ ဘူးများစနစ်တကျထားခြင်းသာမက ပတ်ဝန်းကျင်အခြေအနေကိုပါ စဉ်းစားပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "fb3e732fd254eca640fe3face5d2d2edf260f8b220d0b277513d95260de649c0",
+      "file": "E07-my-fb3e732fd254eca6.mp3"
+    },
+    {
+      "id": "E08",
+      "language": "en",
+      "text": "Can heat, light and moisture damage medicine before expiry? Yes. Unsuitable storage can damage medicines before their printed expiry date. The date assumes that required storage conditions have been maintained. Check where the medicine has been kept. If you suspect significant exposure or damage, ask a pharmacist instead of relying only on the date printed on the package.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "70554adb35c4fc2829caffb619915f93606e0575184eb1a8a900d6fd58c073f0",
+      "file": "E08-en-70554adb35c4fc28.mp3"
+    },
+    {
+      "id": "E08",
+      "language": "my",
+      "text": "ရက်မကုန်မီ အပူ၊ အလင်းနဲ့ အစိုဓာတ်ကြောင့် ဆေးပျက်နိုင်သလား။ ပျက်နိုင်ပါသည်။ မသင့်လျော်သောသိမ်းဆည်းမှုကြောင့် ပုံနှိပ်ထားသောရက်မကုန်မီ ဆေးပျက်စီးနိုင်ပါသည်။ ကုန်ဆုံးရက်က သတ်မှတ်ထားသောသိမ်းဆည်းမှုကို လိုက်နာထားခြင်းအပေါ် အခြေခံပါသည်။ ဆေးကို ဘယ်နေရာတွင် ထားခဲ့သည်ကို စစ်ပါ။ ထိခိုက်မှု သို့မဟုတ် ပျက်စီးမှု သံသယရှိပါက ရက်စွဲကိုသာ မမှီခိုဘဲ ဆေးဝါးပညာရှင်ကို မေးပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "6afff12341b21422c7608041c897dd09df95aa5cc0111ed6839396a4eddd8325",
+      "file": "E08-my-6afff12341b21422.mp3"
+    },
+    {
+      "id": "E09",
+      "language": "en",
+      "text": "What if tablets change colour, smell or texture? Do not use medicine showing damage or unexpected changes, even if it is not expired. Cracking, sticking together or unusual hardness or softness can also be warning signs. Keep the package for identification and ask a pharmacist. Do not try to repair or disguise the change before showing the product.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "b695eef64c2938fd652beceff6f4392569567dde2df1c9db4ee759f3e40135f0",
+      "file": "E09-en-b695eef64c2938fd.mp3"
+    },
+    {
+      "id": "E09",
+      "language": "my",
+      "text": "ဆေးပြားအရောင်၊ အနံ့၊ အသားအရည် ပြောင်းနေရင် ဘာလုပ်ရမလဲ။ ရက်မကုန်သေးသော်လည်း ပျက်စီးမှု သို့မဟုတ် မမျှော်လင့်သောပြောင်းလဲမှုရှိသောဆေးကို မသုံးပါနှင့်။ ကွဲခြင်း၊ ကပ်နေခြင်း၊ ပုံမှန်မဟုတ်ဘဲ မာခြင်း သို့မဟုတ် ပျော့ခြင်းလည်း သတိပြုရန်အချက် ဖြစ်နိုင်ပါသည်။ ဆေးခွဲသိနိုင်ရန် မူရင်းထုပ်ပိုးမှုကို ထိန်းထားပြီး ဆေးဝါးပညာရှင်ကို မေးပါ။ မပြမီ ပြန်ပြုပြင်ခြင်း သို့မဟုတ် ပြောင်းလဲမှုကို ဖုံးကွယ်ခြင်း မလုပ်ပါနှင့်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "8aeb6556bb9b54a82f8235a5acdfbc4f02b33d8834a1ba774dbaf63e91f2aca8",
+      "file": "E09-my-8aeb6556bb9b54a8.mp3"
+    },
+    {
+      "id": "E10",
+      "language": "en",
+      "text": "Should I keep medicines in their original packaging? Original packaging keeps important identification and storage information with the medicine. Some products also require specific containers or protection. Do not routinely remove medicines from their packets or transfer them into an unlabelled container. If a pill organiser is needed, ask a pharmacist whether the particular medicines are suitable.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "7290bd1ccfba0e1fc79ed4774004aab026996c4e08b33c5ac6d87d3612cf3607",
+      "file": "E10-en-7290bd1ccfba0e1f.mp3"
+    },
+    {
+      "id": "E10",
+      "language": "my",
+      "text": "ဆေးကို မူရင်းထုပ်ပိုးမှုထဲမှာပဲ ထားသင့်သလား။ မူရင်းထုပ်ပိုးမှုက ဆေးခွဲသိရန်နှင့် သိမ်းဆည်းရန် အရေးကြီးသည့်အချက်အလက်ကို ဆေးနှင့်အတူ ထိန်းထားပေးပါသည်။ အချို့ဆေးများတွင် အထူးဘူး သို့မဟုတ် အကာအကွယ် လိုပါသည်။ မူရင်းကဒ်မှ ပုံမှန်ထုတ်ထားခြင်း သို့မဟုတ် အညွှန်းမပါသောဘူးသို့ ပြောင်းထည့်ခြင်း မလုပ်ပါနှင့်။ ဆေးခွဲဘူးလိုပါက သက်ဆိုင်ရာဆေးများ သင့်လျော်မှုကို ဆေးဝါးပညာရှင်ထံ မေးပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "e1bac28a4126ec7eb9174d04244f66cc3be58de96599292f62eac5829bd8b25b",
+      "file": "E10-my-e1bac28a4126ec7e.mp3"
+    },
+    {
+      "id": "E11",
+      "language": "en",
+      "text": "Should every medicine go in the refrigerator? No. Refrigeration is required only when the exact product's instructions specify it. Other medicines have different storage requirements. Read the label rather than assuming that colder is always better. Ask a pharmacist where to keep the product if the temperature instructions are unclear or difficult to maintain.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "90a36c95a7012db127d96ebbb48043a8c8f336dcd07225c5131cbb9f7036e7d1",
+      "file": "E11-en-90a36c95a7012db1.mp3"
+    },
+    {
+      "id": "E11",
+      "language": "my",
+      "text": "ဆေးအားလုံးကို ရေခဲသေတ္တာထဲ ထည့်ရမလား။ မလိုပါ။ သက်ဆိုင်ရာဆေး၏ညွှန်ကြားချက်တွင် ဖော်ပြမှသာ ရေခဲသေတ္တာထဲ သိမ်းရပါမည်။ အခြားဆေးများတွင် သိမ်းဆည်းလိုအပ်ချက် ကွဲပါသည်။ အေးလေလေကောင်းလေလေဟု မယူဆဘဲ အညွှန်းကို ဖတ်ပါ။ အပူချိန်ညွှန်ကြားချက် မရှင်း သို့မဟုတ် ထိန်းသိမ်းရန်ခက်လျှင် သိမ်းရမည့်နေရာကို ဆေးဝါးပညာရှင်ထံ မေးပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "103b8a54a13c2bea4821d8538681f63e826e575dd9ef7fdc6f794af07117ad90",
+      "file": "E11-my-103b8a54a13c2bea.mp3"
+    },
+    {
+      "id": "E12",
+      "language": "en",
+      "text": "What if a refrigerated medicine was left out or the power failed? Check the leaflet and contact the dispensing pharmacy or treating team. Whether the medicine can still be used depends on the exact product and its exposure. Record the medicine name, approximate time out of refrigeration and any known temperature information. Do not assume that putting it back in the refrigerator confirms it is suitable.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "afa9ccbf1e22529dfcb4eba9f65333ec1c05ace48f371a5c2c115fb5009c9b98",
+      "file": "E12-en-afa9ccbf1e22529d.mp3"
+    },
+    {
+      "id": "E12",
+      "language": "my",
+      "text": "အအေးထားရတဲ့ဆေး အပြင်မှာကျန်ခဲ့ရင် သို့မဟုတ် မီးပျက်ရင် ဘာလုပ်ရမလဲ။ အညွှန်းစာရွက်ကို စစ်ပြီး ဆေးထုတ်ပေးသောဆေးဆိုင် သို့မဟုတ် ကုသရေးအဖွဲ့ကို ဆက်သွယ်ပါ။ ဆက်သုံးနိုင်မှုက ဆေးအတိအကျနှင့် ကြုံတွေ့ခဲ့သည့်အခြေအနေပေါ် မူတည်ပါသည်။ ဆေးအမည်၊ အအေးပြင်ပတွင် ရှိခဲ့သည့်ခန့်မှန်းအချိန်နှင့် သိထားသောအပူချိန်ကို မှတ်ပါ။ ရေခဲသေတ္တာထဲ ပြန်ထည့်ခြင်းဖြင့် သင့်လျော်သွားပြီဟု မယူဆပါနှင့်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "8567a099bc6a4a47a0e938729b01f27fcd90891db86a97d1a690e4095ea7755d",
+      "file": "E12-my-8567a099bc6a4a47.mp3"
+    },
+    {
+      "id": "E13",
+      "language": "en",
+      "text": "How can I keep medicines away from children? Keep medicines where young children cannot see or reach them. Close the safety cap properly and return the product to its safe storage place after every use. Do not leave a dose on a table or bedside simply because it will be used soon. Safe storage is still needed between doses.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "9f7377001f72f278b22951574fcf7405cad20f8380f6bf70ba05b48d3882a81c",
+      "file": "E13-en-9f7377001f72f278.mp3"
+    },
+    {
+      "id": "E13",
+      "language": "my",
+      "text": "ကလေးတွေ ဆေးမယူနိုင်အောင် ဘယ်လိုထားရမလဲ။ ကလေးမမြင်၊ လက်လှမ်းမမီရာတွင် ထားပါ။ လုံခြုံရေးအဖုံးကို မှန်ကန်စွာပိတ်ပြီး သုံးပြီးတိုင်း လုံခြုံသောနေရာသို့ ပြန်ထားပါ။ မကြာမီသုံးမည်ဖြစ်သောကြောင့် စားပွဲ သို့မဟုတ် အိပ်ရာဘေးတွင် ဆေးတစ်ကြိမ်စာကို မချန်ထားပါနှင့်။ ဆေးသုံးချိန်များကြားတွင်လည်း လုံခြုံစွာ သိမ်းရန်လိုပါသည်။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "03d2b0e095569cc346366cac4505e2318e0d2afdd8062f16b2e4e78a1f1893af",
+      "file": "E13-my-03d2b0e095569cc3.mp3"
+    },
+    {
+      "id": "E14",
+      "language": "en",
+      "text": "What if I cannot read the expiry date? Do not invent a date from a partially visible code. Keep the exact package and ask the pharmacy to help identify the product information. Explain which part is unclear and show all sides of the packaging. A general guide cannot confirm an unreadable date for an individual bottle or blister pack.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "d2be6ef65989b44e07b63e61c64004a7443427c60fa0885b94a409ea17f8c600",
+      "file": "E14-en-d2be6ef65989b44e.mp3"
+    },
+    {
+      "id": "E14",
+      "language": "my",
+      "text": "ကုန်ဆုံးရက် မဖတ်ရရင် ဘာလုပ်ရမလဲ။ တစ်စိတ်တစ်ပိုင်းသာမြင်ရသော code မှ ရက်စွဲကို မခန့်မှန်းပါနှင့်။ မူရင်းထုပ်ပိုးမှုကို ထိန်းထားပြီး ဆေးအချက်အလက် ခွဲသိရန် ဆေးဆိုင်ကို မေးပါ။ ဘယ်အပိုင်းမရှင်းသည်ကို ပြောပြီး ထုပ်ပိုးမှုဘက်အားလုံးကို ပြပါ။ အထွေထွေလမ်းညွှန်က ဆေးဘူး သို့မဟုတ် ဆေးကဒ်တစ်ခု၏ မဖတ်ရသောရက်စွဲကို အတည်မပြုနိုင်ပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "947d0535b171437cb6ce1a55b957d4114a69fcf92e12a9faeefec5d3134377fc",
+      "file": "E14-my-947d0535b171437c.mp3"
+    },
+    {
+      "id": "E15",
+      "language": "en",
+      "text": "Can I rewrite unclear storage instructions from memory? Ask the pharmacy to clarify the instructions rather than reconstructing them from memory or from another medicine's label. Similar-looking products may require different handling. Once the instructions are confirmed, keep a clear note with the original package. Make sure anyone helping you understands the same confirmed information.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "bb464c0b61741c9cb2dbdffa9ddeb9d452dd305cf08d98cba9b96e3591623632",
+      "file": "E15-en-bb464c0b61741c9c.mp3"
+    },
+    {
+      "id": "E15",
+      "language": "my",
+      "text": "မရှင်းတဲ့ သိမ်းဆည်းညွှန်ကြားချက်ကို မှတ်မိသလို ပြန်ရေးလို့ရသလား။ မှတ်ဉာဏ် သို့မဟုတ် အခြားဆေး၏အညွှန်းမှ ပြန်တည်ဆောက်မည့်အစား ဆေးဆိုင်ကို ရှင်းပြခိုင်းပါ။ ပုံစံဆင်တူသောဆေးများတွင် ကိုင်တွယ်သိမ်းဆည်းနည်း ကွဲနိုင်ပါသည်။ ညွှန်ကြားချက် အတည်ပြုပြီးလျှင် ရှင်းလင်းသောမှတ်စုကို မူရင်းထုပ်ပိုးမှုနှင့် တွဲထားပါ။ ကူညီသူများလည်း တူညီသောအတည်ပြုချက်ကို နားလည်စေပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "1c41826f6a059941ec64b967f99102a11043ea699d47db51170129215f1d1bd5",
+      "file": "E15-my-1c41826f6a059941.mp3"
+    },
+    {
+      "id": "E16",
+      "language": "en",
+      "text": "Can I flush unwanted medicine down the toilet or sink? Do not make flushing your default disposal method. Disposal instructions can depend on the medicine and local arrangements; certain US exceptions do not create a universal rule. Ask a local pharmacist about the appropriate option. Keep unwanted medicine securely stored while you arrange disposal so that nobody takes it by mistake.",
+      "voice": "en-US-JennyNeural",
+      "rate": "-10%",
+      "fingerprint": "034c16637a26bd47158200265ef112c391afd93780bfa554bfaa7a79c74149fd",
+      "file": "E16-en-034c16637a26bd47.mp3"
+    },
+    {
+      "id": "E16",
+      "language": "my",
+      "text": "မသုံးတော့တဲ့ဆေးကို အိမ်သာ သို့မဟုတ် ရေဆင်းပေါက်ထဲ ပစ်လို့ရသလား။ ရေဆင်းပေါက်ထဲပစ်ခြင်းကို ပုံမှန်စွန့်ပစ်နည်းအဖြစ် မသုံးပါနှင့်။ စွန့်ပစ်ညွှန်ကြားချက်က ဆေးနှင့် ဒေသအစီအစဉ်အပေါ် မူတည်ပါသည်။ အမေရိကန်၏ အချို့ခြွင်းချက်များကို နေရာတိုင်းအတွက် မသုံးနိုင်ပါ။ သင့်လျော်သောနည်းကို ဒေသခံဆေးဝါးပညာရှင်အား မေးပါ။ စွန့်ပစ်ရန်စီစဉ်နေစဉ် အခြားသူမှားမသောက်စေရန် မသုံးတော့သောဆေးကို လုံခြုံစွာ ခွဲထားပါ။",
+      "voice": "my-MM-NilarNeural",
+      "rate": "-10%",
+      "fingerprint": "6d33ce75e7f43bea81d6443ed4bec101168ba5cc51bad367a4333f11a3b33d6d",
+      "file": "E16-my-6d33ce75e7f43bea.mp3"
+    }
+  ]
+}

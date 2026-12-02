@@ -1,0 +1,159 @@
+import io
+import logging
+import threading
+import warnings
+import time
+import os
+from contextlib import asynccontextmanager
+from typing import Literal
+from pathlib import Path
+
+from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi.middleware.cors import CORSMiddleware
+from PIL import Image, ImageOps, UnidentifiedImageError
+from pydantic import BaseModel, Field
+from catalog import load_catalog, match_text
+
+@asynccontextmanager
+async def lifespan(app):
+    # Move model loading out of the first user scan. Models remain in memory.
+    import asyncio
+    await asyncio.to_thread(load_reader)
+    yield
+
+app = FastAPI(title='MediSafe scanner prototype', version='0.3.0', lifespan=lifespan)
+app.add_middleware(CORSMiddleware, allow_origins=[
+    'http://localhost:5173', 'http://127.0.0.1:5173'],
+    allow_methods=['GET', 'POST'], allow_headers=['Content-Type'])
+catalog = load_catalog()
+reader = None
+device_name = None
+model_load_seconds = None
+ocr_lock = threading.Lock()
+MAX_BYTES = 15 * 1024 * 1024
+Image.MAX_IMAGE_PIXELS = 25_000_000
+
+def load_reader():
+    global reader, device_name, model_load_seconds
+    if reader is None:
+        import torch
+        import easyocr
+        start = time.perf_counter()
+        gpu = torch.cuda.is_available()
+        if not gpu:
+            torch.set_num_threads(max(1, min(4, os.cpu_count() or 1)))
+        device_name = 'cuda' if gpu else 'cpu'
+        print('Preparing EasyOCR before accepting scans; first setup may download weights.', flush=True)
+        reader = easyocr.Reader(['en'], gpu=gpu)
+        model_load_seconds = round(time.perf_counter()-start, 3)
+        print(f'OCR ready on {device_name}; load took {model_load_seconds}s', flush=True)
+    return reader
+
+class TextInput(BaseModel):
+    text: str = Field(min_length=1, max_length=30000)
+
+def response_for(text):
+    candidates = match_text(text, catalog)
+    return {'ocr_text': text, 'candidates': candidates,
+        'status': 'needs_confirmation' if candidates else 'no_match',
+        'message': 'Review candidates and strength before saving.' if candidates else
+            'No catalog match found. Enter medicine details manually.',
+        'reference_status': 'Unverified image-derived prototype catalog',
+        'confirmed': False}
+
+@app.get('/health')
+def health():
+    return {'status': 'ok', 'version': '0.3.0', 'catalog_products': len(catalog),
+        'ocr_ready': reader is not None, 'device': device_name,
+        'model_load_seconds': model_load_seconds, 'default_scan_mode': 'fast'}
+
+@app.get('/medicines')
+def medicines(q: str = '', limit: int = 20):
+    q = q.lower().strip()
+    return [p for p in catalog if q in ' '.join(str(p[k] or '') for k in
+        ('brand_name','ingredient','strength')).lower()][:max(1, min(limit, 100))]
+
+@app.post('/match')
+def match(payload: TextInput):
+    """Test reference matching without installing/downloading OCR weights."""
+    return response_for(payload.text)
+
+@app.post('/scan')
+def scan(file: UploadFile = File(...), mode: Literal['fast', 'thorough'] = 'fast'):
+    started = time.perf_counter()
+    try:
+        data = file.file.read(MAX_BYTES + 1)
+    finally:
+        file.file.close()
+    if len(data) > MAX_BYTES:
+        raise HTTPException(413, 'Image must be at most 15 MB.')
+    try:
+        with warnings.catch_warnings():
+            warnings.simplefilter('error', Image.DecompressionBombWarning)
+            with Image.open(io.BytesIO(data)) as source:
+                image = ImageOps.exif_transpose(source).convert('RGB')
+                image.thumbnail((1600, 1600) if mode == 'fast' else (2400, 2400))
+    except (UnidentifiedImageError, OSError, ValueError,
+            Image.DecompressionBombWarning, Image.DecompressionBombError):
+        raise HTTPException(400, 'Upload a valid JPG, PNG or other supported image under 25 megapixels.')
+    prepared = time.perf_counter()
+    # Avoid silently queuing a second long-running scan behind the first.
+    if not ocr_lock.acquire(blocking=False):
+        raise HTTPException(429, 'Scanner is busy. Wait for the current scan to finish.')
+    try:
+        import numpy as np
+        engine = load_reader()
+        ocr_started = time.perf_counter()
+        options = dict(detail=1, paragraph=False,
+            rotation_info=None if mode == 'fast' else [90, 180, 270],
+            batch_size=8 if mode == 'fast' else 1, workers=0,
+            canvas_size=1600 if mode == 'fast' else 2560)
+        coverage = 'full_image'
+        results = None
+        if mode == 'fast':
+            array = np.array(image)
+            horizontal, free = engine.detect(array, canvas_size=960)
+            boxes = [('h', b, (b[1]-b[0])*(b[3]-b[2])) for b in horizontal[0]]
+            boxes += [('f', b, (max(p[0] for p in b)-min(p[0] for p in b))*
+                       (max(p[1] for p in b)-min(p[1] for p in b))) for b in free[0]]
+            boxes.sort(key=lambda item: item[2], reverse=True)
+            selected = boxes[:4]
+            if selected:
+                prominent = engine.recognize(array,
+                    horizontal_list=[b for kind,b,_ in selected if kind == 'h'],
+                    free_list=[b for kind,b,_ in selected if kind == 'f'],
+                    detail=1, paragraph=False, batch_size=4, rotation_info=None)
+                matches = match_text('\n'.join(r[1] for r in prominent), catalog)
+                if matches:
+                    top = matches[0]
+                    if ((top['matched_by'] == 'brand' and top['text_similarity'] >= 0.90)
+                        or (top['text_similarity'] == 1 and top['strength_text_match'])):
+                        results = prominent
+                        coverage = 'prominent_text_only'
+        if results is None and mode == 'fast' and image.height > 800 and image.height > image.width*1.2:
+            header_rows = engine.readtext(np.array(image.crop((0,0,image.width,image.height//2))), **options)
+            matches = match_text('\n'.join(r[1] for r in header_rows), catalog)
+            if any(r['matched_by']=='brand' and r['text_similarity']>=0.95 for r in matches):
+                results = header_rows
+                coverage = 'top_half_brand_search'
+        if results is None:
+            results = engine.readtext(np.array(image), **options)
+        ocr_finished = time.perf_counter()
+        lines = [{'text': text, 'ocr_score': float(score),
+            'box': [[float(x), float(y)] for x,y in box]} for box,text,score in results]
+    except Exception:
+        logging.exception('OCR initialization/inference failed')
+        raise HTTPException(503, 'OCR could not run. Check the server terminal and internet connection on first use.')
+    finally:
+        ocr_lock.release()
+    matching_started = time.perf_counter()
+    output = response_for('\n'.join(line['text'] for line in lines))
+    output.update(ocr_lines=lines, image_size=list(image.size),
+        ocr_engine='EasyOCR pretrained English', yolo_used=False,
+        scan_mode=mode, device=device_name, ocr_coverage=coverage,
+        timing_seconds={
+            'image_prepare': round(prepared-started, 3),
+            'ocr': round(ocr_finished-ocr_started, 3),
+            'matching': round(time.perf_counter()-matching_started, 3),
+            'total': round(time.perf_counter()-started, 3)})
+    return output

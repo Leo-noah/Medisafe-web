@@ -1,0 +1,929 @@
+/* Static heading above the interactive controls */
+.hero.ms-interactive-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 22px;
+}
+
+.ms-hero-intro {
+  width: 100%;
+  min-width: 0;
+}
+
+.ms-hero-intro .hero-description {
+  margin-bottom: 0;
+}
+
+/* Default: search wider, photo narrower */
+.ms-hero-actions {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.6fr)
+    minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+
+  transition:
+    grid-template-columns
+    420ms
+    cubic-bezier(.22, .61, .36, 1);
+}
+
+/* Photo hover/focus: photo wider, search narrower */
+.ms-hero-actions.ms-photo-active {
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1.6fr);
+}
+
+.ms-hero-actions .ms-search-pane {
+  width: 100%;
+  min-width: 0;
+}
+
+.ms-hero-actions .search-box {
+  width: 100%;
+  transition:
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+}
+
+.ms-hero-actions .search-hint {
+  line-height: 1.7;
+}
+
+/* Height stays the same during desktop interaction */
+.ms-hero-actions .photo-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  height: 300px;
+  padding: 20px;
+
+  transition: box-shadow 250ms ease;
+}
+
+.ms-photo-active .photo-card {
+  box-shadow: 0 12px 32px rgb(16 75 60 / 15%);
+}
+
+/* Compact upload introduction */
+.ms-photo-header {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  gap: 5px 12px;
+  align-items: center;
+}
+
+.ms-photo-header .photo-icon {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+}
+
+.ms-photo-header .photo-icon svg {
+  width: 23px;
+  height: 23px;
+}
+
+.ms-photo-header h2 {
+  grid-column: 2;
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.ms-photo-header > p {
+  grid-column: 2;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ms-hero-actions .upload-button {
+  flex-shrink: 0;
+  margin-top: 16px;
+}
+
+.ms-hero-actions .photo-note {
+  margin-bottom: 0;
+}
+
+/* Selected photo replaces the introduction inside this card */
+.ms-hero-actions .ms-photo-ready .ms-photo-header,
+.ms-hero-actions .ms-photo-ready > .photo-note {
+  display: none;
+}
+
+.ms-hero-actions .ms-photo-ready .upload-button {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+/* Existing preview, now inside the upload card */
+.ms-interactive-hero #photo-preview-panel {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: white;
+}
+
+.ms-interactive-hero #photo-preview-panel[hidden] {
+  display: none !important;
+}
+
+.ms-interactive-hero #photo-preview-panel > img {
+  width: 96px;
+  height: 116px;
+  padding: 5px;
+  border-radius: 12px;
+  background: white;
+  object-fit: contain;
+}
+
+.ms-interactive-hero #photo-preview-panel > div {
+  min-width: 0;
+}
+
+.ms-interactive-hero #photo-preview-panel h2 {
+  margin: 0 0 4px;
+  color: white;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.ms-interactive-hero #photo-filename {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin: 4px 0;
+  color: #d3e7dc;
+  font-size: 12px;
+}
+
+.ms-interactive-hero
+  #photo-preview-panel > div > p:not(#photo-filename) {
+  display: none;
+}
+
+.ms-interactive-hero #remove-photo {
+  margin: 0;
+  color: #d8f8e8;
+  font-size: 13px;
+}
+
+.ms-interactive-hero .ms-scan-controls {
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.ms-interactive-hero .ms-scan-button {
+  min-height: 40px;
+  padding: 7px 12px;
+  border-color: #ddf8e9;
+  background: #ddf8e9;
+  color: #104b3c;
+  font-size: 14px;
+}
+
+.ms-interactive-hero .ms-scan-status {
+  flex-basis: 100%;
+  color: #e4f5ec;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Phones/tablets: stack controls instead of squeezing them */
+@media (max-width: 900px) {
+  .ms-hero-actions,
+  .ms-hero-actions.ms-photo-active {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    transition: none;
+  }
+
+  .ms-hero-actions .photo-card {
+    height: auto;
+    min-height: 230px;
+  }
+
+  .ms-hero-actions .photo-card.ms-photo-ready {
+    min-height: 250px;
+  }
+}
+
+@media (max-width: 420px) {
+  .ms-interactive-hero #photo-preview-panel {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .ms-interactive-hero #photo-preview-panel > img {
+    width: 76px;
+    height: 100px;
+  }
+
+  .ms-hero-actions .photo-card {
+    padding: 16px;
+  }
+
+  .ms-interactive-hero #photo-preview-panel h2 {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ms-hero-actions,
+  .ms-hero-actions .search-box,
+  .ms-hero-actions .photo-card {
+    transition: none;
+  }
+}
+/* Subtle medicine decorations */
+.hero.ms-interactive-hero {
+  position: relative;
+  isolation: isolate;
+}
+
+.hero.ms-interactive-hero::before,
+.hero.ms-interactive-hero::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  width: 100px;
+  height: 100px;
+  opacity: 0.12;
+
+  background:
+    center / contain no-repeat
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg transform='rotate(35 50 50)'%3E%3Crect x='30' y='10' width='40' height='80' rx='20' fill='%23ffffff' stroke='%23146c54' stroke-width='3'/%3E%3Cpath d='M30 50h40v20a20 20 0 0 1-40 0z' fill='%2353bda0'/%3E%3Cpath d='M30 50h40M40 25v12' fill='none' stroke='%23146c54' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.hero.ms-interactive-hero::before {
+  top: 24px;
+  right: 28px;
+  transform: rotate(12deg);
+}
+
+.hero.ms-interactive-hero::after {
+  bottom: 14px;
+  left: 16px;
+  width: 76px;
+  height: 76px;
+  transform: rotate(-28deg);
+}
+
+.ms-interactive-hero > .ms-hero-intro,
+.ms-interactive-hero > .ms-hero-actions {
+  position: relative;
+  z-index: 1;
+}
+
+/* Keep the upload title visible after choosing a photo */
+.ms-hero-actions .ms-photo-ready .ms-photo-header {
+  display: grid;
+}
+
+.ms-hero-actions .photo-card {
+  justify-content: center;
+}
+
+/* Moderate button width, even when the card expands */
+.ms-hero-actions .photo-card .upload-button {
+  align-self: flex-start;
+  width: min(100%, 260px);
+  min-height: 46px;
+  flex-shrink: 0;
+  margin-top: 12px;
+  margin-bottom: 0;
+  padding: 9px 18px;
+}
+
+.ms-hero-actions .ms-photo-ready .upload-button {
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.ms-hero-actions .ms-photo-ready .ms-photo-header h2 {
+  font-size: 20px;
+}
+
+.ms-hero-actions .ms-photo-ready .ms-photo-header > p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Compact selected-photo area */
+.ms-interactive-hero #photo-preview-panel {
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 12px;
+}
+
+.ms-interactive-hero #photo-preview-panel > img {
+  width: 84px;
+  height: 100px;
+}
+
+.ms-interactive-hero #photo-preview-panel h2 {
+  font-size: 16px;
+}
+
+.ms-interactive-hero .ms-scan-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+/* Visible Remove photo button */
+.ms-interactive-hero #photo-preview-panel #remove-photo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  margin: 0;
+  padding: 7px 12px;
+  border: 1px solid #ffffff70;
+  border-radius: 9px;
+  background: #ffffff12;
+  color: white;
+  font-size: 14px;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+.ms-interactive-hero #photo-preview-panel #remove-photo:hover {
+  background: #ffffff24;
+}
+
+/* Result close button */
+.ms-scan-results {
+  position: relative;
+}
+
+.ms-scan-results > h2 {
+  padding-right: 110px;
+}
+
+.ms-result-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  min-height: 40px;
+  padding: 7px 13px;
+  border: 1px solid #cfe2d7;
+  border-radius: 9px;
+  background: #f2f8f4;
+  color: #104b3c;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.ms-result-close:hover {
+  background: #e3f0e8;
+}
+
+.ms-result-close:focus-visible,
+.ms-remove-photo:focus-visible {
+  outline: 3px solid #78c2a5;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .ms-hero-actions .photo-card.ms-photo-ready {
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero.ms-interactive-hero::before {
+    width: 64px;
+    height: 64px;
+    top: 12px;
+    right: 12px;
+  }
+
+  .hero.ms-interactive-hero::after {
+    width: 50px;
+    height: 50px;
+  }
+
+  .ms-interactive-hero #photo-preview-panel {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .ms-interactive-hero #photo-preview-panel > img {
+    width: 64px;
+    height: 90px;
+  }
+
+  .ms-scan-results > h2 {
+    font-size: 19px;
+    padding-right: 90px;
+  }
+
+  .ms-result-close {
+    top: 12px;
+    right: 12px;
+    padding: 7px 10px;
+  }
+}
+/* Extra medicine illustrations */
+.hero.ms-interactive-hero .ms-medicine-art {
+  position: absolute;
+  z-index: 0;
+  display: block;
+  pointer-events: none;
+  color: #146c54;
+  opacity: 0.1;
+}
+
+.ms-medicine-art svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ms-art-bottle {
+  top: 26px;
+  right: 155px;
+  width: 58px;
+  height: 70px;
+  transform: rotate(-12deg);
+}
+
+.ms-art-tablet {
+  bottom: 30px;
+  left: 118px;
+  width: 52px;
+  height: 62px;
+  transform: rotate(16deg);
+}
+
+.ms-art-blister {
+  bottom: 20px;
+  right: 25px;
+  width: 53px;
+  height: 64px;
+  transform: rotate(17deg);
+}
+
+/* Keep selected-photo content balanced in the narrow card */
+.ms-hero-actions .photo-card.ms-photo-ready {
+  align-items: center;
+}
+
+.ms-hero-actions
+  .photo-card.ms-photo-ready > .ms-photo-header,
+.ms-hero-actions
+  .photo-card.ms-photo-ready > #photo-preview-panel {
+  width: 100%;
+  max-width: 500px;
+}
+
+.ms-hero-actions
+  .photo-card.ms-photo-ready .upload-button {
+  align-self: center;
+}
+
+/* Expanded card: upload on the left, photo/actions on the right */
+@media (min-width: 1100px) {
+  .ms-hero-actions.ms-photo-active
+    .photo-card.ms-photo-ready {
+    display: grid;
+    grid-template-columns:
+      minmax(0, 0.9fr)
+      minmax(0, 1.1fr);
+    grid-template-rows: auto auto;
+    align-content: center;
+    align-items: center;
+    gap: 16px 22px;
+  }
+
+  .ms-hero-actions.ms-photo-active
+    .ms-photo-ready > .ms-photo-header {
+    grid-column: 1;
+    grid-row: 1;
+    max-width: none;
+    align-self: end;
+  }
+
+  .ms-hero-actions.ms-photo-active
+    .ms-photo-ready > .upload-button {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: start;
+    align-self: start;
+    width: 100%;
+    max-width: 260px;
+    margin: 0;
+  }
+
+  .ms-hero-actions.ms-photo-active
+    .ms-photo-ready > #photo-preview-panel {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 8px;
+    max-width: none;
+    text-align: center;
+  }
+
+  .ms-hero-actions.ms-photo-active
+    .ms-photo-ready #photo-preview-panel > img {
+    width: 90px;
+    height: 104px;
+  }
+
+  .ms-hero-actions.ms-photo-active
+    .ms-photo-ready #photo-preview-panel > div {
+    width: 100%;
+  }
+
+  .ms-hero-actions.ms-photo-active
+    .ms-photo-ready .ms-scan-controls {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .ms-art-bottle {
+    right: 95px;
+    top: 18px;
+    width: 40px;
+    height: 48px;
+    opacity: 0.08 !important;
+  }
+
+  .ms-art-tablet {
+    left: 80px;
+    bottom: 20px;
+    width: 36px;
+    height: 43px;
+  }
+
+  .ms-art-blister {
+    display: none !important;
+  }
+}
+/* Hide the previous scattered decorations */
+.hero.ms-interactive-hero.ms-decoration-groups::before,
+.hero.ms-interactive-hero.ms-decoration-groups::after {
+  content: none;
+}
+
+.hero.ms-decoration-groups > .ms-medicine-art {
+  display: none !important;
+}
+
+/* Consistent icon sizes */
+.hero.ms-decoration-groups .ms-group-icon {
+  display: block;
+  width: 44px;
+  height: 56px;
+}
+
+.hero.ms-decoration-groups .ms-group-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Corner groups: evenly spaced, close together */
+.hero.ms-decoration-groups .ms-corner-cluster {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 0;
+  pointer-events: none;
+  color: #146c54;
+  opacity: 0.12;
+}
+
+.ms-corner-top {
+  top: 22px;
+  right: 22px;
+  transform: rotate(5deg);
+}
+
+.ms-corner-bottom {
+  bottom: 16px;
+  left: 22px;
+  transform: rotate(-7deg);
+}
+
+.hero.ms-decoration-groups
+  .ms-corner-bottom .ms-group-icon {
+  width: 40px;
+  height: 50px;
+}
+
+/* Empty upload-card decoration */
+.ms-hero-actions .photo-card {
+  position: relative;
+}
+
+.ms-upload-decoration {
+  display: none;
+  pointer-events: none;
+}
+
+@media (min-width: 1100px) {
+  .ms-hero-actions.ms-photo-active
+    .photo-card:not(.ms-photo-ready)
+    .ms-upload-decoration {
+    position: absolute;
+    right: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #c5f4df;
+    opacity: 0.38;
+  }
+
+  /* Reserve room so text and icons do not overlap */
+  .ms-hero-actions.ms-photo-active
+    .photo-card:not(.ms-photo-ready)
+    > .ms-photo-header {
+    width: calc(100% - 190px);
+  }
+
+  .ms-hero-actions.ms-photo-active
+    .photo-card:not(.ms-photo-ready)
+    > .upload-button {
+    width: min(260px, calc(100% - 190px));
+  }
+}
+
+/* Selected image takes the place of the decoration */
+.photo-card.ms-photo-ready .ms-upload-decoration {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .hero.ms-decoration-groups .ms-corner-cluster {
+    gap: 6px;
+    opacity: 0.08;
+  }
+
+  .hero.ms-decoration-groups
+    .ms-corner-cluster .ms-group-icon {
+    width: 28px;
+    height: 36px;
+  }
+
+  .ms-corner-top {
+    top: 12px;
+    right: 12px;
+  }
+
+  .ms-corner-bottom {
+    bottom: 10px;
+    left: 14px;
+  }
+}
+/* Larger corner illustrations with varied sizes and angles */
+.hero.ms-decoration-groups .ms-corner-cluster {
+  gap: 5px;
+  align-items: center;
+}
+
+.hero.ms-decoration-groups .ms-corner-top {
+  top: 18px;
+  right: 20px;
+  opacity: 0.17;
+  transform: none;
+}
+
+.hero.ms-decoration-groups
+  .ms-corner-top .ms-group-bottle {
+  width: 82px;
+  height: 100px;
+  transform: rotate(-12deg);
+}
+
+.hero.ms-decoration-groups
+  .ms-corner-top .ms-group-capsule {
+  width: 64px;
+  height: 82px;
+  transform: translateY(14px) rotate(10deg);
+}
+
+.hero.ms-decoration-groups
+  .ms-corner-top .ms-group-blister {
+  width: 68px;
+  height: 90px;
+  transform: rotate(13deg);
+}
+
+.hero.ms-decoration-groups .ms-corner-bottom {
+  bottom: 12px;
+  left: 20px;
+  opacity: 0.14;
+  transform: none;
+}
+
+.hero.ms-decoration-groups
+  .ms-corner-bottom .ms-group-tube {
+  width: 66px;
+  height: 86px;
+  transform: rotate(-14deg);
+}
+
+.hero.ms-decoration-groups
+  .ms-corner-bottom .ms-group-tablet {
+  width: 76px;
+  height: 78px;
+  transform: translateY(8px) rotate(12deg);
+}
+
+.hero.ms-decoration-groups
+  .ms-corner-bottom .ms-group-dropper {
+  width: 57px;
+  height: 82px;
+  transform: rotate(9deg);
+}
+
+/* Use the upload card's actual width */
+.ms-hero-actions .photo-card {
+  container-type: inline-size;
+}
+
+/* Reset the previous viewport-based decoration rules */
+.ms-hero-actions.ms-photo-active
+  .photo-card:not(.ms-photo-ready)
+  .ms-upload-decoration {
+  display: none;
+}
+
+.ms-hero-actions.ms-photo-active
+  .photo-card:not(.ms-photo-ready)
+  > .ms-photo-header {
+  width: 100%;
+}
+
+.ms-hero-actions.ms-photo-active
+  .photo-card:not(.ms-photo-ready)
+  > .upload-button {
+  width: min(260px, 100%);
+}
+
+/* Medium illustrations beside the upload button */
+@container (min-width: 500px) {
+  .ms-hero-actions
+    .photo-card:not(.ms-photo-ready)
+    .ms-upload-decoration,
+  .ms-hero-actions.ms-photo-active
+    .photo-card:not(.ms-photo-ready)
+    .ms-upload-decoration {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    transform: translateY(-50%);
+    color: #c5f4df;
+    opacity: 0.5;
+  }
+
+  .hero.ms-decoration-groups
+    .ms-upload-decoration .ms-group-bottle {
+    width: 62px;
+    height: 78px;
+    transform: rotate(-9deg);
+  }
+
+  .hero.ms-decoration-groups
+    .ms-upload-decoration .ms-group-blister {
+    width: 54px;
+    height: 74px;
+    transform: translateY(8px) rotate(7deg);
+  }
+
+  .hero.ms-decoration-groups
+    .ms-upload-decoration .ms-group-capsule {
+    width: 58px;
+    height: 74px;
+    transform: rotate(-5deg);
+  }
+
+  .ms-hero-actions
+    .photo-card:not(.ms-photo-ready) > .ms-photo-header,
+  .ms-hero-actions.ms-photo-active
+    .photo-card:not(.ms-photo-ready) > .ms-photo-header {
+    width: calc(100% - 215px);
+  }
+
+  .ms-hero-actions
+    .photo-card:not(.ms-photo-ready) > .upload-button,
+  .ms-hero-actions.ms-photo-active
+    .photo-card:not(.ms-photo-ready) > .upload-button {
+    width: min(260px, calc(100% - 215px));
+  }
+}
+
+/* Smaller, quieter decorations on phones */
+@media (max-width: 600px) {
+  .hero.ms-decoration-groups .ms-corner-top {
+    right: 10px;
+    top: 12px;
+    opacity: 0.09;
+    gap: 2px;
+  }
+
+  .hero.ms-decoration-groups .ms-corner-bottom {
+    bottom: 10px;
+    left: 12px;
+    opacity: 0.09;
+    gap: 2px;
+  }
+
+  .hero.ms-decoration-groups
+    .ms-corner-top .ms-group-icon,
+  .hero.ms-decoration-groups
+    .ms-corner-bottom .ms-group-icon {
+    width: 38px;
+    height: 48px;
+  }
+}
+/* Larger top-corner icons */
+.hero.ms-decoration-groups
+  .ms-corner-top .ms-group-bottle {
+  width: 106px;
+  height: 130px;
+}
+
+.hero.ms-decoration-groups
+  .ms-corner-top .ms-group-capsule {
+  width: 84px;
+  height: 106px;
+}
+
+.hero.ms-decoration-groups
+  .ms-corner-top .ms-group-blister {
+  width: 88px;
+  height: 116px;
+}
+
+/* Larger bottom-corner icons */
+.hero.ms-decoration-groups
+  .ms-corner-bottom .ms-group-tube {
+  width: 86px;
+  height: 112px;
+}
+
+.hero.ms-decoration-groups
+  .ms-corner-bottom .ms-group-tablet {
+  width: 98px;
+  height: 102px;
+}
+
+.hero.ms-decoration-groups
+  .ms-corner-bottom .ms-group-dropper {
+  width: 74px;
+  height: 106px;
+}
+
+/* Keep a balanced gap */
+.hero.ms-decoration-groups .ms-corner-cluster {
+  gap: 8px;
+}
+
+/* Keep phone decorations compact */
+@media (max-width: 600px) {
+  .hero.ms-decoration-groups
+    .ms-corner-top .ms-group-icon,
+  .hero.ms-decoration-groups
+    .ms-corner-bottom .ms-group-icon {
+    width: 44px;
+    height: 56px;
+  }
+
+  .hero.ms-decoration-groups .ms-corner-cluster {
+    gap: 4px;
+  }
+}

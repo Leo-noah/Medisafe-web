@@ -1,0 +1,2954 @@
+[
+  {
+    "image": "-enriched-transparent-2-original-imahgnz8kprqvnfk.webp",
+    "brand_name": "Cetzine",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "00049054_L_1_3189_b89fc28b-6d1b-4a6c-9562-759d572a46ba.webp",
+    "brand_name": "APO-HYDRO",
+    "ingredient": "Hydrochlorothiazide",
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "00074889_L_1.webp",
+    "brand_name": "Lasix",
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "0300e3b07b05d26bfd1fdef2b5181c19.jpg",
+    "brand_name": "Manoxclav-625",
+    "ingredient": "Amoxicillin + Potassium Clavulanate",
+    "strength": "625 mg (combined label strength; individual amounts not visible)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "0356d-fluconazole.jpg",
+    "brand_name": null,
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "0561092099be2f95e7f1b96d3de09257.jpg",
+    "brand_name": "BEVIT",
+    "ingredient": "Thiamine Hydrochloride",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "07-0471950-Extension-Tubing-Set-1-Port-5-inch-0-point-3mL-Case-100_01_2.webp",
+    "brand_name": null,
+    "ingredient": "Atenolol",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "100-mg-mebendazole-tablet-ip-023.jpg",
+    "brand_name": "Mebex",
+    "ingredient": "Mebendazole",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "1000Wx1000H_Default-WorkingFormat_null (1).jfif",
+    "brand_name": "PLONE-5",
+    "ingredient": "Prednisolone",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "1000Wx1000H_Default-WorkingFormat_null (2).jfif",
+    "brand_name": "FLUCONAL 150",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "1000Wx1000H_Default-WorkingFormat_null.jfif",
+    "brand_name": "PRESOL",
+    "ingredient": "Prednisolone",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "1656648474-big-ATORVASTATIN-CALCIUM-10MG-TABLET-lg.webp",
+    "brand_name": null,
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "17196701161382657702.jpg",
+    "brand_name": "Azinil",
+    "ingredient": "Azithromycin",
+    "strength": "200 mg/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "1724RX_L_vvs_000__40221.jpg",
+    "brand_name": null,
+    "ingredient": "Doxycycline",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "177300.jpg",
+    "brand_name": null,
+    "ingredient": "Folic Acid",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "1784481370434-jpg.jpg",
+    "brand_name": "MEBENDA",
+    "ingredient": "Mebendazole",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "1790826392.jpg",
+    "brand_name": "LYCODYL",
+    "ingredient": "Bisacodyl",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "189067.jpg",
+    "brand_name": null,
+    "ingredient": "Sodium Chloride + Potassium Chloride + Sodium Citrate + Anhydrous Glucose",
+    "strength": "Per sachet: 2.6 g + 1.5 g + 2.9 g + 13.5 g respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "189961.jpg",
+    "brand_name": "Solmux Broncho",
+    "ingredient": "Salbutamol + Carbocisteine",
+    "strength": "2 mg + 500 mg per capsule",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "192109.jpg",
+    "brand_name": "SSI VERVIT-C",
+    "ingredient": "Ascorbic Acid",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "21145.webp",
+    "brand_name": "Lasix",
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "359325_source_1794381149.webp",
+    "brand_name": null,
+    "ingredient": "Cephalexin",
+    "strength": "250 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "359327_source_1789499004.jpg",
+    "brand_name": null,
+    "ingredient": "Cephalexin",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "41DTVB6+FaL.jpg",
+    "brand_name": null,
+    "ingredient": "Pantoprazole Sodium",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "41srnEq7skL._SS400_.jpg",
+    "brand_name": null,
+    "ingredient": "Bisacodyl",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "5012917077049.webp",
+    "brand_name": "Dulcolax",
+    "ingredient": "Bisacodyl",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "60103020_MPF-Folic-Acid-BP-5mg-Tab-10s.webp",
+    "brand_name": null,
+    "ingredient": "Folic Acid",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "60103025.webp",
+    "brand_name": "FOLIMED",
+    "ingredient": "Folic Acid",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "60103029.webp",
+    "brand_name": null,
+    "ingredient": "Ferrous Sulfate",
+    "strength": "200 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "61101001_Caladry-Lotion-50ml.webp",
+    "brand_name": "CALDRYL",
+    "ingredient": "Calamine + Herbal Extracts",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "61101004_Calamine-Leopard-Brand-Lotion-60ml.webp",
+    "brand_name": "Calamine Leopard",
+    "ingredient": null,
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "7145a0025e9a6e65a7e1620875e1c667b1856a8a2ccf09376edfe706b86bf642.webp",
+    "brand_name": "Piriton",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg/tablet",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "80105287.webp",
+    "brand_name": "Diopolol 2.5",
+    "ingredient": "Bisoprolol Fumarate",
+    "strength": "2.5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "80603012-_-Moxitan-Amoxicillin-500mg-10_s-.webp",
+    "brand_name": "MOXITAM 500",
+    "ingredient": "Amoxicillin",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "8d0d1a42284e10a09bf8ed39268fa835.jpg",
+    "brand_name": "SUPRAMOX",
+    "ingredient": "Amoxicillin + Flucloxacillin",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "90108020_Betadine-Solution-Povidone-Iodine-30ml.webp",
+    "brand_name": "BETADINE",
+    "ingredient": "Povidone-Iodine",
+    "strength": "10% w/v",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "albendazole-oral-suspension-1710571128-7341332.webp",
+    "brand_name": "ZENTEL",
+    "ingredient": "Albendazole",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "albendazole-tablet.jpg",
+    "brand_name": null,
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Albendazole_Oral_Suspension_200mg_5ml_Generic_Manufacturers-1024x740.webp",
+    "brand_name": null,
+    "ingredient": "Albendazole",
+    "strength": "200 mg/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "amoxicillin-oral-suspension.jpg",
+    "brand_name": null,
+    "ingredient": "Amoxicillin",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "atenarv-04.png",
+    "brand_name": "ATENARV 100",
+    "ingredient": "Atenolol",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "b882cf1a2a9f1ec49128f2541cc0817b.jpeg",
+    "brand_name": "Scofix-50",
+    "ingredient": "Cefixime",
+    "strength": "50 mg/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Betadine HR Povidone- Iodine Solution 15cc.png",
+    "brand_name": "BETADINE HR",
+    "ingredient": "Povidone-Iodine",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "bisacodyl-tablets.jpg",
+    "brand_name": null,
+    "ingredient": "Bisacodyl",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Bisoprolol-tablets-e1661403688549.jpg",
+    "brand_name": null,
+    "ingredient": "Bisoprolol",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "cephadex-cephalexin-tablets1-500x500.webp",
+    "brand_name": "Cephadex 500",
+    "ingredient": "Cephalexin",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Cephalexin-Capsules-USP-500-mg.webp",
+    "brand_name": "Cephaealth",
+    "ingredient": "Cephalexin",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Chlorphenamine-4mg-168-Tablet-.webp",
+    "brand_name": null,
+    "ingredient": "Chlorphenamine Maleate",
+    "strength": "4 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "clotiarv-v6.png",
+    "brand_name": "Clotiarv-V6",
+    "ingredient": "Clotrimazole",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "cmhl_1000000010115_1_hero.jpg_Default-WorkingFormat_1000Wx1000H",
+    "brand_name": "STAMLO 10",
+    "ingredient": null,
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "cmhl_1000000342623_1_hero.jpg_Default-WorkingFormat_1000Wx1000H",
+    "brand_name": "Flucon 150",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "co-trimoxazole-960-copy.jpg",
+    "brand_name": null,
+    "ingredient": "Trimethoprim + Sulfamethoxazole",
+    "strength": "160 mg + 800 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Co-trimoxazole-960mg-Tablet.png",
+    "brand_name": "TRIMOCEN 960",
+    "ingredient": "Co-trimoxazole",
+    "strength": "960 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "co-trimoxazole-tablets-480mg.jpg",
+    "brand_name": null,
+    "ingredient": "Trimethoprim + Sulfamethoxazole",
+    "strength": "480 mg (combined label strength)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "co-trimoxazole-tablets-960mg.png",
+    "brand_name": null,
+    "ingredient": "Co-trimoxazole",
+    "strength": "960 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "cotrimoxazole-tablets-bp-480mg.jpg",
+    "brand_name": null,
+    "ingredient": "Co-trimoxazole",
+    "strength": "480 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "download.jpg",
+    "brand_name": "Fexoquit 120",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "DSC_0531-scaled.jpg",
+    "brand_name": "B-Lact",
+    "ingredient": "Lactulose",
+    "strength": "3.35 g/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNDExOVwvMjQxMTktQXppbmlsLTM1bWwtYnh6dXB6LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEwMDAsImhlaWdodCI6MTAwMCwiZml0Ijoib3V0c2lkZSJ9LCJvdmVybGF5.avif",
+    "brand_name": "Azinil",
+    "ingredient": "Azithromycin",
+    "strength": "200 mg/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "ferrous-sulfate-tablets-box.webp",
+    "brand_name": "FerroCare",
+    "ingredient": "Ferrous Sulfate",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Ferrovit.jpg",
+    "brand_name": "FERROVIT",
+    "ingredient": "Iron + Folic Acid + Vitamin B12",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Fusid-40-furosemide-Square-box-strip_front.webp",
+    "brand_name": "Fusid 40",
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "histafree-180mg-tablet-10s.jpg",
+    "brand_name": "HISTAFREE-180",
+    "ingredient": null,
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "image_0e1f33fc-ce5e-47ea-b64b-c72331f7bb84.webp",
+    "brand_name": null,
+    "ingredient": "Clopidogrel",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images",
+    "brand_name": null,
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (1).jfif",
+    "brand_name": "Trudine-AM",
+    "ingredient": "Metronidazole + Povidone-Iodine",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (1).jpg",
+    "brand_name": "Flumol 650",
+    "ingredient": "Paracetamol",
+    "strength": "650 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (1).png",
+    "brand_name": "Clopigra-A 75",
+    "ingredient": "Clopidogrel + Aspirin",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (10).jfif",
+    "brand_name": null,
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (10).jpg",
+    "brand_name": null,
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (100).jpg",
+    "brand_name": null,
+    "ingredient": "Furosemida",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (11).jfif",
+    "brand_name": null,
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (11).jpg",
+    "brand_name": null,
+    "ingredient": "Diclofenac Sodium",
+    "strength": "75 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (12).jfif",
+    "brand_name": null,
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (12).jpg",
+    "brand_name": null,
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (13).jfif",
+    "brand_name": "Pantapex-40",
+    "ingredient": "Pantoprazole",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (13).jpg",
+    "brand_name": "Diclofam Plus",
+    "ingredient": "Diclofenac Sodium + Paracetamol",
+    "strength": "50 mg + 325 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (14).jfif",
+    "brand_name": "Pantor",
+    "ingredient": "Pantoprazole",
+    "strength": "40 mg/vial",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (14).jpg",
+    "brand_name": null,
+    "ingredient": "Mefenamic Acid",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (15).jfif",
+    "brand_name": "Panor-40",
+    "ingredient": "Pantoprazole",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (15).jpg",
+    "brand_name": "MEFTAL-SPAS",
+    "ingredient": "Mefenamic Acid + Dicyclomine Hydrochloride",
+    "strength": "250 mg + 10 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (16).jfif",
+    "brand_name": "Panor-40",
+    "ingredient": "Pantoprazole",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (16).jpg",
+    "brand_name": "MEFTAL-500",
+    "ingredient": "Mefenamic Acid",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (17).jfif",
+    "brand_name": "pi-40",
+    "ingredient": "Pantoprazole",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (17).jpg",
+    "brand_name": "Meflin-500",
+    "ingredient": "Mefenamic Acid",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (18).jfif",
+    "brand_name": "Pantodix-40",
+    "ingredient": "Pantoprazole",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (18).jpg",
+    "brand_name": null,
+    "ingredient": "Mefenamic Acid",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (19).jfif",
+    "brand_name": null,
+    "ingredient": "Sodium Chloride + Potassium Chloride + Sodium Citrate + Anhydrous Glucose",
+    "strength": "Per sachet: 2.6 g + 1.5 g + 2.9 g + 13.5 g respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (19).jpg",
+    "brand_name": null,
+    "ingredient": "Mefenamic Acid",
+    "strength": "250 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (2).jfif",
+    "brand_name": null,
+    "ingredient": "Sulfamethoxazole + Trimethoprim",
+    "strength": "400 mg + 80 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (2).jpg",
+    "brand_name": "ACOFEN-P",
+    "ingredient": "Aceclofenac + Paracetamol",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (20).jfif",
+    "brand_name": "ELECTRAL FORTE",
+    "ingredient": "ORS",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (20).jpg",
+    "brand_name": "BAYER ASPIRIN",
+    "ingredient": "Acetylsalicylic Acid",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (21).jfif",
+    "brand_name": null,
+    "ingredient": "Sodium Chloride + Potassium Chloride + Sodium Citrate + Anhydrous Glucose",
+    "strength": "Per sachet: 3.5 g + 1.5 g + 2.9 g + 20.0 g respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (21).jpg",
+    "brand_name": "BAYER ASPIRIN",
+    "ingredient": "Aspirin",
+    "strength": "300 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (22).jfif",
+    "brand_name": null,
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/2 ml (2 mg/ml)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (22).jpg",
+    "brand_name": null,
+    "ingredient": "Aspirin",
+    "strength": "81 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (23).jfif",
+    "brand_name": null,
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (23).jpg",
+    "brand_name": "ASPISOL 150",
+    "ingredient": "Aspirin + Glycine",
+    "strength": "150 mg + 75 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (24).jfif",
+    "brand_name": "Vonitron",
+    "ingredient": "Ondansetron",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (24).jpg",
+    "brand_name": "ECOSPRIN-75",
+    "ingredient": "Aspirin",
+    "strength": "75 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (25).jfif",
+    "brand_name": "ONDSTETH",
+    "ingredient": "Ondansetron",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (25).jpg",
+    "brand_name": null,
+    "ingredient": "Aspirin",
+    "strength": "75 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (26).jfif",
+    "brand_name": null,
+    "ingredient": "Ondansetron",
+    "strength": "40 mg/20 ml (2 mg/ml)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (26).jpg",
+    "brand_name": null,
+    "ingredient": "Cetirizine Dihydrochloride",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (27).jfif",
+    "brand_name": null,
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml (2 mg/ml)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (27).jpg",
+    "brand_name": null,
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (28).jfif",
+    "brand_name": null,
+    "ingredient": "Lactulose",
+    "strength": "10 g/15 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (28).jpg",
+    "brand_name": null,
+    "ingredient": "Cetirizine",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (29).jfif",
+    "brand_name": "Lactusmooth",
+    "ingredient": "Lactulose",
+    "strength": "20% w/v",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (29).jpg",
+    "brand_name": null,
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (3).jfif",
+    "brand_name": null,
+    "ingredient": "Co-trimoxazole",
+    "strength": "480 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (3).jpg",
+    "brand_name": null,
+    "ingredient": "Paracetamol",
+    "strength": "650 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (30).jfif",
+    "brand_name": "Lactulose Sandoz",
+    "ingredient": "Lactulose",
+    "strength": "10 g",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (30).jpg",
+    "brand_name": "Allermin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (31).jfif",
+    "brand_name": "LACTULOSE BIOGARAN",
+    "ingredient": "Lactulose",
+    "strength": "10 g/15 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (31).jpg",
+    "brand_name": null,
+    "ingredient": "Chlorphenamine Maleate",
+    "strength": "4 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (32).jfif",
+    "brand_name": "MEDILAC",
+    "ingredient": "Lactulose",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (32).jpg",
+    "brand_name": null,
+    "ingredient": "Chlorphenamine",
+    "strength": "4 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (33).jfif",
+    "brand_name": null,
+    "ingredient": "Prednisolone",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (33).jpg",
+    "brand_name": "ARTADIN",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (34).jfif",
+    "brand_name": null,
+    "ingredient": "Prednisolone",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (34).jpg",
+    "brand_name": "Zeos",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (35).jfif",
+    "brand_name": null,
+    "ingredient": "Hydrocortisone",
+    "strength": "1%",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (35).jpg",
+    "brand_name": "AMLORAT",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (36).jfif",
+    "brand_name": "KOZOLE",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (36).jpg",
+    "brand_name": "LORATIN-10",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (37).jfif",
+    "brand_name": "Flucona-Denk 150",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (37).jpg",
+    "brand_name": "BIOBRIL",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (38).jfif",
+    "brand_name": null,
+    "ingredient": "Permethrin",
+    "strength": "1%",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (38).jpg",
+    "brand_name": "Fexet",
+    "ingredient": "Fexofenadine HCl",
+    "strength": "180 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (39).jfif",
+    "brand_name": "CALADRYL",
+    "ingredient": null,
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (39).jpg",
+    "brand_name": null,
+    "ingredient": "Fexofenadina",
+    "strength": "120 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (4).jfif",
+    "brand_name": "Mdben",
+    "ingredient": "Albendazole + Ivermectin",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (4).jpg",
+    "brand_name": null,
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (40).jfif",
+    "brand_name": "BETADINE",
+    "ingredient": "Povidone-Iodine",
+    "strength": "10% w/v",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (40).jpg",
+    "brand_name": "Fexodin-120",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "120 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (41).jfif",
+    "brand_name": null,
+    "ingredient": "Folic Acid",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (41).jpg",
+    "brand_name": "ZISUVA 625",
+    "ingredient": "Amoxicillin + Potassium Clavulanate",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (42).jfif",
+    "brand_name": null,
+    "ingredient": "Folic Acid",
+    "strength": "15 mg/ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (42).jpg",
+    "brand_name": null,
+    "ingredient": "Amoxicillin",
+    "strength": "250 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (43).jfif",
+    "brand_name": "Fersevit",
+    "ingredient": "Carbonyl Iron + Selenium + Folic Acid + Vitamin B Complex",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (43).jpg",
+    "brand_name": null,
+    "ingredient": "Amoxicillin",
+    "strength": "125 mg/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (44).jfif",
+    "brand_name": null,
+    "ingredient": "Ferrous Sulphate",
+    "strength": "200 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (44).jpg",
+    "brand_name": "AMK",
+    "ingredient": "Amoxicillin + Clavulanic Acid",
+    "strength": "500 mg + 125 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (45).jfif",
+    "brand_name": null,
+    "ingredient": "Ferrous Sulfate",
+    "strength": "300 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (45).jpg",
+    "brand_name": "MOXICLAV",
+    "ingredient": "Amoxicillin + Clavulanic Acid",
+    "strength": "625 mg (combined label strength)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (46).jfif",
+    "brand_name": null,
+    "ingredient": "Ferrous Sulphate",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (46).jpg",
+    "brand_name": "Bactoclav-375",
+    "ingredient": "Amoxicillin + Potassium Clavulanate",
+    "strength": "250 mg + 125 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (47).jfif",
+    "brand_name": "JORVIC-C",
+    "ingredient": "Ascorbic Acid",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (47).jpg",
+    "brand_name": null,
+    "ingredient": "Amoxycillin + Potassium Clavulanate",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (48).jfif",
+    "brand_name": "SSI VERVIT-C",
+    "ingredient": "Ascorbic Acid",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (48).jpg",
+    "brand_name": "AZIRAL-500",
+    "ingredient": "Azithromycin",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (49).jfif",
+    "brand_name": "Gold VIT-C",
+    "ingredient": "Vitamin C",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (49).jpg",
+    "brand_name": "Aziwin-250",
+    "ingredient": "Azithromycin",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (5).jfif",
+    "brand_name": null,
+    "ingredient": "Albendazole",
+    "strength": "200 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (5).jpg",
+    "brand_name": null,
+    "ingredient": "Ibuprofen",
+    "strength": "600 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (50).jpg",
+    "brand_name": "AZIRAY 500",
+    "ingredient": "Azithromycin",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (51).jpg",
+    "brand_name": null,
+    "ingredient": "Azithromycin",
+    "strength": "250 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (52).jpg",
+    "brand_name": null,
+    "ingredient": "Azithromycin",
+    "strength": "250 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (53).jpg",
+    "brand_name": null,
+    "ingredient": "Azithromycin",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (54).jpg",
+    "brand_name": null,
+    "ingredient": "Doxycycline",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (55).jpg",
+    "brand_name": null,
+    "ingredient": "Doxycycline Hyclate",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (56).jpg",
+    "brand_name": null,
+    "ingredient": "Doxycycline Hyclate",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (57).jpg",
+    "brand_name": "AGIDOX 100",
+    "ingredient": "Doxycycline",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (58).jpg",
+    "brand_name": "SUNCEXIM-100",
+    "ingredient": "Cefixime",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (59).jpg",
+    "brand_name": "HIFI200",
+    "ingredient": "Cefixime",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (6).jfif",
+    "brand_name": null,
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (6).jpg",
+    "brand_name": "BRUFEN 400",
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (60).jpg",
+    "brand_name": "RATNACEF 100",
+    "ingredient": "Cefixime",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (61).jpg",
+    "brand_name": "FOTAZ 50",
+    "ingredient": "Cefixime",
+    "strength": "50 mg/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (62).jpg",
+    "brand_name": null,
+    "ingredient": "Cephalexin",
+    "strength": "250 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (63).jpg",
+    "brand_name": null,
+    "ingredient": "Cefalexin",
+    "strength": "250 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (64).jpg",
+    "brand_name": null,
+    "ingredient": "Cephalexin",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (65).jpg",
+    "brand_name": "LODIPINE-5",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (66).jpg",
+    "brand_name": "HOVASC",
+    "ingredient": "Amlodipine (as Besilate)",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (67).jpg",
+    "brand_name": "Amlong-10",
+    "ingredient": "Amlodipine",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (68).jpg",
+    "brand_name": "Amlong-10",
+    "ingredient": "Amlodipine",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (69).jpg",
+    "brand_name": null,
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (7).jfif",
+    "brand_name": null,
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (7).jpg",
+    "brand_name": null,
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (70).jpg",
+    "brand_name": "Losacar 50",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (71).jpg",
+    "brand_name": "Theosart-25",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (72).jpg",
+    "brand_name": "Theosart-50",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (73).jpg",
+    "brand_name": "ELAPRIL",
+    "ingredient": null,
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (74).jpg",
+    "brand_name": "ANAPRIL",
+    "ingredient": "Enalapril Maleate",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (75).jpg",
+    "brand_name": "ENALEATH-5 + ENALEATH-10",
+    "ingredient": "Enalapril",
+    "strength": "5 mg; 10 mg (two separate products pictured)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (76).jpg",
+    "brand_name": "ENAM 10",
+    "ingredient": "Enalapril Maleate",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (77).jpg",
+    "brand_name": "Anapril 20",
+    "ingredient": "Enalapril Maleate",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (78).jpg",
+    "brand_name": "ANAPRIL 20",
+    "ingredient": "Enalapril Maleate",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (79).jpg",
+    "brand_name": "ENAM 10",
+    "ingredient": "Enalapril Maleate",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (8).jfif",
+    "brand_name": null,
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (8).jpg",
+    "brand_name": null,
+    "ingredient": "Diclofenac Sodium",
+    "strength": "1%",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (80).jpg",
+    "brand_name": "Atenolol Denk 50",
+    "ingredient": "Atenolol",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (81).jpg",
+    "brand_name": "ATENOSAN-50",
+    "ingredient": "Atenolol",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (82).jpg",
+    "brand_name": "Catenol 50",
+    "ingredient": "Atenolol",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (83).jpg",
+    "brand_name": null,
+    "ingredient": "Atenolol",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (84).jpg",
+    "brand_name": "Bisprol 2.5",
+    "ingredient": "Bisoprolol Fumarate",
+    "strength": "2.5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (85).jpg",
+    "brand_name": null,
+    "ingredient": "Bisoprolol Fumarate",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (86).jpg",
+    "brand_name": "BISOSIKH-2.5",
+    "ingredient": "Bisoprolol Fumarate",
+    "strength": "2.5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (87).jpg",
+    "brand_name": "BISOSIKH-2.5",
+    "ingredient": "Bisoprolol Fumarate",
+    "strength": "2.5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (88).jpg",
+    "brand_name": null,
+    "ingredient": "Hydrochlorothiazide",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (89).jpg",
+    "brand_name": "CILZEC PLUS",
+    "ingredient": "Telmisartan + Hydrochlorothiazide",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (9).jfif",
+    "brand_name": "FLAGOSEC",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg per vial",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (9).jpg",
+    "brand_name": null,
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (90).jpg",
+    "brand_name": "TOZAAR-H",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg + 12.5 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (91).jpg",
+    "brand_name": null,
+    "ingredient": "Hydrochlorothiazide",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (92).jpg",
+    "brand_name": null,
+    "ingredient": "Hydrochlorothiazide",
+    "strength": "12.5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (93).jpg",
+    "brand_name": "FUROSID-500",
+    "ingredient": "Furosemide",
+    "strength": "500 mg (as printed)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (94).jpg",
+    "brand_name": null,
+    "ingredient": "Furosemide",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (95).jpg",
+    "brand_name": null,
+    "ingredient": "Furosemide",
+    "strength": "80 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (96).jpg",
+    "brand_name": null,
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (97).jpg",
+    "brand_name": null,
+    "ingredient": "Furosemide",
+    "strength": "12.5 mg (as printed; small label)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (98).jpg",
+    "brand_name": null,
+    "ingredient": "Furosemide",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images (99).jpg",
+    "brand_name": null,
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T221740.168.jpg",
+    "brand_name": "FRUSELAC DS",
+    "ingredient": "Frusemide + Spironolactone",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T221901.019.jpg",
+    "brand_name": "Diulactone",
+    "ingredient": "Spironolactone",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T221918.472.jpg",
+    "brand_name": "SPIROSAV",
+    "ingredient": "Spironolactone",
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T221941.975.jpg",
+    "brand_name": "SPIROWEL 25",
+    "ingredient": "Spironolactone",
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222007.072.jpg",
+    "brand_name": null,
+    "ingredient": "Spironolactone",
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222026.714.jpg",
+    "brand_name": null,
+    "ingredient": "Spironolactone",
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222034.998.jpg",
+    "brand_name": null,
+    "ingredient": "Spironolactone",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222044.138.jpg",
+    "brand_name": null,
+    "ingredient": "Spironolactone",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222118.273.jpg",
+    "brand_name": "Lactone",
+    "ingredient": "Spironolactone",
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222130.526.jpg",
+    "brand_name": "SPIROMIDE",
+    "ingredient": "Spironolactone + Frusemide",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222304.364.jpg",
+    "brand_name": "Aldactone",
+    "ingredient": "Spironolactone",
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222534.468.jpg",
+    "brand_name": "ATOCOR 10",
+    "ingredient": "Atorvastatin",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222543.994.jpg",
+    "brand_name": "Lipvas 20",
+    "ingredient": "Atorvastatin",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222557.355.jpg",
+    "brand_name": "ANLIP-20",
+    "ingredient": "Atorvastatin",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222632.448.jpg",
+    "brand_name": "ATORVASUN-10",
+    "ingredient": "Atorvastatin",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222943.232.jpg",
+    "brand_name": null,
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T222957.378.jpg",
+    "brand_name": null,
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T223706.844.jpg",
+    "brand_name": "Clopilet",
+    "ingredient": "Clopidogrel",
+    "strength": "75 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T223904.324.jpg",
+    "brand_name": "CARDLIV-75",
+    "ingredient": "Clopidogrel",
+    "strength": "75 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T223957.508.jpg",
+    "brand_name": "Caplor",
+    "ingredient": "Clopidogrel",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T224145.430.jpg",
+    "brand_name": null,
+    "ingredient": "Clopidogrel",
+    "strength": "75 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T224254.335.jpg",
+    "brand_name": "SAMOL-4",
+    "ingredient": "Salbutamol",
+    "strength": "4 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T224310.855.jpg",
+    "brand_name": "Asthalin-4",
+    "ingredient": "Salbutamol Sulphate",
+    "strength": "4 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T224334.497.jpg",
+    "brand_name": null,
+    "ingredient": "Salbutamol",
+    "strength": "4 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T224625.488.jpg",
+    "brand_name": "asthalin",
+    "ingredient": "Salbutamol",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T224642.379.jpg",
+    "brand_name": null,
+    "ingredient": "Salbutamol Sulphate",
+    "strength": "2.4 mg (equivalent salbutamol value obscured)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T224724.658.jpg",
+    "brand_name": null,
+    "ingredient": "Salbutamol Sulfate",
+    "strength": "3.0 mg/2.5 ml equivalent to 2.5 mg/2.5 ml salbutamol",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T224834.627.jpg",
+    "brand_name": null,
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T225035.967.jpg",
+    "brand_name": "IPRAX-LMOL",
+    "ingredient": "Levosalbutamol + Ipratropium Bromide",
+    "strength": "1.25 mg + 500 mcg per respule",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T225106.660.jpg",
+    "brand_name": "Tiomide",
+    "ingredient": "Tiotropium Bromide",
+    "strength": "18 mcg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T225309.854.jpg",
+    "brand_name": "Tropium-LS",
+    "ingredient": "Levosalbutamol Sulphate + Ipratropium Bromide",
+    "strength": "100 mcg + 40 mcg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T225336.691.jpg",
+    "brand_name": "Duozest",
+    "ingredient": "Levosalbutamol + Ipratropium Bromide",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T225408.290.jpg",
+    "brand_name": null,
+    "ingredient": "Ipratropium Bromide",
+    "strength": "0.06%; 42 mcg/spray",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T225432.288.jpg",
+    "brand_name": null,
+    "ingredient": "Ipratropium Bromide",
+    "strength": "0.03%; 21 mcg/spray",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T225544.288.jpg",
+    "brand_name": "Foracort 200",
+    "ingredient": "Formoterol Fumarate Dihydrate + Budesonide",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T225553.180.jpg",
+    "brand_name": null,
+    "ingredient": "Formoterol Fumarate + Budesonide",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T225825.206.jpg",
+    "brand_name": "Fordesol 200",
+    "ingredient": "Formoterol Fumarate + Budesonide",
+    "strength": "6 mcg + 200 mcg per dose",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T225916.883.jpg",
+    "brand_name": "DE-TUSSIN",
+    "ingredient": "Dextromethorphan HBr + Bromhexine HCl",
+    "strength": "15 mg + 8 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230031.709.jpg",
+    "brand_name": null,
+    "ingredient": "Dextromethorphan HBr",
+    "strength": "15 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230046.174.jpg",
+    "brand_name": null,
+    "ingredient": "Dextromethorphan",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230059.846.jpg",
+    "brand_name": null,
+    "ingredient": "Dextromethorphan Hydrobromide",
+    "strength": "30 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230114.867.jpg",
+    "brand_name": null,
+    "ingredient": "Dextromethorphan HBr",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230123.900.jpg",
+    "brand_name": "Konidin",
+    "ingredient": "Guaifenesin + Dextromethorphan HBr + Chlorphenamine Maleate",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230141.613.jpg",
+    "brand_name": "TusQ-Dx",
+    "ingredient": "Dextromethorphan",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230146.814.jpg",
+    "brand_name": "Ascoril",
+    "ingredient": null,
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230214.909.jpg",
+    "brand_name": "Solvin cough",
+    "ingredient": "Dextromethorphan Hydrobromide + Chlorpheniramine Maleate",
+    "strength": "10 mg + 2 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230306.883.jpg",
+    "brand_name": "Koflatch-D",
+    "ingredient": "Dextromethorphan Hydrobromide + Phenylephrine Hydrochloride + Chlorpheniramine Maleate",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230323.995.jpg",
+    "brand_name": "V-TUSSIN",
+    "ingredient": "Dextromethorphan + Bromhexine + Guaifenesin + Chlorpheniramine",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230425.899.jpg",
+    "brand_name": "Konidin",
+    "ingredient": null,
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230702.264.jpg",
+    "brand_name": "Solmux",
+    "ingredient": "Carbocisteine",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230740.862.jpg",
+    "brand_name": null,
+    "ingredient": "Carbocisteine",
+    "strength": "375 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230857.652.jpg",
+    "brand_name": "MUSOL",
+    "ingredient": "Acetylcysteine",
+    "strength": "200 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230927.956.jpg",
+    "brand_name": "Solmux",
+    "ingredient": "Carbocisteine",
+    "strength": "200 mg/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images - 2026-11-19T230948.925.jpg",
+    "brand_name": "Solmux",
+    "ingredient": "Carbocisteine",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images.jfif",
+    "brand_name": "MetroGluCare",
+    "ingredient": "Metronidazole + Glucose",
+    "strength": "0.2% + 5% respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images.jpg",
+    "brand_name": null,
+    "ingredient": "Paracetamol",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "images.png",
+    "brand_name": null,
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "indclav156.png",
+    "brand_name": "INDCLAV 156",
+    "ingredient": "Amoxicillin + Clavulanate Potassium",
+    "strength": "156.25 mg/5 ml (combined label strength)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "IRBESARTAN-HYDROCHLOROTHIAZIDE-150-MG-12.5-MG-1100x900.jpg",
+    "brand_name": null,
+    "ingredient": "Irbesartan + Hidroclorotiazida",
+    "strength": "150 mg + 12.5 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "lactulose-3-33-10ml-500x500.webp",
+    "brand_name": "Lactulooz",
+    "ingredient": "Lactulose",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "lactulose-oral-solution-sachets-10s_sp18287.jpg",
+    "brand_name": null,
+    "ingredient": "Lactulose",
+    "strength": "10 g/15 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "loratadine-dispersible-tablet-02.jpg",
+    "brand_name": "Urtiliv",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "loratadine-dispersible-tablet-03.jpg",
+    "brand_name": "Urtiliv",
+    "ingredient": null,
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "loratadine-dispersible-tablet-04.jpg",
+    "brand_name": null,
+    "ingredient": null,
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "loratadine-dispersible-tablet.jpg",
+    "brand_name": "Urtiliv",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "m5BIihofaE-paracetamol_500mg_tablet_10s_876529_0_2.avif",
+    "brand_name": null,
+    "ingredient": "Paracetamol",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "mebendazole-tablet-100-mg-mebentel.png",
+    "brand_name": "Mebentel 100",
+    "ingredient": "Mebendazole",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Mebendazole-Tablets.png",
+    "brand_name": "Mebenza-100",
+    "ingredient": "Mebendazole",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "mebenza-mebendazole-100-mg-tablets.jpg",
+    "brand_name": "Mebenza 500",
+    "ingredient": "Mebendazole",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Mebwel-100-Mebendazole-Tablets-100-mg.png",
+    "brand_name": "MEBWEL 100",
+    "ingredient": "Mebendazole",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "metronidazole-oral-suspension-125mg-5ml.jpeg",
+    "brand_name": "Metrovec",
+    "ingredient": "Metronidazole",
+    "strength": "125 mg/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "metronidazole-oral-suspension-200mg-5ml-100ml.jpg",
+    "brand_name": "Metrodas",
+    "ingredient": "Metronidazole",
+    "strength": "125 mg (denominator not visible)",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "metronidazole-suspension-box-bottle.webp",
+    "brand_name": "MetroCare",
+    "ingredient": "Metronidazole",
+    "strength": "125 mg/5 ml",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "O1CN01LLj3lL1Dn8501esfs_!!6000000000260-0-tao_i18n.webp",
+    "brand_name": "Small eyes",
+    "ingredient": "Calamine",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Omeprazole-20mg-vega-scaled.webp",
+    "brand_name": null,
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "omeprazole-injection-40-mg.jpeg",
+    "brand_name": "Omecrit-40",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Omeprazole-Injection.jpg",
+    "brand_name": null,
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "oral-rehydration-salts-box.png",
+    "brand_name": "ORSCare",
+    "ingredient": "Oral Rehydration Salts",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "oral-rehydration-salts-ors-500x500.webp",
+    "brand_name": "Mcbrex ORS",
+    "ingredient": "Oral Rehydration Salts",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Pagoda-Antiseptic-.webp",
+    "brand_name": "PAGODA",
+    "ingredient": "Povidone-Iodine",
+    "strength": "10% w/v equivalent to available iodine 1% w/v",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Pantoprazole_cartonPacket.png",
+    "brand_name": null,
+    "ingredient": "Pantoprazole Sodium",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Permethrin-Cream-1-.webp",
+    "brand_name": "Permiealth",
+    "ingredient": "Permethrin",
+    "strength": "1%",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Permethrin-Cream-5-.webp",
+    "brand_name": "Permiealth",
+    "ingredient": "Permethrin",
+    "strength": "5%",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "photo_2026-11-19_10-50-30.jpg",
+    "brand_name": "M.O.M",
+    "ingredient": "Magnesium Hydroxide",
+    "strength": "250 mg/tablet",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "photo_2026-11-19_10-50-43.jpg",
+    "brand_name": "MIXAGRIP",
+    "ingredient": "Paracetamol + Phenylpropanolamine HCl + Chlorpheniramine Maleate",
+    "strength": "500 mg + 25 mg + 2 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "photo_2026-11-19_22-07-25.jpg",
+    "brand_name": "Flagyl-Pro",
+    "ingredient": "Metronidazole",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "photo_2026-11-19_22-07-37.jpg",
+    "brand_name": null,
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "prod-20260914-1414482151803308363133104-jpg.jpg",
+    "brand_name": "MEBENDA",
+    "ingredient": "Mebendazole",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "product-jpeg.jpeg",
+    "brand_name": "BRUFEN 600",
+    "ingredient": "Ibuprofen",
+    "strength": "600 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Sa7Mop.jpg",
+    "brand_name": "HYDROPAC",
+    "ingredient": "Hydrocortisone",
+    "strength": "1% w/w",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 155359.png",
+    "brand_name": "Zyrtec",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 155939.png",
+    "brand_name": "CINARYL",
+    "ingredient": "Paracetamol + Phenylephrine Hydrochloride + Chlorpheniramine Maleate",
+    "strength": "0.5 g + 5.0 mg + 2.0 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 161252.png",
+    "brand_name": "LORFAST MELTAB",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 161325.png",
+    "brand_name": "Lora 10",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 161620.png",
+    "brand_name": "Fexofen-180",
+    "ingredient": "Fexofenadine",
+    "strength": "180 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 162322.png",
+    "brand_name": "ALEXYCLAV 1000",
+    "ingredient": "Amoxycillin + Potassium Clavulanate",
+    "strength": "875 mg + 125 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 162507.png",
+    "brand_name": "Bactoclav-375",
+    "ingredient": "Amoxycillin + Potassium Clavulanate",
+    "strength": "250 mg + 125 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 162926.png",
+    "brand_name": "Zithrocor",
+    "ingredient": "Azithromycin",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 163034.png",
+    "brand_name": null,
+    "ingredient": "Azithromycin",
+    "strength": "250 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 163434.png",
+    "brand_name": null,
+    "ingredient": "Doxycyclin",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 164224.png",
+    "brand_name": null,
+    "ingredient": "Doxycycline Hyclate",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 165152.png",
+    "brand_name": "Dimoxim-O",
+    "ingredient": "Cefixime + Ofloxacin",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 165219.png",
+    "brand_name": "CEFIGOD-O",
+    "ingredient": "Cefixime + Ofloxacin",
+    "strength": "200 mg + 200 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 165257.png",
+    "brand_name": "Helcef-AZ LB",
+    "ingredient": "Cefixime + Azithromycin + Lactic Acid Bacillus",
+    "strength": "200 mg + 250 mg + 60 million spores respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 165302.png",
+    "brand_name": "Helcef-AZ LB",
+    "ingredient": "Cefixime + Azithromycin + Lactic Acid Bacillus",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 165521.png",
+    "brand_name": "Phexin BD",
+    "ingredient": "Cephalexin",
+    "strength": "375 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 165811.png",
+    "brand_name": "Ceff 250",
+    "ingredient": "Cephalexin",
+    "strength": "250 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 212708.png",
+    "brand_name": null,
+    "ingredient": "Amlodipine",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 212752.png",
+    "brand_name": "AMLOSUN 5",
+    "ingredient": "Amlodipine Besylate",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 212935.png",
+    "brand_name": "Losavin 50",
+    "ingredient": "Losartan",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 213014.png",
+    "brand_name": "LOSAR-50",
+    "ingredient": "Losartan Potassium",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 213119.png",
+    "brand_name": null,
+    "ingredient": "Losartan Kal",
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 213453.png",
+    "brand_name": "ENAM 10",
+    "ingredient": "Enalapril Maleate",
+    "strength": "10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 213740.png",
+    "brand_name": "CATENOL 50",
+    "ingredient": "Atenolol",
+    "strength": "50 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 215213.png",
+    "brand_name": "Concor COR 2.5",
+    "ingredient": "Bisoprolol Fumarate",
+    "strength": "2.5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 215247.png",
+    "brand_name": "Concor Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "5 mg + 12.5 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 215339.png",
+    "brand_name": "BISOTAB 5",
+    "ingredient": "Bisoprolol Fumarate",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 220437.png",
+    "brand_name": "CILZEC PLUS",
+    "ingredient": "Telmisartan + Hydrochlorothiazide",
+    "strength": "40 mg + 12.5 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 220702.png",
+    "brand_name": "Fusid 40",
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 221504.png",
+    "brand_name": "Pisamor",
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 221649.png",
+    "brand_name": null,
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 221805.png",
+    "brand_name": "Aldactone 100",
+    "ingredient": "Spironolactone",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 221824.png",
+    "brand_name": "Aldactone",
+    "ingredient": "Spironolactone",
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 222214.png",
+    "brand_name": "Betex",
+    "ingredient": "Vitamin B1 + Vitamin B6 + Vitamin B12",
+    "strength": "100 mg + 200 mg + 200 mcg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 222451.png",
+    "brand_name": "Aldactone",
+    "ingredient": null,
+    "strength": "25 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 222849.png",
+    "brand_name": "Atorvajas-10",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "Equivalent to atorvastatin 10 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 223653.png",
+    "brand_name": "Clopilet",
+    "ingredient": "Clopidogrel Bisulphate",
+    "strength": "75 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 223808.png",
+    "brand_name": null,
+    "ingredient": "Clopidogrel",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 224235.png",
+    "brand_name": "Belax",
+    "ingredient": "Bisacodyl",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 224405.png",
+    "brand_name": "Delax",
+    "ingredient": "Bisacodyl",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 224416.png",
+    "brand_name": "ASMIN 4MG",
+    "ingredient": "Salbutamol Sulphate",
+    "strength": "4 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 224454.png",
+    "brand_name": "ASMIN 2MG",
+    "ingredient": "Salbutamol Sulphate",
+    "strength": "2 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 224540.png",
+    "brand_name": null,
+    "ingredient": "Prednisolon",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 224642.png",
+    "brand_name": null,
+    "ingredient": "Prednisolone",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 224750.png",
+    "brand_name": "Asthalin-4",
+    "ingredient": "Salbutamol",
+    "strength": "4 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 225203.png",
+    "brand_name": "TUSSOLID",
+    "ingredient": "Chlorpheniramine Maleate + Dextromethorphan HBr + Guaiphenesin + Terpin Hydrate",
+    "strength": "2 mg + 10 mg + 50 mg + 85 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 225230.png",
+    "brand_name": "TUSSOLID",
+    "ingredient": "Chlorpheniramine Maleate + Dextromethorphan HBr + Guaiphenesin + Terpin Hydrate",
+    "strength": "2 mg + 10 mg + 50 mg + 85 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 225354.png",
+    "brand_name": "HYDROKANT",
+    "ingredient": "Hydrocortisone Acetate",
+    "strength": "1.0% w/w",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 225502.png",
+    "brand_name": "Klonem",
+    "ingredient": "Clotrimazole",
+    "strength": "1% w/w",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 225615.png",
+    "brand_name": "CLOTRIDERM CREAM",
+    "ingredient": "Clotrimazole",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 225642.png",
+    "brand_name": "candid",
+    "ingredient": null,
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 225747.png",
+    "brand_name": "Flucona-Denk 150",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 225812.png",
+    "brand_name": "FLUCAZ",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 225948.png",
+    "brand_name": "ATUSSIN",
+    "ingredient": "Dextromethorphan HBr + Chlorpheniramine Maleate + Sodium Citrate + Ammonium Chloride + Glyceryl Guaiacolate",
+    "strength": "10 mg + 1 mg + 133 mg + 50 mg + 50 mg respectively",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 230120.png",
+    "brand_name": "Percon",
+    "ingredient": "Permethrin",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 230533.png",
+    "brand_name": "BETADINE HR",
+    "ingredient": "Povidone-Iodine",
+    "strength": "10% w/v",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 230610.png",
+    "brand_name": null,
+    "ingredient": null,
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 230718.png",
+    "brand_name": "Flemex",
+    "ingredient": "Carbocisteine",
+    "strength": "375 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 230731.png",
+    "brand_name": "Flemex",
+    "ingredient": "Carbocisteine",
+    "strength": "375 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Screenshot 2026-11-19 230756.png",
+    "brand_name": null,
+    "ingredient": "Folic Acid",
+    "strength": "5 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "tpRJx3.jpg",
+    "brand_name": "LEXIPAC-250",
+    "ingredient": "Cefalexin",
+    "strength": "250 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "u8A7aX.jpg",
+    "brand_name": "HYDROPAC",
+    "ingredient": "Hydrocortisone",
+    "strength": "100 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "urWd7u.jpg",
+    "brand_name": "Pacsartan-TH",
+    "ingredient": "Telmisartan + Hydrochlorothiazide",
+    "strength": null,
+    "ocr_ground_truth": null,
+    "verified": false
+  },
+  {
+    "image": "Vogyna-CL-rhwdrq0yg0mna6jxcruh8y583zgye1f3pyz7cjoqow.png",
+    "brand_name": "Vogyna-CL",
+    "ingredient": "Clotrimazole",
+    "strength": "500 mg",
+    "ocr_ground_truth": null,
+    "verified": false
+  }
+]

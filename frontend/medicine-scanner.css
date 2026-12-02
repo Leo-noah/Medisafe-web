@@ -1,0 +1,101 @@
+/* Prevent duplicate scanner controls.
+   The original JS/CSS files remain unchanged. */
+body.ms-scanner-addon-enabled
+  #photo-preview-panel .scan-button,
+body.ms-scanner-addon-enabled
+  #photo-preview-panel .scan-status,
+body.ms-scanner-addon-enabled .scan-results,
+body.ms-scanner-addon-enabled
+  #photo-preview-panel [data-i18n="recognitionPending"] {
+  display: none !important;
+}
+
+.ms-scan-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.ms-scan-button {
+  min-height: 46px;
+  padding: 10px 16px;
+  border: 1px solid #146c54;
+  border-radius: 10px;
+  background: #146c54;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.ms-scan-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.ms-scan-button:focus-visible {
+  outline: 3px solid #78c2a5;
+  outline-offset: 3px;
+}
+
+.ms-scan-status {
+  margin: 0;
+  line-height: 1.8;
+}
+
+.ms-scan-results,
+.ms-scan-context {
+  margin: 20px 0;
+  padding: 22px;
+  border: 1px solid #d5e7dc;
+  border-radius: 16px;
+  background: white;
+  overflow-wrap: anywhere;
+}
+
+.ms-scan-context {
+  background: #eff8f3;
+  scroll-margin-top: 180px;
+}
+
+.ms-scan-results h2,
+.ms-scan-context h3 {
+  margin: 0 0 12px;
+  font-size: 23px;
+}
+
+.ms-scan-note {
+  padding: 12px;
+  border-radius: 9px;
+  background: #fff6df;
+  line-height: 1.8;
+}
+
+.ms-scan-reading {
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e9e3;
+}
+
+.ms-scan-reading strong {
+  font-size: 20px;
+}
+
+.ms-scan-strength {
+  margin: 6px 0;
+  font-size: 20px;
+  color: #104b3c;
+}
+
+.ms-scan-results > .ms-scan-button {
+  display: block;
+  margin-top: 14px;
+  text-align: left;
+}
+
+@media (max-width: 600px) {
+  .ms-scan-results,
+  .ms-scan-context {
+    padding: 16px;
+  }
+}

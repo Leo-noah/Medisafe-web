@@ -1,0 +1,21 @@
+{
+  "scope": "Four general-information groups only; no dose-table narration and no automatic translation or new clinical advice.",
+  "clinical_reviewed": false,
+  "pronunciation_reviewed": false,
+  "selected_medicine_count": 1,
+  "requested_track_count": 1,
+  "tracks": [
+    {
+      "medicine_id": 195,
+      "medicine_name": "Risperidone",
+      "group": "overview",
+      "language": "my",
+      "text": "ရစ်စပါရီဒုန်း.\n\nဆေးနာမည်နှင့် အသုံးပြုမှု.\n\nအသုံးပြုမှု.\n\nစိတ်ဖောက်ပြန်၊ bipolar နှင့် အခြားအထူးကုစိတ်ကျန်းမာအသုံးအချို့။",
+      "narration_origin": "catalogue_fields",
+      "source_hash": "1d3f4215717915c0b873ee3c99d28de3253869fdb70411cb65805a5fec65123d",
+      "script_hash": "ddb73a41503f1b91e4d7998cae14f538c3f8e95159058bbd0a5a0b8321c5bc27",
+      "filename": "000195-my-overview.mp3",
+      "status": "prepared"
+    }
+  ]
+}

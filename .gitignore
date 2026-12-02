@@ -1,0 +1,66 @@
+# Private environment settings, including rotated backups
+.env
+.env.*
+!.env.example
+
+# Credentials
+*.pem
+*.key
+*service-account*.json
+*service_account*.json
+*credentials*.json
+serviceAccountKey.json
+
+# Personal records and local databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Python environments and generated files
+.venv/
+venv/
+.tts-venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# JavaScript dependencies
+node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+*.backup-*
+*.backup.*
+.ipynb_checkpoints/
+
+# Archives and model weights
+*.zip
+*.7z
+*.rar
+*.pt
+*.pth
+*.onnx
+
+# Local training datasets
+/drug-name-dataset/
+/medicine-full-labels/
+/myanmar-medicine-labels/
+/recovered-medicine-images/
+/train/
+/train by camera/
+/train image/
+/valid/
+/test/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
