@@ -945,3 +945,12 @@ main.page > .ms-sync-card {
   width: 100%;
   margin: 0 0 24px;
 }
+.medicine-form-icon {
+  flex-shrink: 0;
+}
+
+.medicine-form-icon svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}

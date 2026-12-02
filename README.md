@@ -261,3 +261,7 @@ Before a public release, manually verify:
 - Reminder delivery and cancellation of remaining rounds.
 - Photo scanning through the public scanner endpoint.
 - English and Myanmar text and audio.
+
+## Project gallery
+
+[View 15 project images and captions](docs/project-gallery/README.md)

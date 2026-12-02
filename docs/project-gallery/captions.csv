@@ -1,0 +1,16 @@
+﻿order,filename,title,caption
+1,01-medisafe-cover.png,MediSafe — Understand Your Medicines,"Bilingual medicine information, audio support and tools for organizing daily medicine routines."
+2,02-find-medicine-overview.png,Find Medicine,Search medicine names in English or Myanmar and explore the medicine catalogue without an account.
+3,03-medicine-category-filter.png,Browse by Category,Filter the catalogue by medicine category to narrow down the information you want to explore.
+4,04-google-signin-and-guest-access.png,Google Sign-In or Guest Access,"Sign in with Google for account features, or continue exploring without creating an account."
+5,05-medicine-calendar.png,Medicine Calendar,View recorded medicine schedules by date and see upcoming doses at a glance.
+6,06-grouped-medicines-and-taken-controls.png,Grouped Schedules and Taken Controls,Group medicines by scheduled time and mark individual doses or the whole group as taken.
+7,07-safety-guide-question-search.png,Search the Safety Guide,"Find relevant questions among 50 bilingual answers about medicine labels, strengths, expiry dates and storage."
+8,08-safety-guide-english-answer.png,"Read, Listen and Explore Related Questions","Open an English explanation, listen to its audio and follow sources or related questions."
+9,09-safety-guide-myanmar-answer.png,Myanmar Explanations and Audio,Read medicine guidance in Myanmar and use the audio option for another way to access the information.
+10,10-medicine-news-overview.png,Medicine News,"Explore medicine updates, pharmacy stories and research through a searchable reading page."
+11,11-medicine-news-and-sources.png,Links to Original Sources,Read article summaries and open the original publisher’s website for details.
+12,12-pharmacy-directory-overview.png,Myanmar Pharmacy Directory,Browse pharmacy and healthcare retailer links with search and filtering tools.
+13,13-pharmacy-links-and-saved-shops.png,Explore and Save Pharmacy Links,Open a pharmacy’s own website and save links for later reference.
+14,14-about-medisafe-and-help.png,About MediSafe and Usage Help,"Learn what MediSafe offers, how to use its features and which tools are available without signing in."
+15,15-guest-account-records-and-privacy.png,Medicine Records and Privacy,"Understand guest storage, account synchronization, browser caching and the information used for reminders."
