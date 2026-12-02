@@ -3,111 +3,41 @@
 
   const root = document.documentElement;
 
-  let saved = null;
+  let language = root.lang.startsWith("my")
+    ? "my"
+    : "en";
 
   try {
-    const value =
+    const saved =
       localStorage.getItem("medisafe-language");
 
-    if (value === "en" || value === "my") {
-      saved = value;
+    if (saved === "en" || saved === "my") {
+      language = saved;
     }
   } catch {
-    // The page can work without browser storage.
+    // Continue using the document language.
   }
 
-  const initial =
-    saved || (root.lang.startsWith("my") ? "my" : "en");
+  root.lang = language;
 
-  root.lang = initial;
+  // Remove the previous full-page loading state.
+  root.classList.remove("ms-language-pending");
 
-  const style = document.createElement("style");
+  delete root.dataset.msLanguageMessage;
+  delete root.dataset.languageMessage;
 
-  style.textContent = `
-    html.ms-language-pending body,
-    html.ms-language-pending body * {
-      visibility: hidden !important;
-    }
-
-    html.ms-language-pending::after {
-      content: attr(data-ms-language-message);
-      position: fixed;
-      inset: 0;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      background: #f3f9f5;
-      color: #104b3c;
-      font: 16px/1.8 sans-serif;
-      text-align: center;
-    }
-  `;
-
-  document.head.append(style);
-
-  root.dataset.msLanguageMessage =
-    initial === "my" ? "ခဏစောင့်ပါ…" : "Loading…";
-
-  root.classList.add("ms-language-pending");
-
-  let translated = false;
-  let documentReady =
-    document.readyState === "complete";
-
-  function reveal() {
-    if (!translated || !documentReady) return;
-
-    requestAnimationFrame(() => {
-      root.classList.remove("ms-language-pending");
-      delete root.dataset.msLanguageMessage;
-    });
-  }
-
+  // Keep compatibility with existing page scripts.
+  // Page visibility no longer depends on this call.
   window.MediSafeLanguage = {
-    initial,
+    initial: language,
 
     ready(appliedLanguage) {
-      if (translated) return;
-
       if (
-        appliedLanguage !== "en" &&
-        appliedLanguage !== "my"
+        appliedLanguage === "en" ||
+        appliedLanguage === "my"
       ) {
-        return;
+        root.lang = appliedLanguage;
       }
-
-      if (saved && appliedLanguage !== saved) {
-        return;
-      }
-
-      translated = true;
-      reveal();
     }
   };
-
-  document.addEventListener(
-    "DOMContentLoaded",
-    () => {
-      documentReady = true;
-      reveal();
-    },
-    { once: true }
-  );
-
-  window.addEventListener(
-    "load",
-    () => {
-      if (translated) return;
-
-      root.dataset.msLanguageMessage =
-        initial === "my"
-          ? "စာမျက်နှာဖွင့်မရပါ။ ပြန်ဖွင့်ကြည့်ပါ။"
-          : "Unable to load this page. Please reload.";
-
-      console.error(
-        "Page translation did not report readiness."
-      );
-    },
-    { once: true }
-  );
 })();
