@@ -3,56 +3,18 @@
 <head>
   <meta charset="UTF-8">
 
-<!-- ms-static-language:start -->
-<script>(function earlyLanguage() {
-  const root = document.documentElement;
-
-  let language = root.lang.startsWith("my")
-    ? "my"
-    : "en";
-
-  try {
-    const saved =
-      localStorage.getItem("medisafe-language");
-
-    if (saved === "en" || saved === "my") {
-      language = saved;
-    } else {
-      localStorage.setItem(
-        "medisafe-language",
-        language
-      );
-    }
-  } catch {
-    // Continue without storage.
-  }
-
-  root.lang = language;
-  root.classList.remove("ms-language-pending");
-
-  window.MediSafeLanguage = {
-    initial: language,
-
-    // Compatibility with existing page scripts.
-    ready() {}
-  };
-})();</script>
-<style>
-  [data-ms-copy] {
-    display: none !important;
-  }
-
-  html[lang^="en"] [data-ms-copy="en"],
-  html[lang^="my"] [data-ms-copy="my"] {
-    display: inline !important;
-  }
-</style>
-<!-- ms-static-language:end -->
-
   <meta
     name="viewport"
     content="width=device-width, initial-scale=1"
   >
+
+  <!-- ms-static-language:start -->
+  <script src="./language-init.js?v=20261202-3"></script>
+  <link
+    rel="stylesheet"
+    href="./language-init.css?v=20261202-3"
+  >
+  <!-- ms-static-language:end -->
 
   <title>My Medicine | MediSafe</title>
 
@@ -78,8 +40,9 @@
       overflow-wrap: anywhere;
     }
 
-    #mp-form-status:empty {
-      display: none;
+    #mp-form-status:empty,
+    #mp-form-status[hidden] {
+      display: none !important;
     }
 
     #mp-form-status.is-error {
@@ -87,13 +50,25 @@
     }
   </style>
 
- <script src="./medicine-account-sync.js" defer></script>
-<script src="./my-medicines.js" defer></script>
-<script src="./top-navigation.js" defer></script>
-<script src="./footer.js" defer></script>
-<script src="./medicine-calendar.js" defer></script>
-<script src="./my-medicine-fields.js" defer></script>
-<script src="./medicine-push.js" defer></script>
+  <script
+    src="./medicine-account-sync.js?v=save-fix-20261202-4"
+    defer
+  ></script>
+
+  <script
+    src="./my-medicines.js?v=save-fix-20261202-4"
+    defer
+  ></script>
+
+  <script src="./top-navigation.js" defer></script>
+  <script src="./footer.js" defer></script>
+  <script src="./medicine-calendar.js" defer></script>
+  <script src="./my-medicine-fields.js" defer></script>
+
+  <script
+    src="./medicine-push.js?v=save-fix-20261202-4"
+    defer
+  ></script>
 </head>
 
 <body>

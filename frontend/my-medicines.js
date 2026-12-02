@@ -289,13 +289,13 @@ function loadState() {
   Update the visible state only after writing succeeds.
   This prevents showing a change as saved when storage fails.
 */
-function persist(nextState) {
+function persist(nextState, options = {}) {
   if (!window.MedicineAccountSync) {
     showStatus("storageError", "error");
     return false;
   }
 
-  return window.MedicineAccountSync.persist(nextState);
+  return window.MedicineAccountSync.persist(nextState, options);
 }
 
 function addTimeField(value = "") {
@@ -890,7 +890,7 @@ form.addEventListener("submit", (event) => {
     ? state.medicines.map((item) => (item.id === editingId ? medicine : item))
     : [...state.medicines, medicine];
 
-  if (persist({ medicines, logs: state.logs })) {
+  if (persist({ medicines, logs: state.logs }, { formSave: true })) {
     resetForm();
     renderList();
 

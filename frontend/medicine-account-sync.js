@@ -36,7 +36,6 @@
   let revision = 0;
   let current = empty();
   let epoch = 0;
-  let submitted = false;
 
   let sdkPromise = null;
   let unsubscribe = null;
@@ -505,7 +504,7 @@
     }
   }
 
-  function persist(nextState) {
+  function persist(nextState, { formSave = false } = {}) {
     if (
       !ready ||
       busy ||
@@ -519,7 +518,7 @@
     if (user) {
       void saveAccount(
         clone(nextState),
-        submitted
+        formSave
       );
 
       // The async path renders after server confirmation.
@@ -900,18 +899,6 @@
 if (pageHeading) {
   pageHeading.after(card);
 }
-
-    form.addEventListener(
-      "submit",
-      () => {
-        submitted = true;
-
-        queueMicrotask(() => {
-          submitted = false;
-        });
-      },
-      true
-    );
 
     retry.addEventListener("click", () => {
       if (!known) {

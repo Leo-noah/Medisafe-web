@@ -94,54 +94,11 @@ function pair(map, key, pairs = false) {
   return null;
 }
 
-// This small function is inserted directly into each HTML head.
-function earlyLanguage() {
-  const root = document.documentElement;
-
-  let language = root.lang.startsWith("my")
-    ? "my"
-    : "en";
-
-  try {
-    const saved =
-      localStorage.getItem("medisafe-language");
-
-    if (saved === "en" || saved === "my") {
-      language = saved;
-    } else {
-      localStorage.setItem(
-        "medisafe-language",
-        language
-      );
-    }
-  } catch {
-    // Continue without storage.
-  }
-
-  root.lang = language;
-  root.classList.remove("ms-language-pending");
-
-  window.MediSafeLanguage = {
-    initial: language,
-
-    // Compatibility with existing page scripts.
-    ready() {}
-  };
-}
-
+// Shared initialization runs before the page is painted.
 const earlyBlock = `
 <!-- ms-static-language:start -->
-<script>(${earlyLanguage.toString()})();</script>
-<style>
-  [data-ms-copy] {
-    display: none !important;
-  }
-
-  html[lang^="en"] [data-ms-copy="en"],
-  html[lang^="my"] [data-ms-copy="my"] {
-    display: inline !important;
-  }
-</style>
+<script src="./language-init.js?v=20261202-3"></script>
+<link rel="stylesheet" href="./language-init.css?v=20261202-3">
 <!-- ms-static-language:end -->
 `;
 

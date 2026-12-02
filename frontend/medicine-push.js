@@ -50,11 +50,6 @@
       "သတိပေးချက်ရရန် browser မေးလာပါက Allow ကို ရွေးပါ။"
     ],
 
-    denied: [
-      "Notifications are blocked. Allow this website in browser notification settings.",
-      "အသိပေးချက် ပိတ်ထားပါသည်။ Browser notification settings တွင် ဤ website ကို Allow လုပ်ပါ။"
-    ],
-
     failed: [
       "Reminder update failed. Previous reminder times may still apply. Reconnect and retry.",
       "Reminder update မပို့နိုင်ပါ။ အချိန်အဟောင်း ကျန်နေနိုင်ပါသည်။ အင်တာနက်ပြန်ချိတ်ပြီး ထပ်စမ်းပါ။"
@@ -71,7 +66,10 @@
   let queue = Promise.resolve();
 
   function show(key) {
+    // Keep blocked-permission status silent without changing permission handling.
+    if (key === "denied") key = "";
     currentMessage = key;
+    status.hidden = !key;
 
     status.textContent =
       messages[key]?.[isMyanmar() ? 1 : 0] || "";
