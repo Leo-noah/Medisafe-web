@@ -2,6 +2,82 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+  html.ms-language-pending body {
+    visibility: hidden;
+  }
+</style>
+
+<script>
+  (() => {
+    "use strict";
+
+    const root = document.documentElement;
+
+    try {
+      const savedLanguage =
+        localStorage.getItem("medisafe-language");
+
+      if (
+        savedLanguage === "en" ||
+        savedLanguage === "my"
+      ) {
+        root.lang = savedLanguage;
+      }
+    } catch {
+      // Keep the HTML language if storage is unavailable.
+    }
+
+    root.classList.add("ms-language-pending");
+
+    function showPage() {
+      root.classList.remove("ms-language-pending");
+    }
+
+    function afterPageSetup() {
+      // Existing page, navigation and footer handlers run first.
+      requestAnimationFrame(showPage);
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener(
+        "DOMContentLoaded",
+        afterPageSetup,
+        { once: true }
+      );
+    } else {
+      afterPageSetup();
+    }
+
+    // Also handle returning through browser back/forward.
+    window.addEventListener("pageshow", afterPageSetup);
+  })();
+</script>
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <title>Find Medicine | MediSafe</title>
+
+  <link rel="stylesheet" href="./find-medicine.css">
+  <link rel="stylesheet" href="./top-navigation.css">
+  <link rel="stylesheet" href="./footer.css">
+  <link rel="stylesheet" href="./medicine-scanner.css">
+  <link rel="stylesheet" href="./find-medicine-interactions.css">
+
+  <script src="./medicine-audio.js" defer></script>
+  <script src="./find-medicine.js" defer></script>
+  <script src="./top-navigation.js" defer></script>
+  <script src="./medicine-scanner.js" defer></script>
+  <script src="./find-medicine-interactions.js" defer></script>
+  <script src="./footer.js" defer></script>
+  
+</head>
   <meta
     name="viewport"
     content="width=device-width, initial-scale=1"
