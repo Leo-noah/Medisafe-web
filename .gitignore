@@ -63,4 +63,5 @@ node_modules/
 .idea/
 .DS_Store
 Thumbs.db
-Desktop.ini
+Desktop.ini*.bak-*
+*.audio-backup-*
